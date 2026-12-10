@@ -1,0 +1,61 @@
+{
+  "id": "ibs-bimag-internship",
+  "title": "IBS Biomedical Mathematics Group Undergraduate Internship",
+  "org": "Institute for Basic Science",
+  "region": "KR",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Математика",
+    "Информатика",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "closed",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.ibs.re.kr/bimag/job-application/internship/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Daejeon",
+    "period": "The last published call has closed.",
+    "description": "Research training in the IBS Biomedical Mathematics Group.",
+    "eligibility": "Confirm mathematical preparation, enrolment and on-site requirements in the next call.",
+    "research": "Mathematical methods and computational analysis of biological systems.",
+    "route": "Use the lab’s internship announcement and linked application materials.",
+    "notes": "The previous posted deadline was 20 October 2026.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Тэджон",
+  "period": "Последний опубликованный набор завершён.",
+  "description": "Практика в группе биомедицинской математики IBS.",
+  "eligibility": "Требования к математической подготовке, статусу и очному участию сверяй по следующему набору.",
+  "research": "Математические методы и вычислительный анализ биологических систем.",
+  "route": "Используй объявление группы и связанные материалы.",
+  "notes": "Прошлый опубликованный дедлайн 20 октября 2026.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "application",
+      "ru": "Сверь сроки нового набора",
+      "en": "Check the next call"
+    },
+    {
+      "id": "research",
+      "ru": "Подготовь материалы по математической подготовке",
+      "en": "Prepare evidence of mathematical background"
+    }
+  ]
+}

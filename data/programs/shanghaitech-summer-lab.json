@@ -1,0 +1,71 @@
+{
+  "id": "shanghaitech-summer-lab",
+  "title": "ShanghaiTech Summer Lab for International Students 2027",
+  "org": "ShanghaiTech University",
+  "region": "CN",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Физика",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.shanghaitech.edu.cn/en/2026/1127/c5242a1130278/page.htm",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Shanghai",
+    "period": "Seven weeks from 5 July 2027",
+    "description": "A non-credit summer research placement supervised by a faculty member.",
+    "eligibility": "International undergraduates from partner or invited institutions. Confirm institutional eligibility with your international office.",
+    "research": "Join a ShanghaiTech research group. Review available schools and follow the instructions for securing a host.",
+    "route": "Follow the selection procedure and submit the linked form by 1 April. Confirm acceptance so the university can issue visa documents.",
+    "language": "Confirm working language with the host.",
+    "funding": "Tuition and registration are waived for eligible participants. Check accommodation, travel and compulsory insurance separately.",
+    "audienceLabel": "Undergraduate",
+    "zone": "China Standard Time (UTC+8)"
+  },
+  "city": "Шанхай",
+  "period": "С 5 июля 2027, семь недель",
+  "description": "Летнее исследование под руководством преподавателя, без начисления кредитов.",
+  "eligibility": "Иностранные бакалавры из вузов-партнёров или приглашённых вузов. Право на участие проверь в международном офисе своего вуза.",
+  "research": "Работа в исследовательской группе ShanghaiTech. Проверь доступные школы и группы и договорись с принимающим преподавателем по инструкции.",
+  "route": "Выполни процедуру отбора и отправь связанную форму до 1 апреля. После оффера подтверди участие для оформления визовых документов.",
+  "language": "Сверь требования к рабочему языку с принимающей группой.",
+  "funding": "Плата за обучение и регистрацию отменена для подходящих участников. Условия жилья, проезда и обязательного страхования сверяй отдельно.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Проверь статус своего вуза",
+      "en": "Confirm your institution is eligible"
+    },
+    {
+      "id": "host",
+      "ru": "Согласуй принимающую группу",
+      "en": "Arrange a host group"
+    },
+    {
+      "id": "submit",
+      "ru": "Заполни форму и следи за оффером",
+      "en": "Submit the form and watch for the offer"
+    }
+  ],
+  "deadline": "2027-04-01",
+  "zone": "Пекин (UTC+8)",
+  "costType": "free"
+}

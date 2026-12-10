@@ -1,0 +1,74 @@
+{
+  "id": "adb-internship",
+  "title": "ADB Internship Program",
+  "org": "Asian Development Bank",
+  "region": "PH",
+  "audience": [
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Экология",
+    "Энергетика",
+    "Экономика"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.adb.org/work-with-us/careers/internship-program",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Manila and other offices by assignment",
+    "period": "8–12 weeks",
+    "description": "Research assignments in development and infrastructure.",
+    "eligibility": "Nationality of an ADB member and active master’s or PhD enrolment at an institution in a member economy throughout.",
+    "research": "Topics depend on the advertised assignment.",
+    "route": "Choose an assignment and submit via ACES with a CV and proof of enrolment.",
+    "language": "Excellent command of English is required.",
+    "funding": "A stipend normally applies. Certain university arrangements are treated separately.",
+    "audienceLabel": "Master’s, PhD",
+    "fundingLabel": "Programme stipend"
+  },
+  "city": "Манила и другие офисы по вакансии",
+  "period": "8–12 недель",
+  "description": "Исследовательские задания по развитию и инфраструктуре.",
+  "eligibility": "Гражданство страны-члена ADB, магистратура или аспирантура в вузе страны-члена, действующее обучение весь период.",
+  "research": "Темы зависят от опубликованного задания.",
+  "route": "Выбери задание и подай через ACES с CV и справкой об обучении.",
+  "language": "Требуется отличное владение английским.",
+  "funding": "Как правило, выплачивается стипендия. Для отдельных соглашений с вузами действуют другие условия.",
+  "audienceLabel": "Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "citizenship",
+      "ru": "Сверь страну-члена и вуз",
+      "en": "Check member nationality and institution"
+    },
+    {
+      "id": "cv",
+      "ru": "Подготовь CV",
+      "en": "Prepare your CV"
+    },
+    {
+      "id": "enrolment",
+      "ru": "Запроси справку об обучении",
+      "en": "Request proof of enrolment"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь через ACES к сроку вакансии",
+      "en": "Submit via ACES before the posting deadline"
+    }
+  ],
+  "fundingLabel": "Стипендия по условиям программы"
+}

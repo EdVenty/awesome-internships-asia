@@ -1,0 +1,87 @@
+{
+  "id": "nstc-iipp",
+  "title": "NSTC International Internship Pilot Program 2027",
+  "org": "National Science and Technology Council",
+  "region": "TW",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Математика"
+  ],
+  "languageType": "proof",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://iipp.stpi.niar.org.tw/program",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://iipp.stpi.niar.org.tw/applicant",
+      "label": "Инструкция для кандидатов"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "Applicant instructions"
+    ],
+    "city": "Taiwan, by host institution",
+    "period": "60–90 consecutive days, starting June–October 2027 and ending by 31 December",
+    "description": "A national research internship programme in Taiwanese universities and institutes, with two application routes.",
+    "eligibility": "For enrolled students at overseas institutions. Check the 2027 Interns section for citizenship, enrolment and prior participation rules.",
+    "research": "Open Matching pairs eligible candidates and hosts through the portal. In the nomination route, participating institutions select eligible partner candidates.",
+    "route": "Choose one route. For Open Matching, pass eligibility screening before arranging a project in the portal.",
+    "notes": "The page contains multiple editions. Use the 2027 guidelines and the announcement for your route.",
+    "language": "English at CEFR B1 or higher. Examples include IELTS 4.0, TOEFL iBT 42, TOEIC 550 and Linguaskill 140. Certain applicants may use evidence of study in an English-speaking country.",
+    "funding": "NTD 1,000 per day for up to 90 days. Concurrent funding from other Taiwanese government agencies is not permitted.",
+    "audienceLabel": "Undergraduate, Master’s, PhD",
+    "fundingLabel": "IIPP allowance"
+  },
+  "city": "Тайвань, по принимающей организации",
+  "period": "60–90 дней подряд, начало с июня по октябрь 2027, завершение до конца декабря",
+  "description": "Национальная программа исследовательских стажировок в тайваньских вузах и институтах с двумя маршрутами отбора.",
+  "eligibility": "Действующие студенты зарубежных вузов. Сверь правила о гражданстве, обучении и предыдущем участии в разделе Interns редакции 2027.",
+  "research": "В Open Matching заявитель и руководитель согласуют проект через систему. По маршруту номинации кандидатов отбирают партнёрские учреждения.",
+  "route": "Выбери один маршрут. При открытой подаче сначала пройди проверку допуска, затем согласуй проект через портал.",
+  "notes": "На странице есть разные редакции правил. Сроки и требования сверяй в разделе 2027 и по объявлению своего маршрута.",
+  "language": "Английский от CEFR B1. Примеры: IELTS 4.0, TOEFL iBT 42, TOEIC 550, Linguaskill 140. Для отдельных кандидатов подходит справка об обучении в англоязычной стране.",
+  "funding": "NTD 1 000 в день, максимум 90 дней. Совмещать с грантами других тайваньских государственных органов нельзя.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "route",
+      "ru": "Выбери номинацию или открытый отбор",
+      "en": "Choose nomination or Open Matching"
+    },
+    {
+      "id": "english",
+      "ru": "Подготовь подтверждение английского",
+      "en": "Prepare proof of English",
+      "guide": {
+        "ru": "Проверь минимальный балл и допустимый документ в редакции 2027.",
+        "en": "Use the minimum scores and proof options in the 2027 guidelines.",
+        "source": 0
+      }
+    },
+    {
+      "id": "host",
+      "ru": "Согласуй проект через свой маршрут",
+      "en": "Arrange a host through your route"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь документы и подтверди участие после решения",
+      "en": "Submit and confirm participation after the decision"
+    }
+  ],
+  "fundingLabel": "Стипендия IIPP"
+}

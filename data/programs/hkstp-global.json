@@ -1,0 +1,60 @@
+{
+  "id": "hkstp-global",
+  "title": "HKSTP Global Internship Programme",
+  "org": "Hong Kong Science and Technology Parks Corporation",
+  "region": "HK",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "ИИ и ML"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.hkstp.org/en/talent/global-talents/global-internship-programme",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "Industry placements in the HKSTP technology ecosystem.",
+    "eligibility": "Check international eligibility, enrolment and immigration requirements for the Global Internship.",
+    "research": "Host companies and projects vary by cohort.",
+    "route": "Follow the Global Internship rules and host-company listing.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Стажировки в технологической экосистеме HKSTP.",
+  "eligibility": "Сверь международный допуск, статус обучения и миграционные требования по правилам Global Internship.",
+  "research": "Компании и проекты определяются набором.",
+  "route": "Подай по правилам Global Internship и вакансии принимающей компании.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

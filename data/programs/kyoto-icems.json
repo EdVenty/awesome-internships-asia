@@ -1,0 +1,64 @@
+{
+  "id": "kyoto-icems",
+  "title": "iCeMS Internship Program",
+  "org": "Kyoto University · iCeMS",
+  "region": "JP",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Биология",
+    "Материаловедение",
+    "Химия"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.icems.kyoto-u.ac.jp/en/join/internship/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Kyoto",
+    "period": "Next intake dates are pending.",
+    "description": "Summer laboratory experience and a final presentation in cell and materials science.",
+    "eligibility": "Undergraduates at overseas universities with at least two semesters remaining afterwards and an interest in future graduate study with iCeMS.",
+    "research": "Work with an iCeMS principal investigator. Kyoto iUP and SJTU have separate routes.",
+    "route": "Open Details under iCeMS Internship Program for external undergraduates.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Киото",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя практика с итоговой презентацией в институте клеточных и материаловедческих исследований.",
+  "eligibility": "Бакалавры зарубежных вузов, которым после программы остаётся минимум два семестра, заинтересованные в дальнейшей учёбе в Kyoto iCeMS.",
+  "research": "Работа под руководством ведущего исследователя iCeMS. Есть отдельные маршруты для Kyoto iUP и SJTU.",
+  "route": "Открой Details в разделе iCeMS Internship Program для внешних бакалавров.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Проверь остаток обучения",
+      "en": "Check remaining semesters"
+    },
+    {
+      "id": "lab",
+      "ru": "Выбери направления института",
+      "en": "Shortlist institute research areas"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по инструкции внешнего маршрута",
+      "en": "Apply through the external route"
+    }
+  ]
+}

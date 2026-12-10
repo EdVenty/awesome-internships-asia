@@ -1,0 +1,61 @@
+{
+  "id": "kmutt-research-exchange",
+  "title": "Research Exchange Programme · Laboratory Internship",
+  "org": "King Mongkut’s University of Technology Thonburi",
+  "region": "TH",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Энергетика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+07:00",
+  "sources": [
+    {
+      "url": "https://inter.kmutt.ac.th/program/rep7038/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Bangkok",
+    "period": "Next intake dates are pending.",
+    "description": "Laboratory exchange and research placement at KMUTT.",
+    "eligibility": "Check agreement eligibility and nomination with your home university.",
+    "research": "Agree subject, laboratory and dates with KMUTT.",
+    "route": "Check the international office call and confirm the inbound nomination route.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Бангкок",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Лабораторный обмен и исследовательская стажировка KMUTT.",
+  "eligibility": "Проверь допуск по соглашению и требование номинации для своего вуза.",
+  "research": "Направление, лаборатория и сроки согласуются с KMUTT.",
+  "route": "Используй объявление международного офиса и уточни процедуру входящей номинации.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "nomination",
+      "ru": "Проверь участие своего университета",
+      "en": "Check participation through your university"
+    },
+    {
+      "id": "lab",
+      "ru": "Выбери лабораторию и исследовательский период",
+      "en": "Choose a lab and placement window"
+    }
+  ]
+}

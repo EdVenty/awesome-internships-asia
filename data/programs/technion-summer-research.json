@@ -1,0 +1,60 @@
+{
+  "id": "technion-summer-research",
+  "title": "Summer Research Program in Science and Engineering",
+  "org": "Technion – Israel Institute of Technology",
+  "region": "IL",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Физика",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+02:00",
+  "sources": [
+    {
+      "url": "https://int.technion.ac.il/programs/summer-research-program-in-science-and-engineering/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Haifa",
+    "period": "Next intake dates are pending.",
+    "description": "Summer research in science and engineering at Technion.",
+    "eligibility": "Check study level and international eligibility in the current call.",
+    "research": "Research with a Technion host; available topics depend on the cohort.",
+    "route": "Follow the international office's form and host-selection process.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Хайфа",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя исследовательская программа по науке и инженерии.",
+  "eligibility": "Сверь уровень обучения и условия международного участия в актуальном конкурсе.",
+  "research": "Работа в принимающей группе Technion. Темы доступны по набору.",
+  "route": "Проверь форму международного офиса и согласуй лабораторию по опубликованной процедуре.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "lab",
+      "ru": "Выбери исследовательское направление",
+      "en": "Select a research area"
+    },
+    {
+      "id": "submit",
+      "ru": "Сверь сроки и требования формы",
+      "en": "Check dates and application requirements"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "cityu-engineering-summer",
+  "title": "Engineering Summer Exchange Programme",
+  "org": "City University of Hong Kong",
+  "region": "HK",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.cityu.edu.hk/en/ceng/global-outreach/student-exchange/inbound-exchange/summer-exchange-programme",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "Summer research exchange hosted by the College of Engineering.",
+    "eligibility": "Check institutional agreements, nomination and faculty-specific requirements.",
+    "research": "Participants work on a College of Engineering project.",
+    "route": "Start with your exchange office and the CityU instructions.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летний исследовательский обмен College of Engineering.",
+  "eligibility": "Проверь наличие соглашения, номинацию и условия своего факультета.",
+  "research": "Проект выполняется в группе College of Engineering.",
+  "route": "Начни с международного офиса домашнего вуза и инструкции CityU.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "nomination",
+      "ru": "Проверь номинацию и внутренний срок",
+      "en": "Check nomination and home deadline"
+    },
+    {
+      "id": "lab",
+      "ru": "Выбери проект факультета",
+      "en": "Choose a faculty project"
+    }
+  ]
+}

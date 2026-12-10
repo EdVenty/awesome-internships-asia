@@ -1,0 +1,70 @@
+{
+  "id": "vinuni-global-research",
+  "title": "VinUniversity Global Research Internship · 2026–27 and Summer 2027",
+  "org": "VinUniversity",
+  "region": "VN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "ИИ и ML"
+  ],
+  "languageType": "varies",
+  "fundingType": "partial",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+07:00",
+  "sources": [
+    {
+      "url": "https://vinuni.edu.vn/global-research-internship-and-internship-scholarship-opportunities-at-vinuniversity-ay-2026-2027-summer-2027/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hanoi",
+    "period": "Academic year 2026–27 and summer 2027, dates by project",
+    "description": "A faculty-supervised research internship for students from universities abroad.",
+    "eligibility": "Check project eligibility separately from the scholarship, which is available to eligible students from partner universities.",
+    "research": "Use the intake materials to identify a project and agree the research scope with a mentor.",
+    "route": "Start with the current call and confirm project dates and whether I-GESA requires a separate application.",
+    "language": "Confirm English requirements for the project.",
+    "funding": "I-GESA scholarship of up to VND 40,000,000 for eligible partner-university students.",
+    "audienceLabel": "Undergraduate, Master’s, PhD",
+    "fundingLabel": "Up to VND 40 million through I-GESA"
+  },
+  "city": "Ханой",
+  "period": "Учебный год 2026/27 и лето 2027, сроки по проекту",
+  "description": "Исследовательская стажировка у преподавателя VinUniversity для студентов зарубежных вузов.",
+  "eligibility": "Проверь допуск к проекту и отдельные условия партнёрской стипендии. Она доступна подходящим студентам вузов-партнёров.",
+  "research": "Выбери тему в материалах набора и согласуй исследовательские задачи с наставником.",
+  "route": "Начни с инструкции текущего года и уточни даты проекта. Проверь, нужна ли заявка на I-GESA отдельно.",
+  "language": "Требования к английскому уточни для проекта.",
+  "funding": "Партнёрская стипендия I-GESA до VND 40 000 000.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "project",
+      "ru": "Выбери тему и согласуй даты",
+      "en": "Choose a topic and confirm dates"
+    },
+    {
+      "id": "scholarship",
+      "ru": "Проверь право на I-GESA через свой вуз",
+      "en": "Check I-GESA eligibility with your university"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай заявку по ссылке текущего набора",
+      "en": "Apply through the current intake"
+    }
+  ],
+  "fundingLabel": "До VND 40 млн по I-GESA"
+}

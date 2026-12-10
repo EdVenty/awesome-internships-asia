@@ -1,0 +1,64 @@
+{
+  "id": "sjtu-summer-research",
+  "title": "Summer Research Internship Program",
+  "org": "Shanghai Jiao Tong University",
+  "region": "CN",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Материаловедение"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://global.sjtu.edu.cn/summer-program/index.php",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Shanghai",
+    "period": "Next intake dates are pending.",
+    "description": "Summer research with an SJTU faculty mentor.",
+    "eligibility": "Undergraduates from overseas institutions and specified regions. Check nationality, grades and English in the current call.",
+    "research": "Use the programme project catalogue when applying.",
+    "route": "Use the SJTU application system and verify registration, housing and visa requirements.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Шанхай",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя работа с преподавателем в исследовательской лаборатории SJTU.",
+  "eligibility": "Бакалавры из зарубежных вузов и отдельно перечисленных регионов. Сверь требования по гражданству, успеваемости и английскому в текущем конкурсе.",
+  "research": "Проекты публикуются в каталоге программы, направление выбирается при заявке.",
+  "route": "Открой требования и подай через систему SJTU. Сверь информацию о регистрации, жилье и визе.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "projects",
+      "ru": "Выбери проекты из списка",
+      "en": "Choose projects from the roster"
+    },
+    {
+      "id": "eligibility",
+      "ru": "Проверь академические и языковые условия",
+      "en": "Check grade and language requirements"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь документы через SJTU",
+      "en": "Submit through SJTU"
+    }
+  ]
+}

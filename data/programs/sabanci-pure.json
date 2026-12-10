@@ -1,0 +1,71 @@
+{
+  "id": "sabanci-pure",
+  "title": "Program for Undergraduate Research · PURE Summer",
+  "org": "Sabancı University",
+  "region": "TR",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Математика",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+03:00",
+  "sources": [
+    {
+      "url": "https://pure.sabanciuniv.edu/requirements.php",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Istanbul",
+    "period": "Seven weeks on campus in summer",
+    "description": "A faculty-supervised summer research project.",
+    "eligibility": "Undergraduates in any year or department, including seniors and international students. Valid proof of enrolment is required. Another concurrent internship is incompatible.",
+    "research": "Choose a listed PURE project and review its host requirements.",
+    "route": "Apply via the PURE portal during the summer cycle.",
+    "notes": "There is no application fee. Check accommodation and awards in the cycle announcement.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Стамбул",
+  "period": "Семь недель летом, очно на кампусе",
+  "description": "Проект под руководством преподавателя в летней исследовательской программе PURE.",
+  "eligibility": "Бакалавры любого курса и факультета, включая выпускной курс и иностранных студентов. Нужна действующая справка об обучении. Параллельная стажировка в другой организации несовместима.",
+  "research": "Выбери опубликованный проект PURE и проверь требования конкретного руководителя.",
+  "route": "Подай через портал PURE в даты летнего цикла.",
+  "notes": "Плата за подачу не взимается. Условия проживания и стипендии проверь в объявлении цикла.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "enrolment",
+      "ru": "Подготовь действующую справку об обучении",
+      "en": "Prepare valid proof of enrolment"
+    },
+    {
+      "id": "projects",
+      "ru": "Выбери проекты",
+      "en": "Select projects"
+    },
+    {
+      "id": "calendar",
+      "ru": "Проверь возможность прожить на кампусе весь срок",
+      "en": "Check availability for the full residential period"
+    },
+    {
+      "id": "submit",
+      "ru": "Заполни заявку PURE",
+      "en": "Submit the PURE application"
+    }
+  ]
+}

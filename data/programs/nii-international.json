@@ -1,0 +1,67 @@
+{
+  "id": "nii-international",
+  "title": "NII International Internship Program",
+  "org": "National Institute of Informatics",
+  "region": "JP",
+  "audience": [
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Информатика",
+    "ИИ и ML",
+    "Математика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.nii.ac.jp/en/about/international/mouresearch/internship2026-2/index.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Tokyo",
+    "period": "Next intake dates are pending.",
+    "description": "Research on a project listed by Japan’s National Institute of Informatics.",
+    "eligibility": "For students at institutions covered by NII agreements. Confirm degree-level eligibility and nomination with your home office.",
+    "research": "Each call lists projects and supervisors.",
+    "route": "Check your institutional deadline and nomination process, then follow the current NII call.",
+    "notes": "The linked call covers the second 2026 round.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Master’s, PhD"
+  },
+  "city": "Токио",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Работа над темой из списка проектов Национального института информатики.",
+  "eligibility": "Маршрут для студентов учреждений, участвующих в соглашениях NII. Сверь ступень и право на номинацию в международном офисе своего вуза.",
+  "research": "Темы и руководители опубликованы для каждого раунда.",
+  "route": "Запроси внутренний срок и условия номинации. Затем используй инструкцию текущего раунда NII.",
+  "notes": "Источник карточки описывает второй конкурс 2026 года.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "agreement",
+      "ru": "Проверь соглашение с NII",
+      "en": "Check institutional agreement"
+    },
+    {
+      "id": "projects",
+      "ru": "Выбери исследовательские темы",
+      "en": "Select research topics"
+    },
+    {
+      "id": "submit",
+      "ru": "Пройди внутренний отбор и подай пакет",
+      "en": "Complete internal selection and submit"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "astar-sipga",
+  "title": "Singapore International Pre-Graduate Award · SIPGA",
+  "org": "Agency for Science, Technology and Research",
+  "region": "SG",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.a-star.edu.sg/gis/join-us/students",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Singapore",
+    "period": "Next intake dates are pending.",
+    "description": "Research attachment at an A*STAR institute under the international SIPGA route.",
+    "eligibility": "Confirm study year, international eligibility and current process with the host institute.",
+    "research": "Research areas and terms depend on the host A*STAR institute.",
+    "route": "Start from the Students page and confirm the current SIPGA instructions for the host.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Сингапур",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Исследовательская стажировка в институте A*STAR по международному студенческому маршруту SIPGA.",
+  "eligibility": "Уточни допустимый курс, статус иностранного кандидата и текущий порядок подачи у выбранного института.",
+  "research": "Условия и темы зависят от принимающего института A*STAR.",
+  "route": "Начни со страницы Students и проверь актуальную ссылку SIPGA по выбранной группе.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

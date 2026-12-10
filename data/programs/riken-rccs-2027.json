@@ -1,0 +1,94 @@
+{
+  "id": "riken-rccs-2027",
+  "title": "RIKEN R-CCS International HPC Computational Science Internship · Term 2 2027",
+  "org": "RIKEN Center for Computational Science",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Информатика",
+    "Симуляция",
+    "Математика"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.r-ccs.riken.jp/en/outreach/schools/20270413-1223/index.html",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf",
+      "label": "Список групп R-CCS 2027 (PDF)"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "2027 R-CCS team roster (PDF)"
+    ],
+    "city": "Kobe, Tokyo or Wako",
+    "period": "Up to 85 days between 3 August and 23 December 2027",
+    "description": "An on-site research internship in high-performance computational science.",
+    "eligibility": "Primarily for PhD students at universities outside Japan. Undergraduates and master’s students may apply to teams that explicitly accept them. Remain enrolled throughout.",
+    "research": "Use the team roster to check locations, eligibility and topics, and explain the fit of both team choices.",
+    "route": "Use the Term 2 form. Overseas applicants should allow approximately four months after selection for administrative and immigration procedures.",
+    "notes": "Term 1 closed on 1 December 2026. This record covers Term 2.",
+    "language": "Confirm the working language with the team.",
+    "funding": "Round-trip travel, furnished accommodation and JPY 3,000 per attendance day. Commuting reimbursed up to JPY 45,000 per month.",
+    "audienceLabel": "Undergraduate, Master’s, PhD",
+    "zone": "JST (UTC+9)",
+    "fundingLabel": "JPY 3,000 per day, travel and housing"
+  },
+  "city": "Кобе, Токио или Вако",
+  "period": "До 85 дней с 3 августа по 23 декабря 2027",
+  "description": "Очная исследовательская стажировка по высокопроизводительным вычислениям.",
+  "eligibility": "Основная аудитория — аспиранты зарубежных вузов. Бакалавры и магистранты могут податься в группы, которые прямо указали такой допуск. Сохраняй статус студента весь срок.",
+  "research": "Проверь PDF с командами и площадками. Для первого и второго выбора нужно объяснить интерес к проекту.",
+  "route": "Загрузи материалы через форму второго периода. Для оформления после отбора участникам из-за рубежа нужно закладывать примерно четыре месяца.",
+  "notes": "Первый период закрыл приём 1 декабря 2026. Срок этой карточки относится ко второму периоду.",
+  "language": "Рабочий язык уточни по команде.",
+  "funding": "Оплачивают перелёт туда и обратно, предоставляют меблированное жильё и ¥3 000 за день присутствия. Проезд компенсируют до ¥45 000 в месяц.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "teams",
+      "ru": "Выбери две принимающие группы",
+      "en": "Choose two host teams"
+    },
+    {
+      "id": "motivation",
+      "ru": "Опиши мотивацию для обеих групп",
+      "en": "Explain fit for both teams",
+      "guide": {
+        "ru": "Для каждой укажи направление, причину выбора и желаемые сроки. Допустим PDF или DOCX.",
+        "en": "State the field, motivation and preferred period for both teams. PDF or DOCX is accepted.",
+        "source": 0
+      }
+    },
+    {
+      "id": "research-record",
+      "ru": "Подготовь описание исследовательских достижений",
+      "en": "Prepare a summary of research achievements"
+    },
+    {
+      "id": "submit",
+      "ru": "Загрузи документы до полудня по JST",
+      "en": "Upload by noon JST"
+    }
+  ],
+  "deadline": "2027-02-08",
+  "time": "12:00",
+  "zone": "JST (UTC+9)",
+  "fundingLabel": "¥3 000 за день, дорога и жильё",
+  "researchSources": [
+    1
+  ]
+}

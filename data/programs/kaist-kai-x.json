@@ -33,6 +33,10 @@
     {
       "label": "Инструкция по подаче в 2026 году",
       "url": "https://kai-x.kaist.ac.kr/experience-announcements/view/id/5"
+    },
+    {
+      "label": "Объявления и результаты KAI-X",
+      "url": "https://kai-x.kaist.ac.kr/experience-announcements"
     }
   ],
   "status": "pending",
@@ -51,8 +55,10 @@
     "route": "Check the KAIST KAI-X announcements and follow the instructions for the new intake.",
     "sourceLabels": [
       "KAI-X research internship",
-      "2026 application instructions"
-    ]
+      "2026 application instructions",
+      "KAI-X announcements and results"
+    ],
+    "notes": "In 2026 applications ran from 19 January to 15 February. The checked sources do not yet list 2027 dates or hosts."
   },
   "checklist": [
     {
@@ -101,5 +107,7 @@
   "researchSources": [
     0,
     1
-  ]
+  ],
+  "checked": "2026-12-11",
+  "notes": "В 2026 заявки принимали с 19 января по 15 февраля. Даты и группы 2027 пока не опубликованы в проверенных источниках."
 }

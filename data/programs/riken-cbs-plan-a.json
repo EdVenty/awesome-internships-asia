@@ -1,0 +1,80 @@
+{
+  "id": "riken-cbs-plan-a",
+  "title": "RIKEN CBS Summer Program · Plan A 2027",
+  "org": "RIKEN Center for Brain Science",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Биология",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "partial",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://cbs.riken.jp/en/summer/apply.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Wako",
+    "period": "8 June–5 August 2027",
+    "description": "A neuroscience laboratory internship. Plan A also includes the summer lecture course.",
+    "eligibility": "Check the CBS rules for eligible affiliations and enrolment. High school pupils are excluded. Non-Japanese applicants need a valid passport and, where required, a visa.",
+    "research": "Review the Plan A host laboratory list for potential placements.",
+    "route": "Apply online and ask your academic supervisor to upload one recommendation via their separate link by the same deadline.",
+    "language": "Check the application instructions for document language.",
+    "funding": "Travel and accommodation support may be considered for applicants without external funding or salary.",
+    "audienceLabel": "Undergraduate, Master’s, PhD",
+    "zone": "JST (UTC+9)",
+    "fundingLabel": "Conditional travel and housing support"
+  },
+  "city": "Вако",
+  "period": "8 июня – 5 августа 2027",
+  "description": "Лабораторная стажировка по наукам о мозге. Plan A включает летнюю серию лекций.",
+  "eligibility": "Сверь категорию и статус обучения по правилам CBS. Школьники не допускаются. Иностранным участникам нужен действующий паспорт и при необходимости виза.",
+  "research": "Программа распределяет участников по принимающим группам. Проверь список лабораторий для Plan A.",
+  "route": "Подай онлайн. Академический руководитель загружает одну рекомендацию по отдельной ссылке до общего дедлайна.",
+  "language": "Проверь язык документов в разделе подачи.",
+  "funding": "Поддержка перелёта и проживания может предоставляться при отсутствии внешнего финансирования или зарплаты.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "lab",
+      "ru": "Выбери исследовательские группы Plan A",
+      "en": "Choose Plan A research groups"
+    },
+    {
+      "id": "referee",
+      "ru": "Запроси рекомендацию",
+      "en": "Request a recommendation",
+      "guide": {
+        "ru": "Руководитель должен сам загрузить письмо по ссылке из уведомления.",
+        "en": "Your supervisor uploads the letter directly through the emailed link.",
+        "source": 0
+      }
+    },
+    {
+      "id": "submit",
+      "ru": "Подай заявку и проверь письмо в личном кабинете",
+      "en": "Submit and check the reference status"
+    }
+  ],
+  "opens": "2026-11-09",
+  "openTime": "09:00",
+  "deadline": "2027-01-08",
+  "time": "09:00",
+  "zone": "JST (UTC+9)",
+  "fundingLabel": "Поддержка по условиям отбора"
+}

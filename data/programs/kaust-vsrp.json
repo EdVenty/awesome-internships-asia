@@ -1,0 +1,84 @@
+{
+  "id": "kaust-vsrp",
+  "title": "Visiting Student Research Program · VSRP",
+  "org": "King Abdullah University of Science and Technology",
+  "region": "SA",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Информатика",
+    "Инженерия",
+    "ИИ и ML",
+    "Энергетика"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+03:00",
+  "sources": [
+    {
+      "url": "https://admissions.kaust.edu.sa/study/internships",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://cemse.kaust.edu.sa/internship-opportunities",
+      "label": "Проекты факультета CEMSE"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "CEMSE internship projects"
+    ],
+    "city": "Thuwal",
+    "period": "2–6 months with year-round applications",
+    "description": "A lab internship on a listed KAUST project with flexible starting dates.",
+    "eligibility": "Open to STEM undergraduates from year three and master’s students. Current doctoral candidates and KAUST students or alumni are excluded. Check GPA and recent-graduate rules in the FAQ.",
+    "research": "The catalogue lists more than 100 projects. Use the CEMSE listings for computing, modelling and engineering.",
+    "route": "Select a project and apply from its listing. Verify dates and documents in the Apply section.",
+    "language": "Working English is required. Check the project form for documentary evidence.",
+    "funding": "USD 1,000 per month, housing and round-trip flights. KAUST covers tuition.",
+    "audienceLabel": "Undergraduate, Master’s",
+    "fundingLabel": "USD 1,000/month, housing and flights"
+  },
+  "city": "Туваль",
+  "period": "2–6 месяцев, круглогодичная подача",
+  "description": "Стажировка по одному из исследовательских проектов KAUST с гибким сроком начала.",
+  "eligibility": "Бакалавры STEM с 3-го курса и магистранты. Действующие аспиранты, студенты и выпускники KAUST исключены. Сверь требования к GPA и статусу недавнего выпускника по FAQ.",
+  "research": "В каталоге более 100 проектов. Для информатики, математического моделирования и инженерии открой отдельный каталог CEMSE.",
+  "route": "Выбери проект и подай через его страницу. Проверь сроки и полный пакет документов в разделе Apply.",
+  "language": "Нужен рабочий английский. Сверь требования к языковым документам в форме проекта.",
+  "funding": "USD 1 000 в месяц, жильё и перелёт туда и обратно. KAUST покрывает обучение.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "project",
+      "ru": "Выбери проект и согласуй сроки",
+      "en": "Choose a project and check dates"
+    },
+    {
+      "id": "transcript",
+      "ru": "Подготовь академическую выписку",
+      "en": "Prepare your transcript"
+    },
+    {
+      "id": "documents",
+      "ru": "Сверь паспорт, CV и остальные документы по форме KAUST",
+      "en": "Check passport, CV and other documents in the KAUST application"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай заявку на странице проекта",
+      "en": "Apply from the project page"
+    }
+  ],
+  "costType": "free",
+  "fundingLabel": "USD 1 000/мес., жильё и перелёт",
+  "researchSources": [
+    1
+  ]
+}

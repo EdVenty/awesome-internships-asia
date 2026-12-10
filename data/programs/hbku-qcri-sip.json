@@ -1,0 +1,62 @@
+{
+  "id": "hbku-qcri-sip",
+  "title": "QCRI Summer Internship Programme",
+  "org": "Hamad Bin Khalifa University · Qatar Computing Research Institute",
+  "region": "QA",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Информатика",
+    "ИИ и ML",
+    "Компьютерное зрение"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+03:00",
+  "sources": [
+    {
+      "url": "https://www.hbku.edu.qa/en/academic-events/QCRI-SIP26",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Doha",
+    "period": "Next intake dates are pending.",
+    "description": "A computing research placement with QCRI.",
+    "eligibility": "Check study-year and international eligibility in the next call.",
+    "research": "Projects are led by researchers at Qatar Computing Research Institute.",
+    "route": "Use the QCRI announcement and linked application form.",
+    "notes": "The link covers the completed 2026 intake.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Доха",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Практика по вычислительным исследованиям в QCRI.",
+  "eligibility": "Проверь требования по курсу и допуск зарубежных кандидатов в следующем объявлении.",
+  "research": "Проекты ведут исследователи Qatar Computing Research Institute.",
+  "route": "Смотри объявление QCRI и его форму подачи.",
+  "notes": "Ссылка ведёт на завершённый набор 2026.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "project",
+      "ru": "Найди подходящую тему в перечне QCRI",
+      "en": "Identify a suitable QCRI project"
+    },
+    {
+      "id": "eligibility",
+      "ru": "Сверь требования по вузу и статусу в Катаре",
+      "en": "Check institution and Qatar status requirements"
+    }
+  ]
+}

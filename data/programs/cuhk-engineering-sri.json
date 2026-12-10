@@ -1,0 +1,66 @@
+{
+  "id": "cuhk-engineering-sri",
+  "title": "Engineering Summer Research Internship",
+  "org": "The Chinese University of Hong Kong · Faculty of Engineering",
+  "region": "HK",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Робототехника"
+  ],
+  "languageType": "varies",
+  "fundingType": "partial",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.erg.cuhk.edu.hk/erg/SummerResearchInternship",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "An internal research internship run by CUHK’s Faculty of Engineering.",
+    "eligibility": "Open only to non-final-year CUHK engineering undergraduates with a CGPA of at least 3.4. More advanced students receive priority.",
+    "research": "The project is arranged with a Faculty of Engineering supervisor.",
+    "route": "Arrange a project with a CUHK engineering professor, prepare a one-page proposal and upload the signed application and endorsed proposal as a PDF.",
+    "funding": "Grant terms depend on the track and completion of the report and poster.",
+    "audienceLabel": "CUHK engineering undergraduates",
+    "fundingLabel": "Conditional grant"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Внутренняя исследовательская стажировка инженерного факультета CUHK.",
+  "eligibility": "Только бакалавры инженерного факультета CUHK до выпускного курса, с CGPA от 3,4. Приоритет у студентов старших курсов.",
+  "research": "Проект согласуется с руководителем Faculty of Engineering.",
+  "route": "Согласуй проект с преподавателем инженерного факультета CUHK, подготовь одностраничное предложение и отправь подписанную форму и одобренное предложение в PDF.",
+  "funding": "Условия гранта зависят от трека и выполнения требований к отчёту и постеру.",
+  "audienceLabel": "Бакалавры инженерного факультета CUHK",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Подтверди, что учишься на инженерном факультете CUHK до выпускного курса и CGPA не ниже 3,4",
+      "en": "Confirm CUHK engineering enrolment, non-final-year status and a CGPA of at least 3.4"
+    },
+    {
+      "id": "proposal",
+      "ru": "Согласуй предложение с руководителем",
+      "en": "Agree your proposal with a supervisor"
+    },
+    {
+      "id": "report",
+      "ru": "Сверь требования к отчёту и постеру",
+      "en": "Check report and poster requirements"
+    }
+  ],
+  "fundingLabel": "Грант по условиям программы"
+}

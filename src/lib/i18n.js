@@ -1,7 +1,7 @@
-export const flags = { JP: '🇯🇵', CN: '🇨🇳', KR: '🇰🇷', HK: '🇭🇰', TW: '🇹🇼', SG: '🇸🇬', AE: '🇦🇪' };
+export const flags = { JP: '🇯🇵', CN: '🇨🇳', KR: '🇰🇷', HK: '🇭🇰', TW: '🇹🇼', SG: '🇸🇬', AE: '🇦🇪', IN: '🇮🇳', VN: '🇻🇳', SA: '🇸🇦', IL: '🇮🇱', TH: '🇹🇭', MY: '🇲🇾', QA: '🇶🇦', TR: '🇹🇷', KZ: '🇰🇿', PH: '🇵🇭', ID: '🇮🇩' };
 const regions = {
-  en: { JP: 'Japan', CN: 'China', KR: 'South Korea', HK: 'Hong Kong', TW: 'Taiwan', SG: 'Singapore', AE: 'UAE' },
-  ru: { JP: 'Япония', CN: 'Китай', KR: 'Южная Корея', HK: 'Гонконг', TW: 'Тайвань', SG: 'Сингапур', AE: 'ОАЭ' },
+  en: { JP: 'Japan', CN: 'China', KR: 'South Korea', HK: 'Hong Kong', TW: 'Taiwan', SG: 'Singapore', AE: 'UAE', IN: 'India', VN: 'Vietnam', SA: 'Saudi Arabia', IL: 'Israel', TH: 'Thailand', MY: 'Malaysia', QA: 'Qatar', TR: 'Türkiye', KZ: 'Kazakhstan', PH: 'Philippines', ID: 'Indonesia' },
+  ru: { JP: 'Япония', CN: 'Китай', KR: 'Южная Корея', HK: 'Гонконг', TW: 'Тайвань', SG: 'Сингапур', AE: 'ОАЭ', IN: 'Индия', VN: 'Вьетнам', SA: 'Саудовская Аравия', IL: 'Израиль', TH: 'Таиланд', MY: 'Малайзия', QA: 'Катар', TR: 'Турция', KZ: 'Казахстан', PH: 'Филиппины', ID: 'Индонезия' },
 };
 export const messages = {
   en: {
@@ -73,6 +73,6 @@ const topicsEn = {
   'Инженерия':'Engineering', 'Информатика':'Computer science', 'Компьютерное зрение':'Computer vision',
   'Математика':'Mathematics', 'Материаловедение':'Materials science', 'Науки о Земле':'Earth science',
   'Робототехника':'Robotics', 'Симуляция':'Simulation', 'Физика':'Physics', 'Химия':'Chemistry',
-  'Экология':'Ecology', 'Энергетика':'Energy',
+  'Экология':'Ecology', 'Энергетика':'Energy', 'Экономика':'Economics',
 };
 export const topicName = (locale, topic) => locale === 'en' ? topicsEn[topic] || topic : topic;

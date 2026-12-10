@@ -1,0 +1,74 @@
+{
+  "id": "kaist-visual-ai",
+  "title": "KAIST Visual AI Group Internship · Winter 2026–27",
+  "org": "KAIST · Visual AI Group",
+  "region": "KR",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Компьютерное зрение",
+    "3D-графика",
+    "ИИ и ML",
+    "Робототехника"
+  ],
+  "languageType": "varies",
+  "fundingType": "partial",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "closed",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://visualai.kaist.ac.kr/internship/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Daejeon",
+    "period": "28 December 2026–26 February 2027, at least eight weeks on site",
+    "description": "Lab research project, paper discussions and Visual AI seminars.",
+    "eligibility": "Requires experience developing deep-learning methods. Relevant courses and availability for continued research are preferred.",
+    "research": "Topics include world models, policy learning, spatial intelligence and 3D understanding. Applicants may pitch a project.",
+    "route": "Use the lab form. A transcript is required and a CV is recommended.",
+    "notes": "The winter deadline was 7 November 2026. A later call remains unconfirmed.",
+    "funding": "Computing resources are provided. Applicants enrolled outside Korea cannot be paid.",
+    "audienceLabel": "Undergraduate, Master’s",
+    "zone": "KST (UTC+9)",
+    "fundingLabel": "Pay depends on institution location"
+  },
+  "city": "Тэджон",
+  "period": "28 декабря 2026 – 26 февраля 2027, не менее восьми недель очно",
+  "description": "Лабораторный проект, обсуждения научных статей и семинары по Visual AI.",
+  "eligibility": "Нужен опыт разработки методов глубокого обучения. Предпочтителен опыт курсов по генеративным моделям и ML для 3D-данных и возможность продолжить работу после стажировки.",
+  "research": "Группа перечисляет world models, обучение политик, пространственный интеллект и 3D-понимание. Можно предложить свой проект.",
+  "route": "Заполнить форму лаборатории. Транскрипт обязателен, CV рекомендуют.",
+  "notes": "Дедлайн зимнего набора прошёл 7 ноября 2026. Срок нового набора не подтверждён.",
+  "funding": "Лаборатория предоставляет вычислительные ресурсы. Оплата недоступна студентам, обучающимся за пределами Кореи.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "transcript",
+      "ru": "Приложи копию транскрипта",
+      "en": "Attach your transcript"
+    },
+    {
+      "id": "cv",
+      "ru": "Опиши проекты и навыки программирования в CV",
+      "en": "Cover relevant projects and programming skills in your CV"
+    },
+    {
+      "id": "plan",
+      "ru": "Предложи проект и подтверди доступность для очной работы",
+      "en": "Pitch a project and confirm on-site availability"
+    }
+  ],
+  "deadline": "2026-11-07",
+  "time": "23:59",
+  "zone": "KST (UTC+9)",
+  "fundingLabel": "Оплата зависит от страны вуза"
+}

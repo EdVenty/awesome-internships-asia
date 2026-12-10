@@ -1,0 +1,72 @@
+{
+  "id": "cuhk-surp",
+  "title": "Summer Undergraduate Research Programme · SURP",
+  "org": "The Chinese University of Hong Kong",
+  "region": "HK",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Физика",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.summer.cuhk.edu.hk/surp/",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://www.summer.cuhk.edu.hk/surp_project/",
+      "label": "Каталог проектов SURP"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "SURP project catalogue"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "Summer research with a CUHK faculty mentor.",
+    "eligibility": "For undergraduates at overseas institutions. Check study year, grades and nomination with your university.",
+    "research": "Projects are listed by faculty and subject.",
+    "route": "Review projects, costs and the home-institution route before applying.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя работа с учёным CUHK над выбранным проектом.",
+  "eligibility": "Бакалавры зарубежных вузов. Проверь требования к курсу, успеваемости и номинации для своего университета.",
+  "research": "Проекты публикуются по факультетам и направлениям.",
+  "route": "Сверь проекты, стоимость и процедуру для своего вуза. Подай через официальный маршрут SURP.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "project",
+      "ru": "Выбери проект из каталога",
+      "en": "Choose a project from the catalogue"
+    },
+    {
+      "id": "nomination",
+      "ru": "Проверь маршрут номинации",
+      "en": "Check the nomination route"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь документы через SURP",
+      "en": "Submit through SURP"
+    }
+  ],
+  "researchSources": [
+    1
+  ]
+}

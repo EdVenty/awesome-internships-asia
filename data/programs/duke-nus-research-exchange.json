@@ -1,0 +1,58 @@
+{
+  "id": "duke-nus-research-exchange",
+  "title": "Duke–NUS Research Exchange Program 2027",
+  "org": "Duke University and Duke–NUS Medical School",
+  "region": "SG",
+  "audience": [
+    "phd"
+  ],
+  "tags": [
+    "Биология",
+    "Биотехнологии"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://medschool.duke.edu/education/international-experiences/office-duke-nus-affairs/partnership-pathways/research-0",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Singapore",
+    "period": "Next intake dates are pending.",
+    "description": "Partner research exchange with Duke–NUS.",
+    "eligibility": "The 2027 call is published through Duke. Check qualifying programs and affiliation with the Office of Duke–NUS Affairs.",
+    "research": "Agree the project with host investigators.",
+    "route": "Follow the 2027 instructions from the Office of Duke–NUS Affairs.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "PhD"
+  },
+  "city": "Сингапур",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Партнёрский исследовательский обмен с Duke–NUS.",
+  "eligibility": "Объявление 2027 опубликовано через Duke. Проверь допустимые программы и статус участия у Office of Duke–NUS Affairs.",
+  "research": "Проект согласуется с принимающими исследователями.",
+  "route": "Подай по инструкции 2027 через Office of Duke–NUS Affairs.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Аспирантура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

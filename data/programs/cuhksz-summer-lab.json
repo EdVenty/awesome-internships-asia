@@ -1,0 +1,59 @@
+{
+  "id": "cuhksz-summer-lab",
+  "title": "Summer Lab Research Programme",
+  "org": "The Chinese University of Hong Kong, Shenzhen",
+  "region": "CN",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Физика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.ualberta.ca/en/international/global-learning/go-abroad/programs/cuhk-shenzhen-slr.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Shenzhen",
+    "period": "Next intake dates are pending.",
+    "description": "Summer research in a CUHK–Shenzhen laboratory.",
+    "eligibility": "The documented route is through a partner university. Confirm direct application and other institutions with the host.",
+    "research": "Project and supervisor depend on the host roster.",
+    "route": "Start with your exchange office and the partner-route instructions.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Шэньчжэнь",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя исследовательская работа в лаборатории CUHK–Shenzhen.",
+  "eligibility": "Найден маршрут через партнёрский университет. Прямую подачу и допуск иных вузов уточни у принимающей стороны.",
+  "research": "Тема и руководитель зависят от перечня принимающих групп.",
+  "route": "Начни с международного офиса своего вуза и инструкции партнёрского маршрута.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

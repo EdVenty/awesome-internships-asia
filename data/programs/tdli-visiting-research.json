@@ -1,0 +1,60 @@
+{
+  "id": "tdli-visiting-research",
+  "title": "Tsung-Dao Lee Institute Visiting Students",
+  "org": "Shanghai Jiao Tong University · Tsung-Dao Lee Institute",
+  "region": "CN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Физика",
+    "Математика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://tdli.sjtu.edu.cn/en/study/page/10332?rootid=10344",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Shanghai",
+    "period": "Dates are arranged with the host.",
+    "description": "Research visit at the Tsung-Dao Lee Institute for fundamental physics.",
+    "eligibility": "Check study level and enrolment under the Visiting Students rules.",
+    "research": "Choose a research area and prospective TDLI supervisor.",
+    "route": "Arrange a host and follow the TDLI procedure.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Шанхай",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Исследовательский визит в институт фундаментальной физики TDLI.",
+  "eligibility": "Требования к ступени и действующему обучению сверяй по правилам Visiting Students.",
+  "research": "Выбери направление и потенциального руководителя TDLI.",
+  "route": "Согласуй принимающую группу и используй инструкцию TDLI.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

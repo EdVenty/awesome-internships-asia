@@ -1,0 +1,61 @@
+{
+  "id": "tiktok-apac-early-careers",
+  "title": "TikTok Early Careers · APAC Internships",
+  "org": "TikTok",
+  "region": "SG",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "ИИ и ML"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://lifeattiktok.com/earlycareers/apac",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Singapore and other APAC sites",
+    "period": "Dates are arranged with the host.",
+    "description": "Engineering and product placements across APAC.",
+    "eligibility": "Work authorisation, graduation timing and background vary by role.",
+    "research": "Technical duties depend on team and location.",
+    "route": "Use the Internship and location filters in Early Careers.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Сингапур и другие площадки APAC",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Практика в инженерных и продуктовых командах APAC.",
+  "eligibility": "Право на работу, дата выпуска и профиль определяются конкретной вакансией.",
+  "research": "Технические задачи указаны по команде и стране.",
+  "route": "Используй фильтры Internship и региона в Early Careers.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

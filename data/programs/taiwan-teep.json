@@ -1,0 +1,68 @@
+{
+  "id": "taiwan-teep",
+  "title": "Taiwan Experience Education Program · TEEP",
+  "org": "Taiwan Ministry of Education",
+  "region": "TW",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://teep.studyintaiwan.org/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Taiwan, by project",
+    "period": "Dates are arranged with the host.",
+    "description": "Catalogue of short-term inbound placements at Taiwanese universities.",
+    "eligibility": "For international candidates. Study level, subject and other requirements are project-specific.",
+    "research": "Search by institution, topic and dates. Apply to a specific host project.",
+    "route": "Follow the form or contact instructions on the project listing.",
+    "language": "Working language varies by project.",
+    "funding": "Funding is project-specific.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Тайвань, по проекту",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Каталог входящих краткосрочных стажировок в тайваньских вузах.",
+  "eligibility": "Для иностранных кандидатов. Уровень образования, профиль и другие критерии определяет проект.",
+  "research": "Поиск по университету, теме и срокам. Подача в конкретную группу.",
+  "route": "Открой страницу проекта и используй контакты или форму принимающего вуза.",
+  "language": "Рабочий язык указан по проекту.",
+  "funding": "Размер и доступность поддержки определяет проект.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "project",
+      "ru": "Отбери проект по курсу и датам",
+      "en": "Filter projects by eligibility and dates"
+    },
+    {
+      "id": "budget",
+      "ru": "Проверь выплаты и жильё в карточке проекта",
+      "en": "Check funding and accommodation on the listing"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по инструкции проекта",
+      "en": "Apply under the project's instructions"
+    }
+  ]
+}

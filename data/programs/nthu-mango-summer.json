@@ -1,0 +1,59 @@
+{
+  "id": "nthu-mango-summer",
+  "title": "NTHU Mango Summer Program 2027",
+  "org": "National Tsing Hua University",
+  "region": "TW",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.inter.chula.ac.th/funding-opportunity/41227/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hsinchu",
+    "period": "Next intake dates are pending.",
+    "description": "NTHU summer programme. Research availability depends on the track.",
+    "eligibility": "A partner-route announcement is available. Verify nomination and eligibility with your institution.",
+    "research": "Confirm the chosen track includes a research or laboratory component.",
+    "route": "Use your institution’s instructions and the NTHU guidelines.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Синьчжу",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя программа NTHU. Возможность исследовательской работы зависит от трека.",
+  "eligibility": "Доступность подтверждена в объявлении принимающего партнёрского маршрута. Уточни номинацию и условия своего вуза.",
+  "research": "Сверь содержание выбранного трека и наличие лабораторного компонента.",
+  "route": "Используй инструкцию своего университета и правила NTHU.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

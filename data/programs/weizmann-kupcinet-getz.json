@@ -1,0 +1,85 @@
+{
+  "id": "weizmann-kupcinet-getz",
+  "title": "Kupcinet–Getz International Summer Program 2027",
+  "org": "Weizmann Institute of Science",
+  "region": "IL",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Физика",
+    "Математика",
+    "Химия",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+02:00",
+  "sources": [
+    {
+      "url": "https://info.weizmann.ac.il/en/kupcinet-getz-international-summer-program/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Rehovot",
+    "period": "15 June–10 August 2027",
+    "description": "A laboratory project, interdisciplinary lectures and a closing mini-symposium.",
+    "eligibility": "For undergraduates in relevant majors with at least 3.6/4.0 or equivalent in major courses. Check year-of-study and prior-degree rules.",
+    "research": "Projects in natural and exact sciences with a host research group.",
+    "route": "Apply online with a CV, transcripts, motivation and recommendations.",
+    "notes": "The deadline is 20 January. Check the portal for the cutoff and note separate residence dates.",
+    "language": "Fluent English is required as the programme language.",
+    "funding": "USD 1,100 in two instalments, up to USD 400 towards flights and free accommodation for international participants.",
+    "audienceLabel": "Undergraduate",
+    "zone": "Israel (UTC+2 in January)",
+    "fundingLabel": "USD 1,100, housing and airfare support"
+  },
+  "city": "Реховот",
+  "period": "15 июня – 10 августа 2027",
+  "description": "Лабораторный проект, междисциплинарные лекции и итоговый мини-симпозиум.",
+  "eligibility": "Для бакалавров профильных специальностей. GPA по специальности от 3,6/4,0 или эквивалент. Проверь критерии по текущему курсу и предыдущим степеням.",
+  "research": "Проекты в естественных и точных науках с принимающей исследовательской группой.",
+  "route": "Заполни онлайн-заявку. Подготовь CV, транскрипт, мотивацию и рекомендации.",
+  "notes": "Дедлайн 20 января. Сверь время в форме. На странице отдельно приведены даты заезда и выезда.",
+  "language": "Свободный английский — язык программы.",
+  "funding": "USD 1 100 двумя выплатами, до USD 400 на перелёт и бесплатное размещение для международных участников.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "cv",
+      "ru": "Подготовь CV",
+      "en": "Prepare your CV"
+    },
+    {
+      "id": "transcript",
+      "ru": "Собери выписки с оценками",
+      "en": "Collect transcripts"
+    },
+    {
+      "id": "statement",
+      "ru": "Напиши мотивационное письмо",
+      "en": "Write a motivation letter"
+    },
+    {
+      "id": "references",
+      "ru": "Запроси рекомендации",
+      "en": "Request recommendations"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай комплект через официальный портал",
+      "en": "Submit through the official portal"
+    }
+  ],
+  "deadline": "2027-01-20",
+  "zone": "Израиль (UTC+2 в январе)",
+  "costType": "free",
+  "fundingLabel": "USD 1 100, жильё и часть перелёта"
+}

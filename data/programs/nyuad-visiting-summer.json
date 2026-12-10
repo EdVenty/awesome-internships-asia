@@ -1,0 +1,75 @@
+{
+  "id": "nyuad-visiting-summer",
+  "title": "Visiting Student Summer Undergraduate Research Program 2027 · UAE-Based Students",
+  "org": "NYU Abu Dhabi",
+  "region": "AE",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+04:00",
+  "sources": [
+    {
+      "url": "https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Abu Dhabi",
+    "period": "June–23 July 2027, seven weeks",
+    "description": "On-site faculty research projects at NYU Abu Dhabi.",
+    "eligibility": "Full-time undergraduates at UAE universities with UAE citizenship or a valid UAE residence visa. The programme primarily targets sophomores and juniors. The target GPA is above 3.3, with exceptions at the supervisor’s discretion.",
+    "research": "Projects are listed by division with supervisor, duties and requirements.",
+    "route": "Apply by 15 February at 17:00 GST. You can apply for up to three projects, with a separate application for each.",
+    "funding": "Campus-based participants are offered USD 150 per week and accommodation if needed.",
+    "audienceLabel": "Undergraduates at UAE universities",
+    "zone": "GST (UTC+4)",
+    "fundingLabel": "USD 150 per week and conditional housing"
+  },
+  "city": "Абу-Даби",
+  "period": "Июнь – 23 июля 2027, семь недель",
+  "description": "Очные исследовательские проекты с преподавателями NYU Abu Dhabi.",
+  "eligibility": "Очные бакалавры вузов ОАЭ с гражданством ОАЭ или действующей резидентской визой. Программа рассчитана прежде всего на 2–3 курсы. Целевой GPA выше 3,3, исключения возможны по решению руководителя.",
+  "research": "Проекты опубликованы по факультетам. У каждого указаны руководитель, обязанности и требования.",
+  "route": "Подай до 15 февраля, 17:00 GST. Можно выбрать до трёх проектов, на каждый нужна отдельная заявка.",
+  "funding": "Для участников, работающих на кампусе, заявлены USD 150 в неделю и жильё при необходимости.",
+  "audienceLabel": "Бакалавры вузов ОАЭ",
+  "checklist": [
+    {
+      "id": "visa",
+      "ru": "Подтверди действующий статус в ОАЭ",
+      "en": "Confirm valid UAE residential status"
+    },
+    {
+      "id": "project",
+      "ru": "Выбери проект по специализации",
+      "en": "Choose a project aligned with your degree"
+    },
+    {
+      "id": "insurance",
+      "ru": "Подготовь страхование на весь срок",
+      "en": "Arrange insurance for the full placement"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь заявку до срока своего маршрута",
+      "en": "Apply before your route’s cutoff"
+    }
+  ],
+  "deadline": "2027-02-15",
+  "time": "17:00",
+  "zone": "GST (UTC+4)",
+  "fundingLabel": "USD 150 в неделю и жильё по условиям"
+}

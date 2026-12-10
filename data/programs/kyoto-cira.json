@@ -1,0 +1,60 @@
+{
+  "id": "kyoto-cira",
+  "title": "CiRA Research Internship Program 2027",
+  "org": "Kyoto University · CiRA",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Биология",
+    "Биотехнологии"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://ciraweb2.cira.kyoto-u.ac.jp/e/education/internship.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Kyoto",
+    "period": "1–6 consecutive weeks in summer 2027",
+    "description": "Laboratory experience at Kyoto University’s iPS cell research centre.",
+    "eligibility": "Check the eligible study year and background in the 2027 call.",
+    "research": "The project and available dates depend on the CiRA laboratory.",
+    "route": "Follow the 2027 instructions and check the lab’s availability.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Киото",
+  "period": "1–6 недель подряд летом 2027",
+  "description": "Лабораторная практика в Центре исследований индуцированных плюрипотентных стволовых клеток.",
+  "eligibility": "Проверь допустимый курс и профиль по объявлению 2027.",
+  "research": "Тема и доступные даты зависят от лаборатории CiRA.",
+  "route": "Используй инструкцию набора 2027 и проверь доступность группы на выбранные недели.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "lab",
+      "ru": "Выбери лабораторию и недели",
+      "en": "Select a lab and dates"
+    },
+    {
+      "id": "submit",
+      "ru": "Заполни заявку по инструкции CiRA",
+      "en": "Apply under the CiRA instructions"
+    }
+  ]
+}

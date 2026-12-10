@@ -1,0 +1,85 @@
+{
+  "id": "nus-iris",
+  "title": "Internship and Research Immersion in Singapore · IRIS@NUS 2027",
+  "org": "National University of Singapore",
+  "region": "SG",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://nusgs.nus.edu.sg/page/irisnus/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Singapore",
+    "period": "24 May–23 July, 2 August–1 October or 2 August–29 October 2027",
+    "description": "A supervised research attachment run by NUS Graduate School, with exposure to its graduate programmes.",
+    "eligibility": "Minimum overall or major GPA of 3.5/4.0. Undergraduates must complete two years by the start. Current NUS students are ineligible.",
+    "research": "Check available dates and the projects and supervisors linked from the programme page. The May intake has more places.",
+    "route": "Apply through the portal and verify that both references arrive by 15 January.",
+    "notes": "Results are expected the week of 5 April.",
+    "language": "Check English evidence in the application form.",
+    "funding": "SGD 1,200 per month, SGD 600 travel allowance and complimentary campus accommodation.",
+    "audienceLabel": "Undergraduate, Master’s",
+    "zone": "SGT (UTC+8)",
+    "fundingLabel": "SGD 1,200/month, travel and housing"
+  },
+  "city": "Сингапур",
+  "period": "24 мая – 23 июля, 2 августа – 1 октября или 2 августа – 29 октября 2027",
+  "description": "Исследовательская стажировка NUS Graduate School с наставником и возможностью познакомиться с магистратурой и аспирантурой NUS.",
+  "eligibility": "Общий GPA или GPA по специальности от 3,5/4,0. Бакалаврам нужно завершить два года обучения к старту. Действующие студенты NUS не допускаются.",
+  "research": "Выбери доступные сроки и изучи проекты и руководителей на странице программы. Мест в майском потоке больше.",
+  "route": "Подай заявку через портал и проверь поступление двух рекомендаций к 15 января.",
+  "notes": "Результаты ожидаются на неделе 5 апреля.",
+  "language": "Сверь требования к английскому в форме.",
+  "funding": "SGD 1 200 в месяц, SGD 600 на дорогу и бесплатное размещение на кампусе.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "period",
+      "ru": "Выбери подходящие даты",
+      "en": "Choose feasible dates",
+      "guide": {
+        "ru": "Отметь все периоды, на которые можешь приехать полностью.",
+        "en": "Select all periods for which you can attend in full.",
+        "source": 0
+      }
+    },
+    {
+      "id": "referees",
+      "ru": "Запроси две рекомендации",
+      "en": "Request two recommendations",
+      "guide": {
+        "ru": "Выбери преподавателей или руководителей, которые могут описать исследовательский потенциал.",
+        "en": "Choose faculty or supervisors who can assess your research potential.",
+        "source": 0
+      }
+    },
+    {
+      "id": "submit",
+      "ru": "Заполни заявку до 8 января",
+      "en": "Submit by 8 January"
+    }
+  ],
+  "deadline": "2027-01-08",
+  "time": "23:59",
+  "zone": "SGT (UTC+8)",
+  "fundingLabel": "SGD 1 200/мес., дорога и жильё"
+}

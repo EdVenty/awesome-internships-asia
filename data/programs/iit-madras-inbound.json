@@ -1,0 +1,66 @@
+{
+  "id": "iit-madras-inbound",
+  "title": "Inter-national Short-Term Research and Academic Collaboration",
+  "org": "Indian Institute of Technology Madras",
+  "region": "IN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Физика",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+05:30",
+  "sources": [
+    {
+      "url": "https://ge.iitm.ac.in/programs/student-inbound/inter-national",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Chennai",
+    "period": "Dates are arranged with the host.",
+    "description": "A year-round, faculty-led research visit at IIT Madras.",
+    "eligibility": "For incoming students. Confirm your category and papers under Eligibility & Requirements.",
+    "research": "Projects are faculty- and centre-led, with dates agreed with the host.",
+    "route": "Arrange the project with faculty and follow the global engagement office procedure.",
+    "funding": "Support depends on external grants, host centres and the home institution.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Ченнаи",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Круглогодичный исследовательский визит, организованный преподавателями IIT Madras.",
+  "eligibility": "Для входящих студентов. Проверь категорию и документы в Eligibility & Requirements.",
+  "research": "Темы представлены факультетами и центрами, календарь согласуется с руководителем.",
+  "route": "Согласуй проект с преподавателем и пройди процедуру международного офиса.",
+  "funding": "Поддержка зависит от внешних грантов, центров и домашнего университета.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "host",
+      "ru": "Согласуй тему с преподавателем",
+      "en": "Agree the topic with faculty"
+    },
+    {
+      "id": "funding",
+      "ru": "Проверь финансирование для конкретного проекта",
+      "en": "Check funding for the specific visit"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по инструкции IIT Madras",
+      "en": "Apply under the IIT Madras instructions"
+    }
+  ]
+}

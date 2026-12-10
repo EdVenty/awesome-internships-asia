@@ -1,0 +1,68 @@
+{
+  "id": "tohoku-tsrip",
+  "title": "Tohoku STEM Research Internship Program 2027",
+  "org": "Tohoku University",
+  "region": "JP",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Физика",
+    "Математика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.insc.tohoku.ac.jp/english/short/tsrip2025/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Sendai",
+    "period": "27 June–7 August 2027",
+    "description": "A laboratory project and final poster presentation.",
+    "eligibility": "Full-time third- or fourth-year STEM undergraduates at listed partner institutions. Home nomination is required.",
+    "research": "Check the international office’s host and programme information.",
+    "route": "Your home office nominates you and shares the form. Check its internal deadline.",
+    "notes": "Participants receive a certificate. Discuss credit recognition with your home institution.",
+    "funding": "Programme expenses are JPY 250,000. Confirm any support separately.",
+    "audienceLabel": "Undergraduate",
+    "fee": "JPY 250,000"
+  },
+  "city": "Сэндай",
+  "period": "27 июня – 7 августа 2027",
+  "description": "Проект в лаборатории и итоговая постерная презентация.",
+  "eligibility": "Очные студенты 3–4 курсов STEM из опубликованного списка вузов-партнёров. Нужна номинация.",
+  "research": "Принимающие лаборатории и подробности публикует международный офис.",
+  "route": "Международный офис вуза номинирует и передаёт ссылку на форму. Проверь внутренний срок подачи.",
+  "notes": "После стажировки выдаётся сертификат. Зачёт кредитов согласуй со своим вузом.",
+  "funding": "Программные расходы ¥250 000. Сверь отдельно условия возможной поддержки.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "nomination",
+      "ru": "Запроси номинацию",
+      "en": "Request home nomination"
+    },
+    {
+      "id": "lab",
+      "ru": "Выбери принимающую лабораторию",
+      "en": "Select a host laboratory"
+    },
+    {
+      "id": "budget",
+      "ru": "Проверь взносы и жильё",
+      "en": "Check fees and accommodation"
+    }
+  ],
+  "fee": "¥250 000"
+}

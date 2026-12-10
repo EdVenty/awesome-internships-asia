@@ -1,0 +1,58 @@
+{
+  "id": "tsinghua-sigs-fellowship",
+  "title": "Research Fellowship Program · Shenzhen",
+  "org": "Tsinghua Shenzhen International Graduate School",
+  "region": "CN",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Материаловедение"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.sigs.tsinghua.edu.cn/en/2025/0307/c8024a101652/page.psp",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Shenzhen",
+    "period": "Next intake dates are pending.",
+    "description": "Inbound research placement at Tsinghua SIGS.",
+    "eligibility": "For undergraduates and master’s students currently enrolled at other universities.",
+    "research": "Identify a research team at the Shenzhen campus.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate and master’s students"
+  },
+  "city": "Шэньчжэнь",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Входящий исследовательский визит в Tsinghua SIGS.",
+  "eligibility": "Для действующих студентов бакалавриата и магистратуры других университетов.",
+  "research": "Подбери группу по направлениям кампуса в Шэньчжэне.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат и магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Подтверди обучение на бакалавриате или в магистратуре другого вуза",
+      "en": "Confirm undergraduate or master’s enrolment at another university"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

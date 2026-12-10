@@ -1,0 +1,73 @@
+{
+  "id": "hennge-gip",
+  "title": "HENNGE Global Internship Program",
+  "org": "HENNGE",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "graduate",
+    "phd"
+  ],
+  "tags": [
+    "Информатика",
+    "Инженерия"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://recruit.hennge.com/en/gip/",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://hennge.com/global/gip-faq/",
+      "label": "Вопросы о программе HENNGE"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "HENNGE programme FAQ"
+    ],
+    "city": "Tokyo",
+    "period": "Dates are arranged with the host.",
+    "description": "English-language software engineering internship.",
+    "eligibility": "Technical and availability requirements depend on the track and cohort.",
+    "research": "Options include Full Stack, with tools and tasks varying by pathway.",
+    "route": "Choose a cohort and follow the technical screening on the careers site.",
+    "language": "The programme operates in English.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, Graduates, PhD"
+  },
+  "city": "Токио",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Англоязычная инженерная практика по разработке ПО.",
+  "eligibility": "Требования к опыту и датам зависят от направления и потока.",
+  "research": "Есть трек Full Stack. Задания и инструменты зависят от направления.",
+  "route": "Выбери поток и пройди технический отбор через Career Site.",
+  "language": "Рабочий язык — английский.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Выпускники, Аспирантура",
+  "checklist": [
+    {
+      "id": "track",
+      "ru": "Выбери поток и трек",
+      "en": "Choose a cohort and pathway"
+    },
+    {
+      "id": "technical",
+      "ru": "Пройди технический отбор",
+      "en": "Complete the technical screening"
+    },
+    {
+      "id": "visa",
+      "ru": "Проверь визовое сопровождение",
+      "en": "Check visa guidance"
+    }
+  ]
+}

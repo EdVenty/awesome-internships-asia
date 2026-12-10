@@ -1,0 +1,61 @@
+{
+  "id": "sustech-visiting-research",
+  "title": "SUSTech Visiting Research",
+  "org": "Southern University of Science and Technology",
+  "region": "CN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Физика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://global.sustech.edu.cn/en/nondegree/research",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Shenzhen",
+    "period": "Dates are arranged with the host.",
+    "description": "Inbound research visit offered through SUSTech Global.",
+    "eligibility": "Check visiting research status and external-student terms. Coursework exchange and industry internships have separate rules.",
+    "research": "Arrange a lab and topic with the host group.",
+    "route": "Arrange a host and follow the Research section of the non-degree programme page.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Шэньчжэнь",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Входящий исследовательский визит по линии SUSTech Global.",
+  "eligibility": "Проверь статус Visiting Research и правила для внешних студентов. Требования отличаются от учебного обмена и индустриального трека.",
+  "research": "Лаборатория и тема определяются вместе с принимающей группой.",
+  "route": "Согласуй группу и используй раздел Research на странице non-degree программ.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "host",
+      "ru": "Согласуй лабораторию и даты",
+      "en": "Agree on a lab and dates"
+    },
+    {
+      "id": "cost",
+      "ru": "Проверь расходы, жильё и страховку по исследовательскому маршруту",
+      "en": "Check costs, housing and insurance for the research route"
+    }
+  ]
+}

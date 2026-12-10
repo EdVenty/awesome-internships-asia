@@ -1,0 +1,61 @@
+{
+  "id": "iitgn-visiting",
+  "title": "Visiting Students Research Engagement Programme",
+  "org": "Indian Institute of Technology Gandhinagar",
+  "region": "IN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Физика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+05:30",
+  "sources": [
+    {
+      "url": "https://iitgn.ac.in/admissions/visiting-students-research-engagement-programme",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Gandhinagar",
+    "period": "Dates are arranged with the host.",
+    "description": "Individually arranged research visit at IITGN.",
+    "eligibility": "Check visiting status, length and documents for international applicants.",
+    "research": "Agree the project directly with IITGN faculty.",
+    "route": "Contact faculty and follow the Visiting Students procedure. The GIF award has a separate application.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Гандинагар",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Исследовательский визит по индивидуальному соглашению с IITGN.",
+  "eligibility": "Проверь категорию visiting student, продолжительность и документы для зарубежного кандидата.",
+  "research": "Проект согласуется с преподавателем IITGN.",
+  "route": "Свяжись с преподавателем и используй инструкцию Visiting Students. Стипендия GIF оформляется по своему маршруту.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "host",
+      "ru": "Согласуй проект и сроки",
+      "en": "Agree project and dates"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай комплект на исследовательский визит",
+      "en": "Submit the research-visit application"
+    }
+  ]
+}
