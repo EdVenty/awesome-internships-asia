@@ -2,7 +2,7 @@
 
 A bilingual catalog of research internships, with program costs, application deadlines and checklists.
 
-Each program lives in `data/programs/<slug>.json`. Use an existing entry as a template and include links to official sources. The file name and the `id` field must match.
+See [Add an internship program](CONTRIBUTING.md) to submit a new entry.
 
 Use Node.js 24.
 
