@@ -11,6 +11,12 @@ export function readCatalogContent(entries) {
         ['city', 'audienceLabel', 'period', 'description', 'eligibility', 'research', 'language', 'fundingLabel',
           'funding', 'route', 'notes', 'zone', 'opensLabel', 'deadlineNote', 'fee']
           .some(key => program[key] && typeof en[key] !== 'string') ||
+        (program.labs !== undefined && (!Array.isArray(program.labs) ||
+          program.labs.some(lab => !lab || [lab.name, lab.en, lab.ru].some(value =>
+            typeof value !== 'string' || !value.trim()) ||
+            (lab.url !== undefined && (typeof lab.url !== 'string' ||
+              !URL.canParse(lab.url) || new URL(lab.url).protocol !== 'https:'))) ||
+          new Set(program.labs.map(lab => lab.name)).size !== program.labs.length)) ||
         (program.researchSources !== undefined && (!Array.isArray(program.researchSources) ||
           program.researchSources.some(index => !Number.isInteger(index) || !program.sources[index]))) ||
         new Set(checklist.map(step => step.id)).size !== checklist.length ||

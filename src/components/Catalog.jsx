@@ -69,6 +69,35 @@ function DetailSection({ title, children }) {
   return <section className="detail-section"><h3>{title}</h3><p>{children}</p></section>;
 }
 
+function ResearchSection({ program, locale, t }) {
+  const { research, labs = [], researchSources = [], sources } = program;
+  if (!research && !labs.length && !researchSources.length) return null;
+
+  return <section className="detail-section">
+    <h3>{t.research}</h3>
+    {research && <p>{research}</p>}
+    {labs.length > 0 && <ul className="research-cards">
+      {labs.map(lab => <li className="research-card" key={lab.name}>
+        <h4>{lab.url
+          ? <a href={lab.url} target="_blank" rel="noopener noreferrer">{lab.name}</a>
+          : lab.name}</h4>
+        <p>{lab[locale]}</p>
+      </li>)}
+    </ul>}
+    {researchSources.length > 0 && <>
+      <h4 className="research-links-title">{t.researchLinks}</h4>
+      <ul className="research-cards">
+        {researchSources.map(index => {
+          const source = sources[index];
+          return <li className="research-card" key={source.url}>
+            <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
+          </li>;
+        })}
+      </ul>
+    </>}
+  </section>;
+}
+
 function Checklist({ items, sources, steps, toggleStep, locale, t }) {
   const checkedCount = items.filter(item => steps.includes(item.id)).length;
   return <section className="detail-section checklist" aria-labelledby="checklist-title">
@@ -132,18 +161,7 @@ function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, t
       <p>{program.funding}</p>
     </section>
     <DetailSection title={t.eligibility}>{program.eligibility}</DetailSection>
-    {program.research && <section className="detail-section">
-      <h3>{t.research}</h3>
-      <p>{program.research}</p>
-      {program.researchSources?.length > 0 && <ul>
-        {program.researchSources.map(index => {
-          const source = program.sources[index];
-          return <li key={source.url}>
-            <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
-          </li>;
-        })}
-      </ul>}
-    </section>}
+    <ResearchSection program={program} locale={locale} t={t} />
     <DetailSection title={t.languageReqs}>{program.language}</DetailSection>
     <DetailSection title={t.route}>{program.route}</DetailSection>
     <Checklist items={program.checklist} sources={program.sources} steps={steps} toggleStep={toggleStep} locale={locale} t={t} />
