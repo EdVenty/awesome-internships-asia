@@ -30,11 +30,3 @@
 
 5. Open a pull request against `main` and include the official program URL
    in the description.
-
-
-## Add a lab card
-
-Use the optional top-level `labs` array for individually identified labs.
-Each entry has a unique official `name`, a short research summary in `en`
-and `ru`, and an optional official HTTPS `url`. Keep general lab directories
-and project lists in `researchSources`.
