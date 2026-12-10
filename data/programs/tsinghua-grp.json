@@ -74,14 +74,59 @@
       "ru": "Выбери научрука и получи предварительное согласие до подачи."
     },
     {
-      "id": "proposal",
-      "en": "Prepare an English CV and a research proposal of 500–1,000 words.",
-      "ru": "Подготовь CV на английском и исследовательское предложение на 500–1000 слов."
+      "id": "cv",
+      "en": "Prepare an English CV",
+      "ru": "Подготовь CV на английском",
+      "guide": {
+        "en": "List education, experience and skills relevant to the host lab. Send the CV to the prospective supervisor and include it in the online application.",
+        "ru": "Укажи образование, опыт и навыки, связанные с выбранной лабораторией. Отправь CV потенциальному научруку и приложи к онлайн-заявке.",
+        "source": 0
+      },
+      "previousId": "proposal"
     },
     {
-      "id": "proof",
-      "en": "Gather your official transcript, English-language proof and passport scan.",
-      "ru": "Подготовь официальный транскрипт, подтверждение английского и скан паспорта."
+      "id": "research-proposal",
+      "en": "Write your research proposal",
+      "ru": "Напиши Research Proposal",
+      "guide": {
+        "en": "Tsinghua asks for 500–1,000 words. Explain your research interest, a concrete objective and a plan to discuss with the supervisor.",
+        "ru": "Цинхуа просит 500–1000 слов. Опиши исследовательский интерес, конкретную цель и план работы, который можно обсудить с научруком.",
+        "source": 0
+      },
+      "previousId": "proposal"
+    },
+    {
+      "id": "transcript",
+      "en": "Request an official transcript",
+      "ru": "Запроси официальный транскрипт",
+      "guide": {
+        "en": "Request your latest official academic transcript from your university. Check the submission instructions for language and format.",
+        "ru": "Закажи последнюю официальную выписку с оценками в своём вузе. Проверь комплект и язык по инструкции Цинхуа перед загрузкой.",
+        "source": 0
+      },
+      "previousId": "proof"
+    },
+    {
+      "id": "english",
+      "en": "Prepare proof of English",
+      "ru": "Подготовь подтверждение английского",
+      "guide": {
+        "en": "Check the accepted options. Examples include TOEFL 78, IELTS 6.0 or a medium-of-instruction certificate.",
+        "ru": "Сверь допустимые варианты. Среди примеров организатор указывает TOEFL от 78, IELTS от 6,0 или справку о языке обучения.",
+        "source": 0
+      },
+      "previousId": "proof"
+    },
+    {
+      "id": "passport",
+      "en": "Prepare your passport scan",
+      "ru": "Подготовь скан паспорта",
+      "guide": {
+        "en": "Scan the personal-details page. Tsinghua asks for at least six months of validity beyond the program and two consecutive blank pages.",
+        "ru": "Отсканируй страницу с данными. По инструкции Цинхуа паспорт должен действовать ещё минимум шесть месяцев после программы и иметь две свободные страницы подряд.",
+        "source": 0
+      },
+      "previousId": "proof"
     },
     {
       "id": "references",

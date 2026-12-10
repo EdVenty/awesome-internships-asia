@@ -164,8 +164,11 @@ body:has(#detail[open]) { overflow: hidden; }
 .card-open::after { content: ""; position: absolute; inset: 0; border-radius: 15px; }
 .card-open:focus-visible { outline: none; }
 .card-open:focus-visible::after { outline: 3px solid #764df5; outline-offset: 3px; }
-.funding-value { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; padding: 5px 10px; background: #f0e9ff; border-radius: 7px; color: #4d2c8a; font-size: .875rem; font-weight: 680; }
+.funding-value { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; font-size: .875rem; font-weight: 680; }
 .card > .funding-value { grid-column: 1; grid-row: 2; justify-self: start; margin-left: 59px; }
+.funding-badge { padding: 5px 10px; border-radius: 7px; background: #f0e9ff; color: #4d2c8a; }
+.funding-fee { background: #fff0d6; color: #784100; }
+.funding-award { background: #e4f5dc; color: #245629; }
 .funding-value strong { font-weight: 800; font-variant-numeric: tabular-nums; }
 .detail-title-row, .checklist-heading { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
 .detail-section .funding-value { margin: 2px 0 9px; }
@@ -175,6 +178,10 @@ body:has(#detail[open]) { overflow: hidden; }
 .checklist ul { padding: 0; list-style: none; margin: 8px 0 0; }
 .checklist label { display: flex; align-items: start; gap: 8px; font-size: .9375rem; padding: 5px 0; cursor: pointer; }
 .checklist input { margin-top: 4px; accent-color: var(--purple); }
+.checklist-guide { margin: 0 0 6px 25px; padding: 4px 0; font-size: .875rem; }
+.checklist-guide summary { cursor: pointer; color: var(--purple); width: fit-content; font-weight: 720; }
+.checklist-guide p { margin: 5px 0; }
+.checklist-guide a { display: inline-block; }
 @media (max-width: 700px) {
   .top-nav { gap: 8px; }
   .card-open { grid-template-columns: 36px minmax(0, 1fr); gap: 9px; }

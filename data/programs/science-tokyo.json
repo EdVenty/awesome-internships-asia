@@ -72,14 +72,81 @@
       "ru": "Рассчитай срок подачи по месяцу начала и запроси доступ к форме у Global Education."
     },
     {
-      "id": "academic",
-      "en": "Arrange the English transcript, academic recommendation and home-university status confirmation.",
-      "ru": "Запроси транскрипт на английском, рекомендацию и подтверждение статуса студента."
+      "id": "transcript",
+      "en": "Request an official English transcript",
+      "ru": "Запроси официальный транскрипт на английском",
+      "guide": {
+        "en": "Include a transcript covering at least the previous academic year and an English explanation of your grading scale.",
+        "ru": "Приложи выписку как минимум за предыдущий учебный год и описание шкалы оценок на английском.",
+        "source": 0
+      },
+      "previousId": "academic"
     },
     {
-      "id": "personal",
-      "en": "Prepare English-language proof, passport scan, photo and Certificate of Eligibility materials when required.",
-      "ru": "Подготовь подтверждение английского, скан паспорта, фото и документы для Certificate of Eligibility, если нужны."
+      "id": "reference",
+      "en": "Request an academic reference",
+      "ru": "Запроси академическую рекомендацию",
+      "guide": {
+        "en": "Check the recommender-rank requirement in the Science Tokyo guide. Give the referee your visit description and application materials.",
+        "ru": "Проверь требования к должности рекомендателя в инструкции Science Tokyo. Передай ему описание визита и свои материалы.",
+        "source": 0
+      },
+      "previousId": "academic"
+    },
+    {
+      "id": "enrolment",
+      "en": "Request proof of student status",
+      "ru": "Запроси подтверждение статуса студента",
+      "guide": {
+        "en": "Ask your university to complete the Science Tokyo form confirming enrolment throughout the visit.",
+        "ru": "Попроси вуз заполнить форму Science Tokyo с подтверждением зачисления на весь период визита.",
+        "source": 0
+      },
+      "previousId": "academic"
+    },
+    {
+      "id": "english",
+      "en": "Prepare proof of English",
+      "ru": "Подготовь подтверждение английского",
+      "guide": {
+        "en": "Check the accepted tests, alternative documents and exemptions in the International Visiting Students guide.",
+        "ru": "Сверь список допустимых тестов или справок и условия освобождения в инструкции для International Visiting Students.",
+        "source": 0
+      },
+      "previousId": "personal"
+    },
+    {
+      "id": "passport",
+      "en": "Prepare a passport copy",
+      "ru": "Подготовь копию паспорта",
+      "guide": {
+        "en": "Include readable pages showing your name, nationality and photograph.",
+        "ru": "Приложи читаемые страницы с фамилией, гражданством и фотографией.",
+        "source": 0
+      },
+      "previousId": "personal"
+    },
+    {
+      "id": "photo",
+      "en": "Prepare a Science Tokyo-compliant photo",
+      "ru": "Подготовь фото по требованиям Science Tokyo",
+      "guide": {
+        "en": "Check the instructions for the CoE and student ID photo format, size and recency.",
+        "ru": "Сверь требования к фотографии для CoE и студенческого билета: формат, размер и срок давности указаны в инструкции.",
+        "source": 0
+      },
+      "previousId": "personal"
+    },
+    {
+      "id": "coe",
+      "en": "Prepare CoE documents if required",
+      "ru": "Подготовь документы для CoE, если нужны",
+      "guide": {
+        "en": "Use the Certificate of Eligibility form linked in the guide. Confirm the document list with the international office.",
+        "ru": "Используй форму Certificate of Eligibility из инструкции. Сверь состав документов с международным офисом.",
+        "source": 0
+      },
+      "previousId": "personal"
     },
     {
       "id": "submit",

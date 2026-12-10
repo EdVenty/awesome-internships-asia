@@ -56,14 +56,48 @@
   },
   "checklist": [
     {
-      "id": "records",
-      "en": "Request the university status letter and latest English transcript.",
-      "ru": "Запроси официальную справку о статусе студента и последний транскрипт на английском."
+      "id": "enrolment",
+      "en": "Request a student status letter",
+      "ru": "Запроси справку о статусе студента",
+      "guide": {
+        "en": "Request a letter on university letterhead showing your name, status, degree and start and expected completion dates. Use the NUS Name_Status.pdf naming pattern.",
+        "ru": "Попроси письмо на бланке вуза с ФИО, статусом, программой и датами начала и ожидаемого окончания учёбы. Сохрани как Name_Status.pdf по шаблону NUS.",
+        "source": 1
+      },
+      "previousId": "records"
     },
     {
-      "id": "writing",
-      "en": "Prepare a one-page CV and one-page personal statement.",
-      "ru": "Подготовь одностраничное CV и одностраничный Personal Statement."
+      "id": "transcript",
+      "en": "Request your English transcript",
+      "ru": "Запроси транскрипт на английском",
+      "guide": {
+        "en": "Get the latest English transcript on university letterhead with your name and degree. Name it using the Name_Transcript.pdf pattern.",
+        "ru": "Возьми свежую англоязычную выписку на бланке вуза с ФИО и программой. Назови файл по шаблону Name_Transcript.pdf.",
+        "source": 1
+      },
+      "previousId": "records"
+    },
+    {
+      "id": "cv",
+      "en": "Prepare a one-page CV",
+      "ru": "Подготовь CV на одной странице",
+      "guide": {
+        "en": "Include contact details, education, research, technical skills and referee information. Use the NUS Name_CV.pdf naming pattern.",
+        "ru": "Укажи контакты, образование, исследования, технические навыки и сведения о рекомендателе. Используй имя файла Name_CV.pdf по инструкции NUS.",
+        "source": 1
+      },
+      "previousId": "writing"
+    },
+    {
+      "id": "statement",
+      "en": "Write a one-page personal statement",
+      "ru": "Напиши Personal Statement на одной странице",
+      "guide": {
+        "en": "Explain why you want to join NUS, what research interests you and what you hope to learn. Use the Name_Personal.pdf naming pattern.",
+        "ru": "Объясни, почему выбираешь NUS, какие исследования тебя интересуют и чему хочешь научиться. Назови PDF по шаблону Name_Personal.pdf.",
+        "source": 1
+      },
+      "previousId": "writing"
     },
     {
       "id": "english",

@@ -68,14 +68,70 @@
       "ru": "Проверь год выпуска, соответствие проекту и доступность на весь срок."
     },
     {
-      "id": "records",
-      "en": "Prepare an English official transcript, passport copy, photo and academic details.",
-      "ru": "Подготовь официальный транскрипт на английском, паспорт, фото и сведения об образовании."
+      "id": "transcript",
+      "en": "Request an official English transcript",
+      "ru": "Запроси официальный транскрипт на английском",
+      "guide": {
+        "en": "Download or request the latest official record. NTU’s general guide asks for a digital copy in English.",
+        "ru": "Скачай или запроси последнюю официальную выписку. Общая инструкция NTU просит электронную копию на английском.",
+        "source": 2
+      },
+      "previousId": "records"
     },
     {
-      "id": "motivation",
-      "en": "Draft a statement of purpose. The general application guide also lists a two-to-three-minute motivation video.",
-      "ru": "Напиши Statement of Purpose. В общей инструкции также указано мотивационное видео на 2–3 минуты."
+      "id": "passport",
+      "en": "Prepare a passport copy",
+      "ru": "Подготовь копию паспорта",
+      "guide": {
+        "en": "Scan the personal-details page. Confirm the accepted format in the 2027 form.",
+        "ru": "Отсканируй страницу с данными. Подтверди актуальный формат в форме набора 2027.",
+        "source": 2
+      },
+      "previousId": "records"
+    },
+    {
+      "id": "photo",
+      "en": "Prepare a photo",
+      "ru": "Подготовь фото",
+      "guide": {
+        "en": "Prepare a separate photo file and check the size and format in the 2027 form.",
+        "ru": "Подготовь отдельный файл с фотографией и проверь размер и формат в форме 2027.",
+        "source": 2
+      },
+      "previousId": "records"
+    },
+    {
+      "id": "academic",
+      "en": "Gather your academic details",
+      "ru": "Подготовь данные об образовании",
+      "guide": {
+        "en": "Record your university, course, study period and qualifications for the application form.",
+        "ru": "Запиши название вуза, программу, период обучения и полученные квалификации, чтобы перенести их в форму.",
+        "source": 2
+      },
+      "previousId": "records"
+    },
+    {
+      "id": "statement",
+      "en": "Write your statement of purpose",
+      "ru": "Напиши Statement of Purpose",
+      "guide": {
+        "en": "Describe why you are applying, what research experience you bring and what you want to accomplish at NTU.",
+        "ru": "Опиши, зачем подаёшься, какой исследовательский опыт приносишь и чего хочешь добиться в лаборатории NTU.",
+        "source": 2
+      },
+      "previousId": "motivation"
+    },
+    {
+      "id": "video",
+      "en": "Check the motivation video format",
+      "ru": "Проверь формат мотивационного видео",
+      "guide": {
+        "en": "The general guide lists a two-to-three-minute video. Confirm the 2027 requirement and how to submit the file or link.",
+        "ru": "Общая инструкция NTU указывает видео на 2–3 минуты. Проверь, нужно ли оно в форме 2027 и как загрузить файл или ссылку.",
+        "source": 2
+      },
+      "previousId": "motivation"
     },
     {
       "id": "optional",

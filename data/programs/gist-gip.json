@@ -62,9 +62,26 @@
       "ru": "Выбери лаборатории GIST и выпиши темы, которые предложишь."
     },
     {
-      "id": "records",
-      "en": "Prepare an English transcript and identify possible academic referees. Confirm the required package when the call opens.",
-      "ru": "Подготовь транскрипт на английском и выбери возможных рекомендателей. Сверь обязательный комплект после открытия набора."
+      "id": "transcript",
+      "en": "Prepare an English transcript",
+      "ru": "Подготовь транскрипт на английском",
+      "guide": {
+        "en": "Request an English grade record from your university and check the requirements once the 2027 GIP call is published.",
+        "ru": "Запроси англоязычную выписку в вузе. Для набора 2027 проверь актуальные требования, когда GIST опубликует приглашение.",
+        "source": 0
+      },
+      "previousId": "records"
+    },
+    {
+      "id": "referees",
+      "en": "Identify potential referees",
+      "ru": "Подбери возможных рекомендателей",
+      "guide": {
+        "en": "Identify people who can describe your academic or research work. Confirm the number of letters and submission method in the 2027 call.",
+        "ru": "Заранее выбери людей, которые могут описать твою учебную и исследовательскую работу. Число писем и способ подачи сверь по объявлению 2027.",
+        "source": 0
+      },
+      "previousId": "records"
     },
     {
       "id": "confirm",

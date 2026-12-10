@@ -86,9 +86,48 @@
       "ru": "Выбери подходящие подразделения OIST после публикации списка для Fall 2027."
     },
     {
-      "id": "materials",
-      "en": "Prepare your CV, statement of purpose of up to 250 words, and transcript or proof of enrolment as applicable.",
-      "ru": "Подготовь CV, Statement of Purpose до 250 слов, транскрипт и справку об обучении или диплом."
+      "id": "cv",
+      "en": "Prepare your CV",
+      "ru": "Подготовь CV",
+      "guide": {
+        "en": "Save an English PDF listing education, research experience, skills and achievements. OIST accepts any standard format.",
+        "ru": "Собери CV на английском в PDF. Укажи образование, исследовательский опыт, навыки и достижения. OIST принимает любой стандартный формат.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "statement",
+      "en": "Write your statement of purpose",
+      "ru": "Напиши Statement of Purpose",
+      "guide": {
+        "en": "Stay within OIST’s stated limit of 250 words (1,500 characters). Explain your goal at OIST, the fit with your chosen units and your longer-term plans.",
+        "ru": "Уложись в лимит OIST: 250 слов (1 500 знаков). Объясни цель в OIST, её связь с выбранными группами и твоими дальнейшими планами.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "transcript",
+      "en": "Prepare your transcripts",
+      "ru": "Подготовь транскрипты",
+      "guide": {
+        "en": "Collect PDF grade records for your current and past degrees. OIST accepts unofficial records. Add an English explanation for any transcript in another language.",
+        "ru": "Собери выписки по текущей и прошлым степеням в PDF. OIST допускает неофициальную выписку. Если документ не на английском, добавь пояснение на английском.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "enrolment",
+      "en": "Prepare your enrolment certificate or diploma",
+      "ru": "Подготовь справку об обучении или диплом",
+      "guide": {
+        "en": "If you have not graduated, request an enrolment certificate, preferably showing your expected graduation date. For a completed degree, include a scan of the diploma.",
+        "ru": "Если степень ещё не получена, запроси справку в вузе, желательно с ожидаемой датой выпуска. Для завершённой степени приложи скан диплома.",
+        "source": 0
+      },
+      "previousId": "materials"
     },
     {
       "id": "references",
@@ -96,9 +135,37 @@
       "ru": "Запроси 1–3 рекомендации у преподавателей профессорского уровня. До отправки заявки в системе должна появиться хотя бы одна."
     },
     {
-      "id": "submit",
-      "en": "Upload your passport and recent photo, pay the ¥5,000 fee and submit.",
-      "ru": "Загрузи паспорт и свежее фото, оплати ¥5 000 и отправь заявку."
+      "id": "passport",
+      "en": "Prepare your passport scan",
+      "ru": "Подготовь скан паспорта",
+      "guide": {
+        "en": "Scan the personal-details page. If you do not have a passport yet, OIST permits another government-issued ID at the application stage.",
+        "ru": "Отсканируй страницу с фотографией и данными. Если паспорта ещё нет, OIST допускает другое государственное удостоверение личности на этапе заявки.",
+        "source": 0
+      },
+      "previousId": "submit"
+    },
+    {
+      "id": "photo",
+      "en": "Prepare a recent photo",
+      "ru": "Подготовь свежее фото",
+      "guide": {
+        "en": "Use a front-facing passport-style photo taken within the past three months.",
+        "ru": "Нужно фото анфас, сделанное не более трёх месяцев назад, в паспортном формате.",
+        "source": 0
+      },
+      "previousId": "submit"
+    },
+    {
+      "id": "application",
+      "en": "Pay the fee and submit",
+      "ru": "Оплати взнос и отправь заявку",
+      "guide": {
+        "en": "Pay ¥5,000 through the portal. Confirm at least one reference has arrived before submitting.",
+        "ru": "Оплати ¥5 000 через портал. Перед отправкой проверь, что в систему поступила хотя бы одна рекомендация.",
+        "source": 0
+      },
+      "previousId": "submit"
     }
   ]
 }

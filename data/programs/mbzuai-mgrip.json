@@ -63,19 +63,70 @@
       "ru": "Проверь курс, дату выпуска и CGPA. Выбери проекты из списка 2027."
     },
     {
-      "id": "records",
-      "en": "Request enrolment confirmation and an official transcript in English or with certified translations.",
-      "ru": "Запроси справку об обучении и официальный транскрипт на английском или с заверенным переводом."
+      "id": "enrolment",
+      "en": "Request an enrolment letter",
+      "ru": "Запроси справку о зачислении",
+      "guide": {
+        "en": "Ask the registrar to specify your admission date, program duration and expected graduation. Use the official English document or a certified translation.",
+        "ru": "Попроси регистратуру указать дату зачисления, продолжительность программы и ожидаемый выпуск. Используй официальный англоязычный документ или заверенный перевод.",
+        "source": 0
+      },
+      "previousId": "records"
     },
     {
-      "id": "identity",
-      "en": "Prepare a valid passport copy and acceptable proof of English.",
-      "ru": "Подготовь копию действующего паспорта и подходящее подтверждение английского."
+      "id": "transcript",
+      "en": "Request an official transcript",
+      "ru": "Запроси официальный транскрипт",
+      "guide": {
+        "en": "Include courses, grades and credit hours. Provide a certified translation if the official transcript is not in English.",
+        "ru": "Выписка должна перечислять предметы, оценки и кредиты или часы. Для документа не на английском подготовь заверенный перевод.",
+        "source": 0
+      },
+      "previousId": "records"
     },
     {
-      "id": "motivation",
-      "en": "Write your statement of purpose and update your CV.",
-      "ru": "Подготовь мотивационное эссе и обнови CV."
+      "id": "passport",
+      "en": "Prepare a colour passport copy",
+      "ru": "Подготовь цветную копию паспорта",
+      "guide": {
+        "en": "Create a readable colour copy of the personal-details page. Check MBZUAI’s passport-validity requirement.",
+        "ru": "Сделай читаемую цветную копию страницы с данными. Сверь требования MBZUAI к сроку действия паспорта.",
+        "source": 0
+      },
+      "previousId": "identity"
+    },
+    {
+      "id": "english",
+      "en": "Prepare proof of English",
+      "ru": "Подготовь подтверждение английского",
+      "guide": {
+        "en": "Check the test format, minimum score and validity. MBZUAI lists separate conditions for DET and an English-medium waiver.",
+        "ru": "Проверь формат теста, минимальный балл и срок действия. У MBZUAI есть отдельные условия для DET и справки об обучении на английском.",
+        "source": 0
+      },
+      "previousId": "identity"
+    },
+    {
+      "id": "statement",
+      "en": "Write your statement of purpose",
+      "ru": "Напиши Statement of Purpose",
+      "guide": {
+        "en": "Cover motivation, academic experience, achievements, internship goals and future plans. Connect them to your selected projects.",
+        "ru": "Объясни мотивацию, академический опыт, сильные достижения, цели стажировки и дальнейшие планы. Привяжи их к проектам, которые выбираешь.",
+        "source": 0
+      },
+      "previousId": "motivation"
+    },
+    {
+      "id": "cv",
+      "en": "Prepare your CV",
+      "ru": "Подготовь CV",
+      "guide": {
+        "en": "Include education, research projects, skills and results relevant to the MBZUAI topics you selected.",
+        "ru": "Укажи образование, исследовательские проекты, навыки и результаты, связанные с выбранными темами MBZUAI.",
+        "source": 0
+      },
+      "previousId": "motivation"
     },
     {
       "id": "submit",

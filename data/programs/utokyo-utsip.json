@@ -65,9 +65,26 @@
       "ru": "Выбери лабораторию программы B и убедись, что можешь участвовать весь срок."
     },
     {
-      "id": "registration",
-      "en": "Request a transcript and a current certificate of registration from your university.",
-      "ru": "Запроси транскрипт и актуальную справку об обучении."
+      "id": "transcript",
+      "en": "Request your transcript",
+      "ru": "Запроси транскрипт",
+      "guide": {
+        "en": "Use an English or Japanese transcript covering every undergraduate course through the latest completed term.",
+        "ru": "Нужна выписка на английском или японском по всем курсам бакалавриата до последнего завершённого периода.",
+        "source": 1
+      },
+      "previousId": "registration"
+    },
+    {
+      "id": "enrolment",
+      "en": "Request your certificate of registration",
+      "ru": "Запроси справку об обучении",
+      "guide": {
+        "en": "Ask your university for a certificate showing your name, institution, faculty and month and year of enrolment.",
+        "ru": "Закажи в вузе документ с именем, названием вуза и факультета, месяцем и годом зачисления.",
+        "source": 1
+      },
+      "previousId": "registration"
     },
     {
       "id": "language",
@@ -78,6 +95,36 @@
       "id": "application",
       "en": "Complete the UTSIP form using the instructions for overseas undergraduates and submit the required documents.",
       "ru": "Заполни форму UTSIP для студентов зарубежных вузов и отправь комплект документов."
+    },
+    {
+      "id": "cv",
+      "en": "Prepare your CV",
+      "ru": "Подготовь CV",
+      "guide": {
+        "en": "Use any layout, two to three A4 pages. Describe previous projects, especially work relevant to your UTSIP project.",
+        "ru": "Свободный формат, 2–3 страницы A4. Опиши прошлые проекты и особенно те, что близки к исследованию в UTSIP.",
+        "source": 1
+      }
+    },
+    {
+      "id": "cover-letter",
+      "en": "Write a cover letter for each lab",
+      "ru": "Напиши Cover Letter для каждой лаборатории",
+      "guide": {
+        "en": "Write a separate letter for each chosen lab, up to three. Explain your interest and relevant experience, and include the lab name in the filename.",
+        "ru": "Подготовь отдельное письмо для каждой выбранной лаборатории, максимум три. Объясни интерес и подходящий опыт, добавь имя лаборатории в название файла.",
+        "source": 1
+      }
+    },
+    {
+      "id": "reference",
+      "en": "Request a recommendation",
+      "ru": "Запроси рекомендацию",
+      "guide": {
+        "en": "Ask a lecturer or previous research supervisor. Use the linked template or a free-format letter. The instructions also allow direct submission by email.",
+        "ru": "Подойдёт преподаватель или прошлый руководитель исследования. Используй форму из инструкции или свободный формат. В инструкции есть вариант отправки напрямую по почте.",
+        "source": 1
+      }
     },
     {
       "id": "budget",

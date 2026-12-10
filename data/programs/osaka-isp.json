@@ -73,14 +73,59 @@
       "ru": "Скачай и подпиши форму Nomination & Declaration вместе с вузом."
     },
     {
-      "id": "motivation",
-      "en": "Prepare the ISP motivation letter and request one recommendation.",
-      "ru": "Подготовь мотивационное письмо ISP и запроси одну рекомендацию."
+      "id": "statement",
+      "en": "Write the ISP motivation letter",
+      "ru": "Напиши мотивационное письмо ISP",
+      "guide": {
+        "en": "Download the 2027 ISP Motivation Letter form. Describe your research interest and fit with the preferred field.",
+        "ru": "Скачай форму 2027 ISP Motivation Letter. Опиши свой исследовательский интерес и соответствие выбранному направлению.",
+        "source": 0
+      },
+      "previousId": "motivation"
     },
     {
-      "id": "proof",
-      "en": "Collect your official transcript and proof of English. Include Japanese proof where applicable.",
-      "ru": "Подготовь официальный транскрипт и подтверждение английского. Приложи японский, если применимо."
+      "id": "reference",
+      "en": "Request one recommendation letter",
+      "ru": "Запроси одну рекомендацию",
+      "guide": {
+        "en": "Ask a lecturer familiar with your work. Share the program description, your CV and the deadline.",
+        "ru": "Выбери преподавателя, который знает твою работу. Передай ему описание программы, своё CV и срок подачи.",
+        "source": 0
+      },
+      "previousId": "motivation"
+    },
+    {
+      "id": "transcript",
+      "en": "Prepare your official transcript",
+      "ru": "Подготовь официальный транскрипт",
+      "guide": {
+        "en": "Use a transcript covering the previous academic year. Check the GPA scale and conversion formula on the ISP page.",
+        "ru": "Возьми выписку за предыдущий учебный год. Сверь шкалу оценок и формулу пересчёта GPA на странице ISP.",
+        "source": 0
+      },
+      "previousId": "proof"
+    },
+    {
+      "id": "english",
+      "en": "Prepare proof of English",
+      "ru": "Подготовь подтверждение английского",
+      "guide": {
+        "en": "Check the accepted documents in the ISP guide and upload a readable PDF within the file limit.",
+        "ru": "Сверь допустимые документы с инструкцией ISP и загрузи читаемый PDF нужного размера.",
+        "source": 0
+      },
+      "previousId": "proof"
+    },
+    {
+      "id": "japanese",
+      "en": "Add proof of Japanese if applicable",
+      "ru": "Приложи подтверждение японского, если применимо",
+      "guide": {
+        "en": "If you have evidence of Japanese proficiency, check how to report it in the ISP form.",
+        "ru": "Если у тебя есть подтверждение японского, проверь, как указать его в форме ISP.",
+        "source": 0
+      },
+      "previousId": "proof"
     },
     {
       "id": "submit",

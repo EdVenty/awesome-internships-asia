@@ -69,14 +69,47 @@
       "ru": "Выбери одного доступного наставника из списка 2027. Он не может быть твоим рекомендателем."
     },
     {
-      "id": "materials",
-      "en": "Prepare your passport number, CV and statement of purpose explaining your mentor choice and plans.",
-      "ru": "Подготовь номер паспорта, CV и Statement of Purpose с выбором наставника и дальнейшими планами."
+      "id": "passport",
+      "en": "Have your passport number ready",
+      "ru": "Подготовь номер паспорта",
+      "guide": {
+        "en": "Enter the number from your valid passport. TIIP requires you to have it before applying.",
+        "ru": "Перепиши номер с действующего паспорта в форму. Инструкция TIIP требует номер ещё до подачи.",
+        "source": 1
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "cv",
+      "en": "Prepare your CV",
+      "ru": "Подготовь CV",
+      "guide": {
+        "en": "List education, research and methods relevant to the selected lab, then upload the CV in the appropriate form section.",
+        "ru": "Укажи образование, исследования и методы, полезные для выбранной лаборатории. Добавь CV в соответствующий раздел формы.",
+        "source": 1
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "statement",
+      "en": "Write your statement of purpose",
+      "ru": "Напиши Statement of Purpose",
+      "guide": {
+        "en": "Explain your choice of mentor, expectations for the placement and plans for further study or work.",
+        "ru": "Объясни выбор наставника, ожидания от стажировки и планы дальнейшей учёбы или работы.",
+        "source": 1
+      },
+      "previousId": "materials"
     },
     {
       "id": "transcript",
-      "en": "Upload a signed and stamped official transcript or a copy certified as specified by TIIP.",
-      "ru": "Загрузи официальный транскрипт с подписью и печатью или копию, заверенную по правилам TIIP."
+      "en": "Prepare your official transcript",
+      "ru": "Подготовь официальный транскрипт",
+      "guide": {
+        "en": "Upload an official transcript signed and stamped by your university. If using a copy, follow the certification rules in the TIIP instructions.",
+        "ru": "Загрузи официальную выписку с подписью и печатью вуза. При подаче копии используй порядок заверения из инструкции TIIP.",
+        "source": 1
+      }
     },
     {
       "id": "references",
