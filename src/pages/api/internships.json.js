@@ -1,9 +1,7 @@
-import { readCatalogContent } from '../../../scripts/catalog.mjs';
+import { programs } from '../../lib/catalog-content.js';
 
 export const prerender = true;
 
-const programs = import.meta.glob('../../../data/programs/*.json', { eager: true, import: 'default' });
-
 export function GET() {
-  return Response.json(readCatalogContent(programs));
+  return Response.json(programs);
 }
