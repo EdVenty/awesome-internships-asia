@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { defaultFilters, deadlineDate, filterPrograms, filtersFrom, formatDate, fundingSummary, statusOf } from '../lib/catalog.js';
+import { defaultFilters, deadlineDate, filterPrograms, filtersFrom, formatDate, fundingSummary, checkedSteps, statusOf } from '../lib/catalog.js';
 import { flags, messages, topicName } from '../lib/i18n.js';
 import { editProgramUrl, newProgramUrl } from '../lib/repository.js';
 
@@ -31,11 +31,16 @@ function Favorite({ saved, onClick, t }) {
 }
 
 function Funding({ program, t, compact = false }) {
+  const funded = program.fundingType === 'stipend';
+  if (compact) {
+    const tone = funded ? 'funding-award' : program.fee ? 'funding-fee' : '';
+    return <div className="funding-value" aria-label={t.financing}>
+      <strong className={'funding-badge ' + tone}>{fundingSummary(program, t)}</strong>
+    </div>;
+  }
   return <div className="funding-value" aria-label={t.financing}>
-    {compact ? <strong>{fundingSummary(program, t)}</strong> : <>
-      {program.fee && <strong>{program.fee}</strong>}
-      {program.fundingLabel && <span>{program.fundingLabel}</span>}
-    </>}
+    {program.fee && <strong className="funding-badge funding-fee">{program.fee}</strong>}
+    {program.fundingLabel && <span className={'funding-badge ' + (funded ? 'funding-award' : '')}>{program.fundingLabel}</span>}
   </div>;
 }
 
@@ -64,7 +69,7 @@ function DetailSection({ title, children }) {
   return <section className="detail-section"><h3>{title}</h3><p>{children}</p></section>;
 }
 
-function Checklist({ items, steps, toggleStep, locale, t }) {
+function Checklist({ items, sources, steps, toggleStep, locale, t }) {
   const checkedCount = items.filter(item => steps.includes(item.id)).length;
   return <section className="detail-section checklist" aria-labelledby="checklist-title">
     <div className="checklist-heading">
@@ -76,6 +81,13 @@ function Checklist({ items, steps, toggleStep, locale, t }) {
       <label><input type="checkbox" checked={steps.includes(item.id)} onChange={() => toggleStep(item.id)} />
         <span>{item[locale]}</span>
       </label>
+      {item.guide && <details className="checklist-guide">
+        <summary>{t.guide}</summary>
+        <p>{item.guide[locale]}</p>
+        <a href={sources[item.guide.source].url} target="_blank" rel="noopener noreferrer">
+          {sources[item.guide.source].label}
+        </a>
+      </details>}
     </li>)}</ul>
   </section>;
 }
@@ -123,7 +135,7 @@ function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, t
     <DetailSection title={t.research}>{program.research}</DetailSection>
     <DetailSection title={t.languageReqs}>{program.language}</DetailSection>
     <DetailSection title={t.route}>{program.route}</DetailSection>
-    <Checklist items={program.checklist} steps={steps} toggleStep={toggleStep} locale={locale} t={t} />
+    <Checklist items={program.checklist} sources={program.sources} steps={steps} toggleStep={toggleStep} locale={locale} t={t} />
     <DetailSection title={t.notes}>{program.notes}</DetailSection>
     <div className="detail-actions">
       <a className="primary" href={program.sources[0].url} target="_blank" rel="noopener noreferrer">{t.official}</a>
@@ -243,9 +255,9 @@ export default function Catalog({ locale, apiUrl }) {
     writeLocal(favoritesKey, next);
     setFavorites(next);
   }
-  function toggleStep(programId, stepId) {
-    const current = Array.isArray(progress[programId]) ? progress[programId] : [];
-    const next = { ...progress, [programId]: current.includes(stepId)
+  function toggleStep(stepId) {
+    const current = checkedSteps(selected.checklist, progress[selected.id]);
+    const next = { ...progress, [selected.id]: current.includes(stepId)
       ? current.filter(step => step !== stepId) : [...current, stepId] };
     writeLocal(progressKey, next);
     setProgress(next);
@@ -324,8 +336,8 @@ export default function Catalog({ locale, apiUrl }) {
         </div>
         {selected && <ProgramDetail key={selected.id} program={selected} locale={locale} t={t}
           status={statusOf(selected, fetchNow)} saved={favorites.includes(selected.id)} onFavorite={() => toggleFavorite(selected.id)}
-          steps={Array.isArray(progress[selected.id]) ? progress[selected.id] : []}
-          toggleStep={stepId => toggleStep(selected.id, stepId)} />}
+          steps={checkedSteps(selected.checklist, progress[selected.id])}
+          toggleStep={toggleStep} />}
       </div>
     </dialog>
   </>;

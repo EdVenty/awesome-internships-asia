@@ -11,7 +11,10 @@ export function readCatalogContent(entries) {
           'funding', 'route', 'notes', 'zone', 'opensLabel', 'deadlineNote', 'fee']
           .some(key => program[key] && typeof en[key] !== 'string') ||
         new Set(checklist.map(step => step.id)).size !== checklist.length ||
-        checklist.some(step => !step.id || !step.en || !step.ru)) {
+        checklist.some(step => !step.id || !step.en || !step.ru ||
+          (step.previousId && checklist.some(current => current.id === step.previousId)) ||
+          (step.guide && (!step.guide.en || !step.guide.ru ||
+            !Number.isInteger(step.guide.source) || !program.sources[step.guide.source])))) {
       throw new Error('Incomplete catalog record: ' + file);
     }
     const { sourceLabels, ...translated } = en;

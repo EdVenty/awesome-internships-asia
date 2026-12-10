@@ -71,9 +71,37 @@
       "ru": "Найди научрука Waseda и получи предварительное согласие."
     },
     {
-      "id": "materials",
-      "en": "Complete the ISS information sheet with CV, research plan and achievements.",
-      "ru": "Заполни информационную форму ISS с CV, исследовательским планом и достижениями."
+      "id": "cv",
+      "en": "Fill in the CV section of the Information Sheet",
+      "ru": "Заполни раздел CV в Information Sheet",
+      "guide": {
+        "en": "Download the official ISS template and fill in the section on education, professional background and research experience.",
+        "ru": "Скачай официальный шаблон ISS. Укажи обучение, профессиональный и исследовательский опыт в соответствующем разделе.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "plan",
+      "en": "Fill in the research plan section",
+      "ru": "Заполни раздел Research Plan",
+      "guide": {
+        "en": "In the same template, explain the purpose of the visit, activities and your plan with the host group.",
+        "ru": "В том же шаблоне опиши цель визита, задачи и способы работы с принимающей группой.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "results",
+      "en": "Fill in the research achievements section",
+      "ru": "Заполни раздел исследовательских достижений",
+      "guide": {
+        "en": "Summarize relevant publications, talks, projects or other results in the corresponding ISS template section.",
+        "ru": "Собери релевантные публикации, доклады, проекты или другие результаты в отдельный раздел шаблона ISS.",
+        "source": 0
+      },
+      "previousId": "materials"
     },
     {
       "id": "submit",

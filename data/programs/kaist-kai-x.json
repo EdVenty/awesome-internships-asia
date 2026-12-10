@@ -62,13 +62,35 @@
     },
     {
       "id": "plan",
-      "en": "Draft a statement of purpose explaining your studies, research interests and goals.",
-      "ru": "Подготовь Statement of Purpose об учёбе, исследовательских интересах и целях."
+      "en": "Write your statement of purpose",
+      "ru": "Напиши Statement of Purpose",
+      "guide": {
+        "en": "The 2026 guidance asked for about 1,200 characters. Cover your studies, research interests and plans. Confirm the limit for 2027 once announced.",
+        "ru": "По инструкции 2026 года текст занимал около 1 200 знаков. Опиши пройденное обучение, интерес к исследованию и планы. Лимит 2027 проверь после объявления.",
+        "source": 1
+      }
     },
     {
-      "id": "records",
-      "en": "Arrange an official transcript and one recommendation. Check the current issue-date and translation rules.",
-      "ru": "Запроси официальный транскрипт и одну рекомендацию. Сверь срок давности и правила перевода."
+      "id": "transcript",
+      "en": "Request an official transcript",
+      "ru": "Запроси официальный транскрипт",
+      "guide": {
+        "en": "The 2026 call required a signed or stamped transcript issued within three months and a notarized English translation where needed. Check the 2027 rules.",
+        "ru": "В 2026 году требовалась выписка не старше трёх месяцев с подписью или печатью, а для документа не на английском — нотариальный перевод. Сверь условия 2027.",
+        "source": 1
+      },
+      "previousId": "records"
+    },
+    {
+      "id": "reference",
+      "en": "Request a recommendation",
+      "ru": "Запроси рекомендацию",
+      "guide": {
+        "en": "Share your research topic and the intake details with your referee. Check the 2027 requirements for the letter date and referee contact information.",
+        "ru": "Объясни рекомендателю тему проекта и передай данные набора. Сверь требования 2027 к дате письма и данным рекомендателя в форме.",
+        "source": 1
+      },
+      "previousId": "records"
     },
     {
       "id": "fields",

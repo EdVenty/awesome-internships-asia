@@ -5,6 +5,11 @@ export const defaultFilters = {
   status: '', topic: '', sort: 'priority', view: '',
 };
 
+export function checkedSteps(checklist, progress) {
+  const saved = new Set(Array.isArray(progress) ? progress : []);
+  return checklist.filter(item => saved.has(item.id) || saved.has(item.previousId)).map(item => item.id);
+}
+
 export function fundingSummary(program, t) {
   if (program.fundingType === 'stipend') return t.paid;
   return program.fee || program.fundingLabel;

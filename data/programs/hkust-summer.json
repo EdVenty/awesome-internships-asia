@@ -73,9 +73,48 @@
       "ru": "Оформи номинацию до 5 февраля или отправь подписанный Endorsement Form до 5 февраля на открытом маршруте."
     },
     {
-      "id": "materials",
-      "en": "Prepare your transcript, résumé, personal statement and passport copy.",
-      "ru": "Подготовь транскрипт, резюме, мотивационный текст и копию паспорта."
+      "id": "transcript",
+      "en": "Prepare your transcript",
+      "ru": "Подготовь транскрипт",
+      "guide": {
+        "en": "Use your latest academic record with grades and CGA. Check the document requirements for your application route.",
+        "ru": "Возьми актуальную выписку с результатами и CGA. Проверь требования к документам для своего маршрута.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "cv",
+      "en": "Prepare your résumé",
+      "ru": "Подготовь резюме",
+      "guide": {
+        "en": "Lead with education and projects tied to your proposed topic. Include the tools you used and your contribution.",
+        "ru": "Вынеси наверх образование и проекты, связанные с выбранной темой. Перечисли инструменты и свою роль в каждом проекте.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "statement",
+      "en": "Write your personal statement",
+      "ru": "Напиши Personal Statement",
+      "guide": {
+        "en": "Explain why you chose the HKUST project, what skills you bring and what you want to learn.",
+        "ru": "Объясни, почему выбрал проект HKUST, какие навыки принесёшь в лабораторию и чему хочешь научиться.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "passport",
+      "en": "Prepare a passport copy",
+      "ru": "Подготовь копию паспорта",
+      "guide": {
+        "en": "Make a legible scan of the personal-details page and upload it in the passport section.",
+        "ru": "Сделай читаемый скан страницы с данными и загрузи в раздел для паспорта.",
+        "source": 0
+      },
+      "previousId": "materials"
     },
     {
       "id": "english",

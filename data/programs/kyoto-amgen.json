@@ -64,9 +64,37 @@
       "ru": "Проверь, есть ли твой вуз в допустимом регионе и вернёшься ли ты на учёбу минимум на один семестр."
     },
     {
-      "id": "materials",
-      "en": "Choose labs, prepare the statement of purpose and check the academic documents in the full guide.",
-      "ru": "Выбери лаборатории, подготовь Statement of Purpose и сверь документы с полным руководством."
+      "id": "labs",
+      "en": "Select host labs",
+      "ru": "Выбери принимающие лаборатории",
+      "guide": {
+        "en": "Review Host Laboratories and check which topics fit your experience. Use the full guide for how to rank or list choices.",
+        "ru": "Открой список Host Laboratories и сопоставь темы с твоими проектами. Проверь порядок указания предпочтений в полном руководстве.",
+        "source": 1
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "statement",
+      "en": "Write your statement of purpose",
+      "ru": "Напиши Statement of Purpose",
+      "guide": {
+        "en": "Draft your research interests, fit with the labs and future plans. Verify the form’s prompts in the Full Application Guidelines.",
+        "ru": "Подготовь текст для формы. Укажи исследовательский интерес, связь с выбранными лабораториями и дальнейшие планы. Сверь поля в Full Application Guidelines.",
+        "source": 1
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "academic",
+      "en": "Check the academic-document requirements",
+      "ru": "Сверь требования к академическим документам",
+      "guide": {
+        "en": "Open the Full Application Guidelines PDF on the program page. Check which documents are due at the first stage and whether official copies are required.",
+        "ru": "Открой Full Application Guidelines PDF на странице программы и проверь, какие документы требуются на первом этапе и нужны ли официальные копии.",
+        "source": 1
+      },
+      "previousId": "materials"
     },
     {
       "id": "english",

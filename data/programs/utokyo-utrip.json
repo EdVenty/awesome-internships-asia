@@ -77,9 +77,37 @@
       "ru": "Выбери проект School of Science и проверь статус обучения до и после стажировки."
     },
     {
-      "id": "materials",
-      "en": "Prepare the motivation statement, CV and recent academic transcript.",
-      "ru": "Подготовь мотивационный текст, CV и актуальный транскрипт."
+      "id": "cv",
+      "en": "Prepare your CV",
+      "ru": "Подготовь CV",
+      "guide": {
+        "en": "List education, projects, research experience and skills relevant to the lab. Check the instructions in the form before uploading.",
+        "ru": "Укажи образование, проекты, исследовательский опыт и навыки, полезные для выбранной лаборатории. Перед загрузкой проверь инструкции формы.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "statement",
+      "en": "Write your personal statement",
+      "ru": "Напиши мотивационный текст",
+      "guide": {
+        "en": "Answer the program’s prompts about project choice, experience and plans. If choosing multiple projects, check whether each needs a separate answer.",
+        "ru": "Ответь на вопросы организатора о выбранном проекте, опыте и планах. Если выбираешь несколько проектов, проверь, нужны ли отдельные ответы.",
+        "source": 0
+      },
+      "previousId": "materials"
+    },
+    {
+      "id": "transcript",
+      "en": "Prepare your latest transcript",
+      "ru": "Подготовь свежий транскрипт",
+      "guide": {
+        "en": "Use a university-issued grade record. Check the application instructions for format, translation and upload requirements.",
+        "ru": "Возьми университетскую выписку с оценками. Проверь в разделе подачи требования к оформлению, переводу и загрузке.",
+        "source": 0
+      },
+      "previousId": "materials"
     },
     {
       "id": "english",

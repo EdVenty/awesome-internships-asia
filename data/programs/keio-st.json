@@ -74,14 +74,48 @@
       "ru": "Определи визовый маршрут и проверь окно подачи для выбранной даты начала."
     },
     {
-      "id": "forms",
-      "en": "Prepare the route-specific forms, photograph, agreement and research plan.",
-      "ru": "Заполни формы своего маршрута, подготовь фото, соглашение и исследовательский план."
+      "id": "form",
+      "en": "Fill in your route-specific forms",
+      "ru": "Заполни формы своего визового маршрута",
+      "guide": {
+        "en": "Download the forms for your route. Check which agreements require signatures and where the photo belongs.",
+        "ru": "Скачай формы с официальной страницы своего маршрута. Проверь, какие соглашения требуют подписи и куда прикреплять фото.",
+        "source": 1
+      },
+      "previousId": "forms"
     },
     {
-      "id": "university",
-      "en": "Request English proof of university enrolment and gather the remaining route-specific documents.",
-      "ru": "Запроси справку об обучении на английском и собери остальные документы по выбранному маршруту."
+      "id": "photo",
+      "en": "Prepare an ID photo",
+      "ru": "Подготовь фото для формы",
+      "guide": {
+        "en": "The student-visa route attaches a photo to Application Form (Form 1). For the other route, use its instructions.",
+        "ru": "В визовом маршруте фото прикладывается к Application Form (Form 1). Для другого маршрута используй его инструкцию.",
+        "source": 1
+      },
+      "previousId": "forms"
+    },
+    {
+      "id": "plan",
+      "en": "Complete the research plan",
+      "ru": "Заполни Research Plan",
+      "guide": {
+        "en": "Use Keio’s template for your route. Describe the objective, tasks and work plan agreed with the host.",
+        "ru": "Используй шаблон Keio для своего маршрута. Опиши цель, задачи и согласованный с лабораторией план работы.",
+        "source": 1
+      },
+      "previousId": "forms"
+    },
+    {
+      "id": "enrolment",
+      "en": "Request an English enrolment certificate",
+      "ru": "Запроси справку об обучении на английском",
+      "guide": {
+        "en": "Request a certificate from your university. The visa guide asks for the expected graduation date or the start and end dates of your enrolment. Check your route’s list.",
+        "ru": "Закажи справку в своём вузе. По визовой инструкции в справке должна быть дата ожидаемого выпуска или даты начала и окончания обучения. Уточни список для своего маршрута.",
+        "source": 1
+      },
+      "previousId": "university"
     },
     {
       "id": "submit",
