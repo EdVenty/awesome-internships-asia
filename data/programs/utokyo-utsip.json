@@ -17,7 +17,7 @@
   "period": "21 июня – 6 августа 2027",
   "description": "Лабораторная работа в Graduate School of Frontier Sciences, включая презентацию результатов и общие занятия участников.",
   "eligibility": "Нужно сохранять статус бакалавра в зарубежном вузе на весь срок программы. Программа ориентирована на тех, кто рассматривает дальнейшую учёбу в магистратуре в Японии.",
-  "research": "Материаловедение, энергетика, сложные системы, биология и медицина, окружающая среда и устойчивое развитие.",
+  "research": "Среди лабораторий UTSIP 2027 есть Yuki Nagai Lab (машинное обучение и физика конденсированного состояния), Sakai Laboratory (гиперзвуковая аэротермодинамика) и Iyoki Laboratory (материалы для экологических задач). В заявке можно указать до трёх лабораторий.",
   "languageType": "proof",
   "language": "TOEFL, IELTS или TOEIC. Есть исключения по гражданству, стране обучения или языку преподавания. Для англоязычного вуза нужна официальная справка.",
   "fundingType": "stipend",
@@ -32,6 +32,10 @@
     {
       "label": "Инструкция по подаче",
       "url": "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/how_to_apply/"
+    },
+    {
+      "label": "Принимающие лаборатории UTSIP 2027 (PDF)",
+      "url": "https://www.k.u-tokyo.ac.jp/assets/files/UTSIP%202027%20Host%20Laboratory%20List.pdf"
     }
   ],
   "deadline": "2027-01-13",
@@ -46,14 +50,15 @@
     "period": "21 June – 6 August 2027",
     "description": "A Graduate School of Frontier Sciences research placement with a final presentation and shared activities.",
     "eligibility": "Remain an undergraduate at an overseas institution throughout the program. The program is intended for students interested in future graduate study in Japan.",
-    "research": "Topics include materials, energy, complex systems, bioscience, environmental studies and sustainability.",
+    "research": "The 2027 host list includes Yuki Nagai Lab (machine learning and condensed matter physics), Sakai Laboratory (hypersonic aerothermodynamics) and Iyoki Laboratory (materials for environmental applications). Applicants can list up to three labs.",
     "language": "TOEFL, IELTS or TOEIC is accepted. The university lists exemptions by nationality, place of study or language of instruction.",
     "fundingLabel": "¥130,000 scholarship and housing",
     "funding": "The university lists a ¥130,000 scholarship and accommodation. The ¥70,000 participation fee is non-refundable.",
     "route": "Choose a host lab and apply via the overseas-undergraduate UTSIP form.",
     "sourceLabels": [
       "UTSIP program and funding",
-      "Application instructions"
+      "Application instructions",
+      "UTSIP 2027 host laboratory list (PDF)"
     ],
     "fee": "¥70,000",
     "zone": "JST (UTC+9)"
@@ -131,5 +136,8 @@
       "en": "Budget for the ¥70,000 participation fee payable after acceptance.",
       "ru": "Учти взнос ¥70 000, который нужно будет оплатить после отбора."
     }
+  ],
+  "researchSources": [
+    2
   ]
 }

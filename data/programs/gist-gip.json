@@ -17,7 +17,7 @@
   "period": "Около 8 недель по последнему объявлению",
   "description": "Исследовательский проект с участием лабораторий GIST и культурная программа.",
   "eligibility": "Проверь статус обучения, GPA и ограничения по текущему набору. Объявление 2026 используется как ориентир для поиска.",
-  "research": "Темы зависят от перечня подразделений и проектов GIST.",
+  "research": "Список принимающих лабораторий на 2027 год пока не подтверждён. Для поиска по темам начни с официального раздела исследований GIST, где представлены фотоника, солнечная и возобновляемая энергетика и исследования окружающей среды. Участие группы сверяй с объявлением GIP.",
   "languageType": "varies",
   "language": "Сверяй требования к английскому в новом объявлении.",
   "fundingType": "unknown",
@@ -28,6 +28,10 @@
     {
       "label": "GIST · объявление прошлого набора",
       "url": "https://www.gist.ac.kr/site/en/html/sub06/060101.html?mode=V&no=220447"
+    },
+    {
+      "label": "Исследовательские центры GIST",
+      "url": "https://www.gist.ac.kr/en/html/sub04/040101.html"
     }
   ],
   "status": "pending",
@@ -40,13 +44,14 @@
     "period": "About 8 weeks in the previous call",
     "description": "A GIST lab project combined with a Korean cultural program.",
     "eligibility": "Check the next intake for enrolment, GPA and other eligibility criteria. The card links to the 2026 call for reference.",
-    "research": "Placements depend on laboratories taking part in the new call.",
+    "research": "The 2027 host list is still unconfirmed. The GIST research directory is a starting point for photonics, solar and sustainable energy, and environmental research. Check the GIP announcement for participating labs.",
     "language": "Verify English-language evidence and document language in the new call.",
     "fundingLabel": "2027 terms pending",
     "funding": "Check funding, housing and travel provisions in the 2027 call.",
     "route": "Wait for GIST to publish the new Global Intern Program notice, then apply through its linked portal.",
     "sourceLabels": [
-      "GIST · previous intake announcement"
+      "GIST · previous intake announcement",
+      "GIST research centers"
     ],
     "notes": "The previous call ran from 2 to 27 February 2026. The 2027 application dates are still unconfirmed."
   },
@@ -88,5 +93,9 @@
       "en": "Check the new call for English proof and funding before submitting.",
       "ru": "Проверь подтверждение английского и условия финансирования в новом объявлении перед подачей."
     }
+  ],
+  "researchSources": [
+    0,
+    1
   ]
 }

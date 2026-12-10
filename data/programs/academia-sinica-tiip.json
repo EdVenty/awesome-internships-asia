@@ -18,7 +18,7 @@
   "period": "Летний исследовательский визит, сроки по лаборатории",
   "description": "Исследовательская стажировка в Academia Sinica или университете-партнёре.",
   "eligibility": "Участвуют студенты старших курсов бакалавриата, магистранты и обладатели степени бакалавра или магистра. Аспиранты и прошлые участники TIIP не допускаются.",
-  "research": "Выбери наставника из списка 2027. Некоторые лаборатории находятся за пределами Тайбэя.",
+  "research": "Список TIIP 2027 содержит принимающих научных руководителей и их подразделения. Выбирай руководителя из этого списка и проверяй место стажировки: часть проектов проходит за пределами Тайбэя.",
   "languageType": "varies",
   "language": "Следуй инструкции текущего набора и условиям проекта.",
   "fundingType": "stipend",
@@ -37,6 +37,10 @@
     {
       "label": "Портал подачи",
       "url": "https://tigpsip.apps.sinica.edu.tw/index.php"
+    },
+    {
+      "label": "Руководители TIIP 2027",
+      "url": "https://liangmeng.notion.site/2f4c38ee6bcd81b9bc22deb1637dba78?v=2f4c38ee6bcd8193ae40000cb9377117"
     }
   ],
   "opens": "2026-12-15",
@@ -50,7 +54,7 @@
     "period": "Summer lab placement · exact dates depend on the host",
     "description": "A research placement at Academia Sinica or a partner university.",
     "eligibility": "Upper-year undergraduates, master’s students and holders of bachelor’s or master’s degrees may apply. Current PhD students and previous TIIP participants are ineligible.",
-    "research": "Choose an eligible mentor from the 2027 list. Some projects are located outside Taipei.",
+    "research": "Use the 2027 TIIP host mentor roster to find participating researchers and their institutes. Check the placement location, as some projects are outside Taipei.",
     "language": "Follow the current application instructions and check project-specific requirements.",
     "fundingLabel": "Funded program",
     "funding": "The TIIP site publishes details of the monthly allowance and airfare support.",
@@ -58,7 +62,8 @@
     "sourceLabels": [
       "TIIP eligibility and mentor list",
       "2027 application instructions",
-      "Application portal"
+      "Application portal",
+      "TIIP 2027 host mentors"
     ],
     "zone": "Taiwan time"
   },
@@ -121,5 +126,8 @@
       "en": "Submit the online application and check the status of both references.",
       "ru": "Отправь онлайн-заявку и проверь статус обеих рекомендаций."
     }
+  ],
+  "researchSources": [
+    3
   ]
 }

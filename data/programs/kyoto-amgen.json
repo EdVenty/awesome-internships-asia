@@ -16,7 +16,7 @@
   "period": "4 июня – 5 августа 2027",
   "description": "Летняя стажировка по естественным наукам и биотехнологиям с международным симпозиумом.",
   "eligibility": "Студенты бакалавриата на естественно-научной специальности в вузе региона Азии. Проверь региональный критерий по вузу обучения на странице программы.",
-  "research": "Лабораторные проекты, связанные с биотехнологиями и смежными областями.",
+  "research": "В списке принимающих групп есть лаборатории Ёсики Аракавы (нейронауки и нейрохирургия), Рю Абэ (искусственный фотосинтез и фотокатализ) и Хирофуми Сато (теоретическая и вычислительная химия). В официальном PDF указаны темы, требования и ссылки на сайты лабораторий.",
   "languageType": "proof",
   "language": "Для международной заявки проверь действующие требования к английскому и допустимые подтверждения.",
   "fundingType": "stipend",
@@ -31,6 +31,10 @@
     {
       "label": "Kyoto · страница программы",
       "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"
+    },
+    {
+      "label": "Список лабораторий Kyoto Amgen (PDF)",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/wp-content/themes/kyoto_un/images/Host_Laboratories.pdf"
     }
   ],
   "deadline": "2027-02-01",
@@ -46,14 +50,15 @@
     "period": "4 June – 5 August 2027",
     "description": "Summer science and biotechnology research with the Amgen Scholars Asia Symposium.",
     "eligibility": "Undergraduates at eligible institutions in Asia who will complete one undergraduate year by the start and return to study for at least one term afterwards.",
-    "research": "Choose from the biotechnology and related host laboratories.",
+    "research": "Listed hosts include Yoshiki Arakawa (neuroscience and neurosurgery), Ryu Abe (artificial photosynthesis and photocatalysis), and Hirofumi Sato (theoretical and computational chemistry). The official PDF lists topics, eligibility and lab websites.",
     "language": "Review the official English criteria and exemptions. Examples include TOEFL iBT 72 and IELTS 5.5.",
     "fundingLabel": "¥180,000, travel and housing",
     "funding": "The award includes a ¥180,000 scholarship, travel, accommodation and official events. Insurance is separate.",
     "route": "Apply through Kyoto and arrange for both recommendations to arrive before the same deadline.",
     "sourceLabels": [
       "Kyoto 2027 application call",
-      "Kyoto program and application guide"
+      "Kyoto program and application guide",
+      "Kyoto Amgen host laboratories (PDF)"
     ],
     "zone": "JST (UTC+9)"
   },
@@ -111,5 +116,8 @@
       "en": "If shortlisted, record the requested motivation video by the second-stage deadline.",
       "ru": "Если пройдёшь первый этап, подготовь мотивационное видео до срока второго этапа."
     }
+  ],
+  "researchSources": [
+    2
   ]
 }

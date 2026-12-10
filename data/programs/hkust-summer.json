@@ -16,7 +16,7 @@
   "period": "14 июня – 6 августа 2027, 8 недель",
   "description": "Работа над выбранным исследовательским проектом с руководителем и итоговая презентация на английском.",
   "eligibility": "Очное обучение в зарубежном вузе за пределами Китая. К началу программы — 18 лет и минимум два завершённых года обучения. CGA от 3,0/4,0 или эквивалент.",
-  "research": "Темы и доступность мест указаны в списке проектов HKUST.",
+  "research": "HKUST публикует проекты по подразделениям с именами руководителей. В подборке есть проект Гарри Яна по оценке видеомоделей для воплощённого ИИ, а также инженерные проекты по подводной робототехнике. Доступность проверяй по каталогу перед подачей.",
   "languageType": "proof",
   "language": "На открытом маршруте требуется подтверждение английского, если это не язык обучения в домашнем вузе.",
   "fundingType": "self",
@@ -31,6 +31,10 @@
     {
       "label": "Описание программы и стоимость",
       "url": "https://summercampus.hkust.edu.hk/hkust-summer-ug-research-program"
+    },
+    {
+      "label": "Проекты и руководители HKUST",
+      "url": "https://summercampus.hkust.edu.hk/research-project"
     }
   ],
   "deadline": "2027-02-15",
@@ -47,14 +51,15 @@
     "period": "14 June – 6 August 2027 · 8 weeks",
     "description": "A mentored project and final research presentation in English.",
     "eligibility": "Full-time undergraduate enrolment at an overseas non-Chinese institution, age 18 or older and two completed academic years by the start, with a CGA of at least 3.0/4.0 or equivalent.",
-    "research": "Check the available Summer Undergraduate Research projects and placements.",
+    "research": "HKUST lists projects by department and names each supervisor. Examples include Harry Yang’s project on evaluating video world models for embodied AI and engineering projects on underwater robotics. Check the project catalog for availability.",
     "language": "On the open route, English evidence is required where English is not the teaching language at your university.",
     "fundingLabel": "",
     "funding": "HKD 200 to apply and HKD 17,700 for the program fee. Tuition for three credits is HKD 21,600 and is waived for nominated exchange students. Visa charges may vary.",
     "route": "Apply through your university for a nomination or send the signed Endorsement Form on the open route. Complete the online application separately.",
     "sourceLabels": [
       "HKUST requirements and application",
-      "Program details and fees"
+      "Program details and fees",
+      "HKUST research projects and supervisors"
     ],
     "fee": "HKD 17,700",
     "zone": "Hong Kong time",
@@ -126,5 +131,8 @@
       "en": "Choose projects and submit the online application by 15 February. Check the application fee and visa procedure.",
       "ru": "Выбери проекты и подай онлайн-заявку до 15 февраля. Сверь сбор за подачу и визовую процедуру."
     }
+  ],
+  "researchSources": [
+    2
   ]
 }

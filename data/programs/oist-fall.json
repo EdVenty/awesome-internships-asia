@@ -19,7 +19,7 @@
   "period": "4–6 месяцев в окне 1 октября 2027 – 31 марта 2028",
   "description": "Работа в исследовательской группе OIST. Содержание стажировки определяется выбранной лабораторией.",
   "eligibility": "Можно податься, если к началу стажировки ты будешь на одном из двух последних курсов бакалавриата. Также принимают магистрантов и выпускников бакалавриата или магистратуры. Действующим студентам нужно согласие своего вуза.",
-  "research": "В Biodiversity and Biocomplexity Unit среди тем перечислены 3D-визуализация и моделирование. Сверяй доступность подразделений OIST в выбранном раунде.",
+  "research": "Примеры подразделений OIST: Biodiversity and Biocomplexity Unit (биоразнообразие и 3D-визуализация) и Analysis and Partial Differential Equations Unit (математический анализ и уравнения в частных производных). Открытые места на осень 2027 года проверяй в таблице доступности OIST.",
   "languageType": "no",
   "language": "Заявка и рекомендации на английском. IELTS/TOEFL необязательны. Сертификат можно приложить по желанию.",
   "fundingType": "stipend",
@@ -38,6 +38,14 @@
     {
       "label": "Доступность лабораторий и проектов",
       "url": "https://www.oist.jp/admissions/research-internship/ri-faculty-project-availability"
+    },
+    {
+      "label": "Biodiversity and Biocomplexity Unit",
+      "url": "https://www.oist.jp/research/research-units/bbu"
+    },
+    {
+      "label": "Analysis and Partial Differential Equations Unit",
+      "url": "https://www.oist.jp/research/research-units/apde"
     }
   ],
   "deadline": "2027-04-15",
@@ -60,7 +68,7 @@
     "period": "4–6 months between 1 October 2027 and 31 March 2028",
     "description": "Join an OIST research unit and work on a project with its researchers.",
     "eligibility": "You may apply if you will be in the final two years of a bachelor’s degree when the placement starts. Master’s students and bachelor’s or master’s graduates are also eligible. Enrolled students need approval from their home institution.",
-    "research": "The Biodiversity and Biocomplexity Unit lists 3D imaging and modelling among its research topics. Check unit availability for the relevant intake.",
+    "research": "Example units include Biodiversity and Biocomplexity (biodiversity and 3D imaging) and Analysis and Partial Differential Equations (mathematical analysis and PDEs). Check OIST’s availability table for Fall 2027 openings.",
     "language": "Application materials and recommendations are in English. IELTS and TOEFL scores are optional.",
     "fundingLabel": "¥2,400 per workday, housing and flights",
     "funding": "OIST provides a furnished room, a round-trip ticket, a shuttle pass and administrative visa support.",
@@ -68,7 +76,9 @@
     "sourceLabels": [
       "OIST application instructions",
       "Program and funding",
-      "Faculty and project availability"
+      "Faculty and project availability",
+      "Biodiversity and Biocomplexity Unit",
+      "Analysis and Partial Differential Equations Unit"
     ],
     "fee": "¥5,000",
     "zone": "JST (UTC+9)",
@@ -167,5 +177,10 @@
       },
       "previousId": "submit"
     }
+  ],
+  "researchSources": [
+    2,
+    3,
+    4
   ]
 }
