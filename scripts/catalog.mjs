@@ -5,6 +5,7 @@ export function readCatalogContent(entries) {
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id) || file !== id + '.json' ||
         !program.title || !program.region || !program.audience?.length || !program.tags?.length ||
         !program.sources?.length || program.sources.some(source => new URL(source.url).protocol !== 'https:') ||
+        (program.costType !== undefined && !['free', 'fee', 'unknown'].includes(program.costType)) ||
         (program.deadline && !/^\d{4}-\d{2}-\d{2}$/.test(program.deadline)) ||
         !checklist?.length || en?.sourceLabels?.length !== program.sources.length ||
         ['city', 'audienceLabel', 'period', 'description', 'eligibility', 'research', 'language', 'fundingLabel',
