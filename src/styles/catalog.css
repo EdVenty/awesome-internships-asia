@@ -119,6 +119,25 @@ body:has(#detail[open]) { overflow: hidden; }
 .detail-section p { margin: 0; }
 .detail-section ul { margin: 0; padding-left: 19px; }
 .detail-section li + li { margin-top: 4px; }
+.detail-section .research-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 8px;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.research-cards .research-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin: 0;
+  padding: 10px 12px;
+  overflow-wrap: anywhere;
+}
+.research-card h4 { font-size: .95rem; margin: 0 0 3px; }
+.research-card p { color: var(--muted); font-size: .875rem; }
+.research-links-title { margin: 12px 0 0; font-size: .875rem; }
 .detail-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 17px 0; align-items: center; }
 .primary, .secondary { display: inline-block; padding: 9px 13px; background: var(--purple); color: #fff; text-decoration: none; border-radius: 8px; border: 1px solid var(--purple); font-size: .875rem; font-weight: 730; }
 .secondary { background: #fff; color: var(--purple); }
