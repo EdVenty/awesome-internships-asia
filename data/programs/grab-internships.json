@@ -1,0 +1,60 @@
+{
+  "id": "grab-internships",
+  "title": "Grab Internships · Singapore",
+  "org": "Grab",
+  "region": "SG",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "ИИ и ML"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.grab.careers/en/teams/internships/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Singapore",
+    "period": "Dates are arranged with the host.",
+    "description": "Engineering, analytics and other team internships at Grab.",
+    "eligibility": "Institution, availability and work requirements vary by role.",
+    "research": "Individual postings describe the technical stack.",
+    "route": "Filter for Singapore and apply directly.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Сингапур",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Практика в разработке, аналитике и других командах Grab.",
+  "eligibility": "Условия по вузу, сроку и праву на работу зависят от вакансии.",
+  "research": "Технический стек указан в вакансии.",
+  "route": "Отфильтруй вакансии в Сингапуре и подай напрямую.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

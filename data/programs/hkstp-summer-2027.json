@@ -1,0 +1,70 @@
+{
+  "id": "hkstp-summer-2027",
+  "title": "HKSTP Summer Internship Programme 2027",
+  "org": "Hong Kong Science and Technology Parks Corporation",
+  "region": "HK",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://careers.hkstp.org/job/Island-East-HKSTP-Summer-Internship-Programme-2027-HK-H/1370930466/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Summer 2027, by department",
+    "description": "Placement with an HKSTP team.",
+    "eligibility": "Hong Kong work authorisation is required. Check the listing for other criteria.",
+    "research": "Responsibilities depend on department.",
+    "route": "Apply directly by noon HKT on 14 February.",
+    "notes": "Interviews are expected March–May, offers May–June.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s",
+    "zone": "HKT (UTC+8)"
+  },
+  "city": "Гонконг",
+  "period": "Лето 2027, по подразделению",
+  "description": "Стажировка в команде HKSTP.",
+  "eligibility": "Нужно право на работу в Гонконге. Остальные критерии — в вакансии.",
+  "research": "Задачи зависят от подразделения.",
+  "route": "Подай через вакансию до полудня HKT 14 февраля.",
+  "notes": "Интервью ожидаются в марте–мае, офферы в мае–июне.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "permission",
+      "ru": "Подтверди право на работу",
+      "en": "Confirm work authorisation"
+    },
+    {
+      "id": "department",
+      "ru": "Выбери подразделение",
+      "en": "Choose a department"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь форму до полудня HKT",
+      "en": "Submit by noon HKT"
+    }
+  ],
+  "deadline": "2027-02-14",
+  "time": "12:00",
+  "zone": "HKT (UTC+8)"
+}

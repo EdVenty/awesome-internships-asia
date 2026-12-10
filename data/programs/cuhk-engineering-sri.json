@@ -1,0 +1,66 @@
+{
+  "id": "cuhk-engineering-sri",
+  "title": "Engineering Summer Research Internship",
+  "org": "The Chinese University of Hong Kong · Faculty of Engineering",
+  "region": "HK",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Робототехника"
+  ],
+  "languageType": "varies",
+  "fundingType": "partial",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.erg.cuhk.edu.hk/erg/SummerResearchInternship",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "Faculty-based research internship.",
+    "eligibility": "Non-final-year engineering undergraduates with CGPA of at least 3.4 under published rules. Check eligible applicants and supervisor endorsement.",
+    "research": "The project is arranged with a Faculty of Engineering supervisor.",
+    "route": "Check external eligibility, then prepare the project proposal and application under faculty instructions.",
+    "funding": "Grant terms depend on the track and completion of the report and poster.",
+    "audienceLabel": "Undergraduate",
+    "fundingLabel": "Conditional grant"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Факультетская программа выполнения исследовательского проекта.",
+  "eligibility": "Инженерный бакалавриат до выпускного курса, CGPA от 3,4 по опубликованным правилам. Проверь список допустимых заявителей и согласование с научруком.",
+  "research": "Проект согласуется с руководителем Faculty of Engineering.",
+  "route": "Проверь условия внешнего допуска. Подготовь заявку и предложение проекта по факультетской инструкции.",
+  "funding": "Условия гранта зависят от трека и выполнения требований к отчёту и постеру.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Проверь допуск внешних студентов на выбранный трек",
+      "en": "Check external-student eligibility"
+    },
+    {
+      "id": "proposal",
+      "ru": "Согласуй предложение с руководителем",
+      "en": "Agree your proposal with a supervisor"
+    },
+    {
+      "id": "report",
+      "ru": "Сверь требования к отчёту и постеру",
+      "en": "Check report and poster requirements"
+    }
+  ],
+  "fundingLabel": "Грант по условиям программы"
+}

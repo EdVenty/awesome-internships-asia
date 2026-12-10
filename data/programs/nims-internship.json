@@ -1,0 +1,68 @@
+{
+  "id": "nims-internship",
+  "title": "NIMS Internship Program",
+  "org": "National Institute for Materials Science",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Материаловедение",
+    "Физика",
+    "Химия"
+  ],
+  "languageType": "varies",
+  "fundingType": "partial",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.nims.go.jp/eng/hr-development/internship.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Tsukuba",
+    "period": "Dates are arranged with the host.",
+    "description": "Materials research with a scientist at NIMS.",
+    "eligibility": "For undergraduate and postgraduate students. Check compatibility rules for Japanese government fellowships.",
+    "research": "Identify a suitable NIMS researcher. The office does not match candidates with hosts.",
+    "route": "Obtain the researcher’s consent and follow NIMS’s procedure.",
+    "funding": "Conditional daily allowance and accommodation costs excluding utilities.",
+    "audienceLabel": "Undergraduate, Master’s, PhD",
+    "fundingLabel": "Conditional support"
+  },
+  "city": "Цукуба",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Исследовательская стажировка по материаловедению у сотрудника NIMS.",
+  "eligibility": "Для студентов бакалавриата и последующих ступеней. Проверь правила совместимости с японскими государственными стипендиями.",
+  "research": "Самостоятельно найди исследователя по теме. Офис NIMS не распределяет кандидатов по группам.",
+  "route": "Получить согласие исследователя и пройти оформление по правилам NIMS.",
+  "funding": "Возможны суточные и оплата жилья без коммунальных расходов по условиям программы.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "host",
+      "ru": "Найди руководителя NIMS",
+      "en": "Identify a NIMS host"
+    },
+    {
+      "id": "support",
+      "ru": "Сверь условия финансовой поддержки",
+      "en": "Check support conditions"
+    },
+    {
+      "id": "submit",
+      "ru": "Согласуй период и пакет с руководителем",
+      "en": "Agree dates and documents with the supervisor"
+    }
+  ],
+  "fundingLabel": "Поддержка при соблюдении условий"
+}

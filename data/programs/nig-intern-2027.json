@@ -1,0 +1,78 @@
+{
+  "id": "nig-intern-2027",
+  "title": "NIG-INTERN 2027",
+  "org": "National Institute of Genetics",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Биология",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "partial",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.nig.ac.jp/en/students/nig-intern/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Mishima",
+    "period": "14 June–23 July 2027",
+    "description": "A summer research placement in an NIG laboratory.",
+    "eligibility": "The programme targets prefinal-year students. Check the rules and FAQ for your degree length and year.",
+    "research": "Use the NIG host listings to choose labs in genetics, genomics or biological informatics.",
+    "route": "Apply through NIG-INTERN and verify timely submission of references.",
+    "language": "Check the application and laboratory language instructions.",
+    "funding": "NIG and participants share costs. Review the published allocation of travel, accommodation and living expenses.",
+    "audienceLabel": "Undergraduate, Master’s",
+    "zone": "JST (UTC+9)",
+    "fundingLabel": "Shared costs"
+  },
+  "city": "Мисима",
+  "period": "14 июня – 23 июля 2027",
+  "description": "Летняя исследовательская работа в лаборатории NIG.",
+  "eligibility": "Программа ориентирована на предпоследний курс. Сверь допустимость своей комбинации курсов и продолжительности обучения с примерами и FAQ организатора.",
+  "research": "Выбери интересующие лаборатории из списка NIG. Направления включают генетику, геномику и биологическую информатику.",
+  "route": "Подай через форму NIG-INTERN и проверь рекомендации в срок.",
+  "language": "Сверь инструкции по языку материалов и работе в группе.",
+  "funding": "Расходы распределяются между участником и NIG. Перед подачей проверь опубликованную схему расходов на транспорт, жильё и пребывание.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Проверь курс по примерам NIG",
+      "en": "Check your year against the NIG examples"
+    },
+    {
+      "id": "labs",
+      "ru": "Выбери лаборатории",
+      "en": "Select laboratories"
+    },
+    {
+      "id": "references",
+      "ru": "Проверь инструкции к рекомендациям",
+      "en": "Review reference instructions"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь комплект до полудня JST",
+      "en": "Submit the application by noon JST"
+    }
+  ],
+  "opens": "2026-12-01",
+  "deadline": "2027-01-04",
+  "time": "12:00",
+  "zone": "JST (UTC+9)",
+  "fundingLabel": "Частичное покрытие"
+}

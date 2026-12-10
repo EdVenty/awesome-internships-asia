@@ -1,0 +1,60 @@
+{
+  "id": "kist-student-internship",
+  "title": "KIST School Student Internship Programme",
+  "org": "Korea Institute of Science and Technology",
+  "region": "KR",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Материаловедение",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://international.ui.ac.id/internship-kist-2026-2/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Seoul and other KIST sites",
+    "period": "Next intake dates are pending.",
+    "description": "KIST lab placement through a partner university route.",
+    "eligibility": "The documented call is for Universitas Indonesia. Other applicants should check with their international office.",
+    "research": "Host labs and projects depend on the intake.",
+    "route": "Request the current notice and internal nomination deadline.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Сеул и другие площадки KIST",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Лабораторная практика KIST по линии партнёрского университета.",
+  "eligibility": "Найденное объявление относится к Universitas Indonesia. Допуск другого вуза запроси через его международный офис.",
+  "research": "Принимающие лаборатории и задачи определяются циклом.",
+  "route": "Запроси актуальное объявление и внутренний срок номинации.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

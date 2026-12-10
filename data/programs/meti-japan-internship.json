@@ -1,0 +1,69 @@
+{
+  "id": "meti-japan-internship",
+  "title": "METI Japan Internship Program",
+  "org": "Ministry of Economy, Trade and Industry",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "graduate"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.internshipprogram.go.jp/english/intern/index.html?id=step1",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Japan or online",
+    "period": "Next intake dates are pending.",
+    "description": "A Japanese-company placement. The 2026 call had on-site and online tracks.",
+    "eligibility": "The 2026 call had OECD DAC nationality rules with exceptions, plus age, residence and degree or final-year criteria.",
+    "research": "Roles include engineering and research assignments.",
+    "route": "Follow the next foreign-applicant call.",
+    "notes": "The source describes the 2026 cycle.",
+    "language": "The 2026 call requested Japanese around JLPT N3 or English.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, Graduates"
+  },
+  "city": "Япония или онлайн",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Практика в японской компании. В 2026 были очный и онлайн-форматы.",
+  "eligibility": "В 2026 действовали условия по гражданству из списка OECD DAC с исключениями, возрасту, месту проживания и наличию диплома или выпускному курсу.",
+  "research": "Роли включают инженерные и исследовательские задачи.",
+  "route": "Следуй инструкции для иностранных кандидатов нового цикла.",
+  "notes": "Источник описывает цикл 2026.",
+  "language": "В 2026 требовалось владение японским примерно JLPT N3 или английским.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Выпускники",
+  "checklist": [
+    {
+      "id": "citizenship",
+      "ru": "Сверь гражданство по списку организатора",
+      "en": "Check citizenship against the organiser’s list"
+    },
+    {
+      "id": "language",
+      "ru": "Проверь языковые документы",
+      "en": "Check language evidence"
+    },
+    {
+      "id": "submit",
+      "ru": "Выбери формат и отправь заявку",
+      "en": "Choose a format and apply"
+    }
+  ]
+}

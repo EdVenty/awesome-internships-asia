@@ -1,0 +1,95 @@
+{
+  "id": "iitgn-gif",
+  "title": "Global Internship Fellowship · 2026–27",
+  "org": "Indian Institute of Technology Gandhinagar",
+  "region": "IN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Физика"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+05:30",
+  "sources": [
+    {
+      "url": "https://sites.iitgn.ac.in/international_admissions/gif/guidelines.php",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://sites.iitgn.ac.in/international_admissions/gif/index.php",
+      "label": "Обзор GIF"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "GIF overview"
+    ],
+    "city": "Gandhinagar",
+    "period": "Typically 6–10 weeks, agreed with the mentor",
+    "description": "A faculty-mentored research placement for international students.",
+    "eligibility": "Applicants must hold a non-Indian passport and be enrolled in a recognised undergraduate or postgraduate programme.",
+    "research": "Agree the project and dates with faculty. Browse the programme's Research section.",
+    "route": "Apply via Apply Now. You may contact a prospective mentor first and include their endorsement.",
+    "notes": "Cycle 2 closes 31 March and Cycle 3 closes 30 June 2027. Timing depends on availability of the mentor and applicant.",
+    "language": "Check the form and confirm the project's working language.",
+    "funding": "INR 3,000 per week towards on-campus living costs. Campus housing is charged separately.",
+    "audienceLabel": "Undergraduate, Master’s, PhD",
+    "zone": "IST (UTC+5:30)",
+    "fundingLabel": "Stipend"
+  },
+  "city": "Гандинагар",
+  "period": "Обычно 6–10 недель по согласованию с наставником",
+  "description": "Индивидуальный исследовательский проект для студентов зарубежных вузов.",
+  "eligibility": "Нужен паспорт страны, отличной от Индии, и действующее обучение в признанном вузе на бакалавриате или последующей ступени.",
+  "research": "Направление и сроки согласуются с преподавателем IITGN. На сайте программы есть раздел Research.",
+  "route": "Подай через ссылку Apply Now. Можно обратиться к потенциальному наставнику до подачи и приложить его согласие.",
+  "notes": "Дедлайн второго цикла 31 марта, третьего 30 июня 2027. Доступность зависит от наставника и выбранного периода.",
+  "language": "Сверь требования формы и рабочий язык проекта.",
+  "funding": "INR 3 000 в неделю на расходы на кампусе. Общежитие оплачивается отдельно.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "lab",
+      "ru": "Выбери направление и преподавателя",
+      "en": "Identify a field and faculty mentor"
+    },
+    {
+      "id": "transcript",
+      "ru": "Подготовь транскрипт",
+      "en": "Prepare your transcript",
+      "guide": {
+        "ru": "Приложи официальную выписку по текущей программе.",
+        "en": "Attach an official transcript for your current degree.",
+        "source": 0
+      }
+    },
+    {
+      "id": "reference",
+      "ru": "Запроси рекомендацию",
+      "en": "Request a reference",
+      "guide": {
+        "ru": "Попроси преподавателя своего вуза описать успеваемость и исследовательский потенциал.",
+        "en": "Ask home-university faculty to address academic performance and research potential.",
+        "source": 0
+      }
+    },
+    {
+      "id": "submit",
+      "ru": "Укажи даты и подай форму выбранного цикла",
+      "en": "Submit with your availability for the chosen cycle"
+    }
+  ],
+  "deadline": "2027-03-31",
+  "zone": "IST (UTC+5:30)",
+  "fundingLabel": "Стипендия"
+}

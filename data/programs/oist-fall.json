@@ -51,7 +51,7 @@
   "deadline": "2027-04-15",
   "time": "23:59",
   "zone": "JST (UTC+9)",
-  "notes": "Результаты ожидаются в середине июня 2027. Дату открытия раунда и список лабораторий сверяй на сайте OIST.",
+  "notes": "Результаты ожидаются в середине июня 2027. На проверенной странице доступности пока нет списка для Fall 2027.",
   "priority": 1,
   "offset": "+09:00",
   "status": "scheduled",
@@ -82,7 +82,7 @@
     ],
     "fee": "¥5,000",
     "zone": "JST (UTC+9)",
-    "notes": "Results are expected in mid-June 2027. Check the official site for the opening date and participating units."
+    "notes": "Results are expected in mid-June 2027. The checked availability page does not yet list Fall 2027 projects."
   },
   "checklist": [
     {
@@ -182,5 +182,6 @@
     2,
     3,
     4
-  ]
+  ],
+  "checked": "2026-12-11"
 }

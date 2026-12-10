@@ -1,0 +1,68 @@
+{
+  "id": "postech-research-visit",
+  "title": "POSTECH Research Visit",
+  "org": "Pohang University of Science and Technology",
+  "region": "KR",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Физика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://ir.postech.ac.kr/ir/in/research-visit.do",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Pohang",
+    "period": "Dates are arranged with the host.",
+    "description": "An individual research placement in a POSTECH group.",
+    "eligibility": "For international students. Confirm enrolment and visit-length criteria.",
+    "research": "Applicants arrange a research project with the prospective supervisor before being invited.",
+    "route": "Obtain host approval two months before the start month. Apply through the International Relations invitation one month before starting.",
+    "notes": "Financial evidence and immigration documents depend on duration and visa.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Пхохан",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Индивидуальный визит в исследовательскую группу POSTECH.",
+  "eligibility": "Для студентов зарубежных вузов. Сверь требования по академическому статусу и сроку визита.",
+  "research": "Кандидат связывается с будущим руководителем и согласует исследование до приглашения.",
+  "route": "Получить согласие руководителя за два месяца до месяца начала. Подать по приглашению International Relations за месяц до старта.",
+  "notes": "Финансовое подтверждение и иммиграционные документы зависят от продолжительности и визы.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "host",
+      "ru": "Получи одобрение группы",
+      "en": "Obtain host approval"
+    },
+    {
+      "id": "enrolment",
+      "ru": "Подготовь подтверждение обучения",
+      "en": "Prepare proof of enrolment"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь форму после приглашения",
+      "en": "Submit once invited"
+    }
+  ]
+}

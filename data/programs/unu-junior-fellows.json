@@ -1,0 +1,60 @@
+{
+  "id": "unu-junior-fellows",
+  "title": "UNU Junior Fellows Internship Programme",
+  "org": "United Nations University",
+  "region": "JP",
+  "audience": [
+    "master",
+    "phd",
+    "graduate"
+  ],
+  "tags": [
+    "Экономика",
+    "Экология"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://unu.edu/junior-fellows-internship-programme",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Tokyo",
+    "period": "Next intake dates are pending.",
+    "description": "Internship with the United Nations University team.",
+    "eligibility": "Check current or recent postgraduate study and the other criteria in the call.",
+    "research": "Assignments vary by vacancy and can include research and office support.",
+    "route": "Use the Junior Fellows page and corresponding vacancy.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Master’s, PhD, Graduates"
+  },
+  "city": "Токио",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Стажировка в команде United Nations University.",
+  "eligibility": "Проверь требования к текущему или недавнему обучению и другие критерии опубликованного набора.",
+  "research": "Обязанности зависят от вакансии, включая исследования и поддержку работы офиса.",
+  "route": "Используй страницу Junior Fellows и объявление о соответствующем цикле.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Магистратура, Аспирантура, Выпускники",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

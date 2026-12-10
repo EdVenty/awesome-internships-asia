@@ -1,0 +1,68 @@
+{
+  "id": "khalifa-visiting-research",
+  "title": "Visiting Undergraduate Research Program",
+  "org": "Khalifa University",
+  "region": "AE",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Энергетика"
+  ],
+  "languageType": "proof",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+04:00",
+  "sources": [
+    {
+      "url": "https://pgapply.ku.ac.ae/register/UG_Research",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Abu Dhabi",
+    "period": "Next intake dates are pending.",
+    "description": "Summer undergraduate research placement.",
+    "eligibility": "The 2026 form lists a CGPA of at least 3.5. Check eligible institutions and year-of-study rules for the next call.",
+    "research": "Topics depend on the available host and research track.",
+    "route": "Use the university application form once the new intake is published.",
+    "notes": "Details are from the published 2026 form.",
+    "language": "The 2026 form lists IELTS 6.0 or equivalent.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Абу-Даби",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя исследовательская практика для бакалавров.",
+  "eligibility": "В форме 2026 указан CGPA от 3,5. Сверь допустимые вузы и курс в следующем наборе.",
+  "research": "Темы зависят от принимающей группы и заявленного профиля.",
+  "route": "Используй университетский портал после публикации текущего набора.",
+  "notes": "Детали относятся к опубликованной форме 2026.",
+  "language": "В форме 2026 указан IELTS от 6,0 или эквивалент.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "gpa",
+      "ru": "Сверь CGPA",
+      "en": "Check your CGPA"
+    },
+    {
+      "id": "english",
+      "ru": "Подготовь языковое подтверждение",
+      "en": "Prepare English evidence"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай форму с академическими данными",
+      "en": "Submit the form with academic information"
+    }
+  ]
+}

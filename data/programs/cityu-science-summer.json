@@ -1,0 +1,60 @@
+{
+  "id": "cityu-science-summer",
+  "title": "Science Inbound Summer Exchange Programme",
+  "org": "City University of Hong Kong",
+  "region": "HK",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Физика",
+    "Математика",
+    "Химия",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.cityu.edu.hk/en/csci/global-outreach/student-exchange/summer-exchange-programme/inbound-summer-exchange-programme",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "Summer research exchange hosted by the College of Science.",
+    "eligibility": "Check partnership and nomination requirements with the College of Science.",
+    "research": "Choose among available faculty projects and mentors.",
+    "route": "Apply through your home institution and follow CityU inbound exchange instructions.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летний исследовательский обмен College of Science.",
+  "eligibility": "Проверь статус партнёрства и номинацию по правилам College of Science.",
+  "research": "Тема и руководитель выбираются из доступных на факультете.",
+  "route": "Подай через маршрут своего вуза и выполни инструкции CityU для входящего обмена.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "nomination",
+      "ru": "Сверь партнёрский маршрут",
+      "en": "Check partnership route"
+    },
+    {
+      "id": "project",
+      "ru": "Выбери тему в College of Science",
+      "en": "Select a College of Science project"
+    }
+  ]
+}

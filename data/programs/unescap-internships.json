@@ -1,0 +1,69 @@
+{
+  "id": "unescap-internships",
+  "title": "UN ESCAP Internship Programme",
+  "org": "UN Economic and Social Commission for Asia and the Pacific",
+  "region": "TH",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd",
+    "graduate"
+  ],
+  "tags": [
+    "Экология",
+    "Энергетика",
+    "Экономика"
+  ],
+  "languageType": "varies",
+  "fundingType": "self",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+07:00",
+  "sources": [
+    {
+      "url": "https://www.unescap.org/jobs/internships",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Bangkok and other duty stations",
+    "period": "By vacancy, typically 2–6 months",
+    "description": "Research and policy internships across ESCAP divisions.",
+    "eligibility": "Final-year undergraduates, degree holders and postgraduate students. Check the vacancy for additional conditions.",
+    "research": "Areas include digital development, transport, energy and sustainability.",
+    "route": "Apply through UN Careers or the link in the ESCAP posting; deadlines are position-specific.",
+    "funding": "These UN placements are unpaid. Check expenses and conditions in the specific vacancy.",
+    "audienceLabel": "Undergraduate, Master’s, PhD, Graduates",
+    "fundingLabel": "Unpaid"
+  },
+  "city": "Бангкок и другие офисы",
+  "period": "По вакансии, обычно 2–6 месяцев",
+  "description": "Стажировки подразделений ESCAP по региональному развитию и аналитике.",
+  "eligibility": "Выпускной курс бакалавриата, полученная первая степень или обучение на последующей ступени. Проверь требования конкретного объявления.",
+  "research": "Направления включают цифровое развитие, транспорт, энергетику и устойчивое развитие.",
+  "route": "Подай через UN Careers или ссылку в конкретной вакансии ESCAP. Дедлайн зависит от позиции.",
+  "funding": "Стажировки ООН по этому маршруту без оплаты. Проверь расходы и условия выбранной вакансии.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура, Выпускники",
+  "checklist": [
+    {
+      "id": "role",
+      "ru": "Выбери вакансию и место работы",
+      "en": "Choose a role and duty station"
+    },
+    {
+      "id": "enrolment",
+      "ru": "Подготовь справку или диплом",
+      "en": "Prepare enrolment or degree evidence"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по дедлайну вакансии",
+      "en": "Apply by the vacancy cutoff"
+    }
+  ],
+  "fundingLabel": "Без оплаты"
+}

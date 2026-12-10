@@ -1,0 +1,78 @@
+{
+  "id": "nycu-short-research",
+  "title": "NYCU Short-Term Research Program",
+  "org": "National Yang Ming Chiao Tung University",
+  "region": "TW",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Информатика",
+    "Инженерия",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "rolling",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.nycu.edu.tw/oia/en/app/artwebsite/view?id=824&module=artwebsite&serno=d429a2e3-ccc1-4ce1-b016-9e8839ed179f",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://oia-sys.nycu.edu.tw/incomingshorttermresearch/index/index",
+      "label": "Портал подачи NYCU"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "NYCU application portal"
+    ],
+    "city": "Hsinchu or Taipei",
+    "period": "Dates are arranged with the host.",
+    "description": "An individually arranged research visit at NYCU.",
+    "eligibility": "Check enrolment and whether an institutional or individual route is available.",
+    "research": "The host faculty determines the lab, campus and project.",
+    "route": "Arrange a host, then submit through the incoming short-term research system.",
+    "notes": "Campus housing is subject to availability.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Синьчжу или Тайбэй",
+  "period": "Срок по согласованию с принимающей стороной.",
+  "description": "Индивидуальный исследовательский визит в NYCU.",
+  "eligibility": "Сверь статус обучения и возможность участия по соглашению или индивидуальному маршруту.",
+  "research": "Лаборатория, кампус и проект зависят от принимающего преподавателя.",
+  "route": "Согласуй принимающую группу, затем отправь материалы через систему входящих краткосрочных визитов.",
+  "notes": "Общежитие не гарантировано.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "host",
+      "ru": "Получить согласие преподавателя",
+      "en": "Obtain faculty consent"
+    },
+    {
+      "id": "passport",
+      "ru": "Подготовь страницу паспорта",
+      "en": "Prepare the passport information page"
+    },
+    {
+      "id": "housing",
+      "ru": "Подбери жильё, если места в кампусе нет",
+      "en": "Arrange housing if campus rooms are unavailable"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь пакет через портал",
+      "en": "Submit through the portal"
+    }
+  ]
+}

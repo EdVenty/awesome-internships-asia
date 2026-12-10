@@ -1,0 +1,69 @@
+{
+  "id": "woven-toyota-overseas",
+  "title": "Woven by Toyota Internship · Overseas Visa-Sponsored Route 2027",
+  "org": "Woven by Toyota",
+  "region": "JP",
+  "audience": [
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Робототехника"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://woven.toyota/en/careers/internship",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Tokyo",
+    "period": "1 June–31 August or 2 August–29 October 2027",
+    "description": "Engineering internship in mobility technology.",
+    "eligibility": "For master’s and PhD students abroad without Japanese work authorisation. A completed bachelor’s degree, graduation before March 2029 and continuous enrolment are required. Exchange students are excluded.",
+    "research": "Team and duties vary by vacancy.",
+    "route": "Use the overseas visa-sponsored route. Cohort deadlines are 1 February and 5 April at 23:59 JST.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Master’s, PhD",
+    "zone": "JST (UTC+9)"
+  },
+  "city": "Токио",
+  "period": "1 июня – 31 августа или 2 августа – 29 октября 2027",
+  "description": "Инженерная стажировка по мобильности.",
+  "eligibility": "Для магистрантов и аспирантов за пределами Японии без разрешения на работу в стране. Нужен диплом бакалавра, выпуск до марта 2029 и обучение весь срок. Студенты по обмену исключены.",
+  "research": "Команда и задачи зависят от вакансии.",
+  "route": "Подавай по Overseas Students Without a Japan Work Permit. Дедлайны 1 февраля и 5 апреля в 23:59 JST.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "degree",
+      "ru": "Подготовь подтверждение диплома бакалавра",
+      "en": "Prepare bachelor’s degree certification"
+    },
+    {
+      "id": "role",
+      "ru": "Выбери вакансию и поток",
+      "en": "Select a role and cohort"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь форму вакансии",
+      "en": "Submit the role application"
+    }
+  ],
+  "deadline": "2027-02-01",
+  "time": "23:59",
+  "zone": "JST (UTC+9)"
+}

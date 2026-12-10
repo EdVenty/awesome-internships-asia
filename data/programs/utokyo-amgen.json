@@ -1,0 +1,80 @@
+{
+  "id": "utokyo-amgen",
+  "title": "UTokyo Amgen Scholars Program 2027",
+  "org": "The University of Tokyo",
+  "region": "JP",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Биология",
+    "Биотехнологии",
+    "Химия"
+  ],
+  "languageType": "proof",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Tokyo",
+    "period": "3 June–5 August 2027",
+    "description": "Eight weeks of laboratory research and the Amgen Scholars Asia Symposium.",
+    "eligibility": "Undergraduates at eligible institutions. Check the country list, prior study requirements and return-to-study rule.",
+    "research": "Use the programme’s host list. UTokyo asks applicants to avoid contacting hosts directly.",
+    "route": "Apply through The Admissions Office (TAO). Two references must arrive before you can finalise the application and before the deadline.",
+    "notes": "Results are expected in mid-to-late March.",
+    "language": "Provide accepted proof of English or confirm an exemption.",
+    "funding": "See the programme’s financial support section for award and accommodation terms.",
+    "audienceLabel": "Undergraduate",
+    "zone": "JST (UTC+9)",
+    "fundingLabel": "Amgen funding"
+  },
+  "city": "Токио",
+  "period": "3 июня – 5 августа 2027",
+  "description": "Восемь недель лабораторной работы и симпозиум Amgen Scholars Asia.",
+  "eligibility": "Бакалавры вузов допустимого региона. Сверь опубликованный список стран, требования к завершённому курсу и возвращению к обучению после стажировки.",
+  "research": "Выбери принимающие лаборатории из списка организатора. Университет просит не обращаться к руководителям напрямую.",
+  "route": "Подача через The Admissions Office (TAO). Две рекомендации должны поступить до отправки заявки и до общего дедлайна.",
+  "notes": "Результаты ожидаются в середине или конце марта.",
+  "language": "Приложи допустимое подтверждение английского или проверь условия освобождения.",
+  "funding": "Финансовая поддержка и размещение описаны в разделе программы на официальной странице.",
+  "audienceLabel": "Бакалавриат",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь страну вуза и статус обучения",
+      "en": "Check institution location and enrolment"
+    },
+    {
+      "id": "lab",
+      "ru": "Выбери проекты из списка",
+      "en": "Choose projects from the host roster"
+    },
+    {
+      "id": "references",
+      "ru": "Запроси две рекомендации в TAO",
+      "en": "Request two references in TAO"
+    },
+    {
+      "id": "submit",
+      "ru": "Проверь письма и отправь форму",
+      "en": "Confirm both letters and submit"
+    }
+  ],
+  "opens": "2026-11-01",
+  "deadline": "2027-02-01",
+  "time": "15:00",
+  "zone": "JST (UTC+9)",
+  "fundingLabel": "Поддержка Amgen"
+}

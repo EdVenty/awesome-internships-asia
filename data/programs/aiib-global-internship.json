@@ -1,0 +1,62 @@
+{
+  "id": "aiib-global-internship",
+  "title": "AIIB Global Internship Program",
+  "org": "Asian Infrastructure Investment Bank",
+  "region": "CN",
+  "audience": [
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Экономика",
+    "Энергетика",
+    "Инженерия"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://aiib.org/en/opportunities/career/job-vacancies/internship/index.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Beijing, by vacancy",
+    "period": "Next intake dates are pending.",
+    "description": "Project assignments in infrastructure finance and multilateral banking.",
+    "eligibility": "Check degree level, language and availability for each vacancy.",
+    "research": "Departments and duties vary by listing.",
+    "route": "Select a role in AIIB Careers and apply via the posting.",
+    "notes": "The linked announcement covers the 2026 cycle.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Master’s, PhD"
+  },
+  "city": "Пекин, по вакансии",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Проектные роли в финансировании инфраструктуры и работе многостороннего банка.",
+  "eligibility": "Сверь требования к уровню обучения, языку и доступности по каждой вакансии.",
+  "research": "Подразделение и обязанности определяются объявлением.",
+  "route": "Выбери роль в AIIB Careers и отправь заявку по вакансии.",
+  "notes": "Найденное объявление относится к циклу 2026.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "role",
+      "ru": "Выбери позицию по интересующему направлению",
+      "en": "Choose a relevant assignment"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай через AIIB Careers",
+      "en": "Apply via AIIB Careers"
+    }
+  ]
+}

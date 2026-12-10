@@ -1,0 +1,65 @@
+{
+  "id": "westlake-wire",
+  "title": "Westlake International Research Exchange · WIRE",
+  "org": "Westlake University",
+  "region": "CN",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Биология",
+    "Инженерия",
+    "Материаловедение"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://en.westlake.edu.cn/admissions/summer_sessions/westlake_international_research_exchange/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hangzhou",
+    "period": "Next intake dates are pending.",
+    "description": "International research exchange with Westlake University laboratories.",
+    "eligibility": "Confirm eligible degree level, institutional agreements and nomination arrangements.",
+    "research": "Available host labs and fields depend on the exchange route.",
+    "route": "Use the WIRE page and your international office’s instructions.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Ханчжоу",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Международный исследовательский обмен с лабораториями Westlake University.",
+  "eligibility": "Уточни подходящую ступень, наличие соглашения и порядок выдвижения кандидатов.",
+  "research": "Принимающие лаборатории и академические темы зависят от маршрута обмена.",
+  "route": "Используй официальную страницу WIRE и инструкции своего международного офиса.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Уточни условия своего вуза",
+      "en": "Confirm your institution’s route"
+    },
+    {
+      "id": "lab",
+      "ru": "Выбери исследовательскую группу",
+      "en": "Shortlist a research group"
+    },
+    {
+      "id": "submit",
+      "ru": "Запроси инструкцию актуального набора",
+      "en": "Obtain instructions for the current intake"
+    }
+  ]
+}

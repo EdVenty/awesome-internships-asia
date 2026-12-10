@@ -1,0 +1,61 @@
+{
+  "id": "astri-summer",
+  "title": "ASTRI Summer Internship Programme",
+  "org": "Hong Kong Applied Science and Technology Research Institute",
+  "region": "HK",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "ИИ и ML"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://www.astri.org/en/careers/internships/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "Applied research placement with ASTRI.",
+    "eligibility": "Confirm discipline, degree level and permission to work for the position.",
+    "research": "Topics depend on the host division.",
+    "route": "Apply through the ASTRI posting.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Прикладная исследовательская практика ASTRI.",
+  "eligibility": "Проверь профиль, образовательный уровень и право на работу для выбранной позиции.",
+  "research": "Темы зависят от принимающего подразделения.",
+  "route": "Подавай по объявлению на сайте ASTRI.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sony-japan-internships",
+  "title": "Sony Japan Internships",
+  "org": "Sony Group",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Компьютерное зрение"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.sony.com/ja/SonyInfo/Jobs/internship/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Japan, by vacancy",
+    "period": "Next intake dates are pending.",
+    "description": "Internship vacancies across Sony’s Japanese businesses.",
+    "eligibility": "Study year, institution and work authorisation depend on the opening.",
+    "research": "Projects vary by business unit.",
+    "route": "Select the business unit and apply via the careers page.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Япония, по вакансии",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Вакансии стажёров в подразделениях Sony в Японии.",
+  "eligibility": "Требования к курсу, месту обучения и разрешению на работу зависят от вакансии.",
+  "research": "Задачи определяет подразделение.",
+  "route": "Открой набор нужного подразделения и подай через карьерную страницу.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

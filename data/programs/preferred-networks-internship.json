@@ -1,0 +1,61 @@
+{
+  "id": "preferred-networks-internship",
+  "title": "Preferred Networks Internship",
+  "org": "Preferred Networks",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "ИИ и ML",
+    "Информатика",
+    "Инженерия"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://www.preferred.jp/en/careers/internship",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Japan, by position",
+    "period": "Next intake dates are pending.",
+    "description": "Research and engineering placement alongside PFN employees.",
+    "eligibility": "Eligibility and experience rules vary by role.",
+    "research": "AI, semiconductors, computing infrastructure and model deployment.",
+    "route": "Select a topic and apply under the official call.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Япония, по позиции",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Исследовательская и инженерная практика с сотрудниками PFN.",
+  "eligibility": "Допуск и требования к опыту указаны по позиции.",
+  "research": "ИИ, полупроводники, вычислительная инфраструктура и инженерная реализация моделей.",
+  "route": "Выбери тему и подай по официальному объявлению.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

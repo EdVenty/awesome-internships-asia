@@ -1,0 +1,62 @@
+{
+  "id": "hku-srp",
+  "title": "HKU Summer Research Programme",
+  "org": "The University of Hong Kong",
+  "region": "HK",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Инженерия",
+    "Биология",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hong Kong",
+    "period": "Next intake dates are pending.",
+    "description": "A mentored summer research programme run by HKU Graduate School.",
+    "eligibility": "Check eligible study years, enrolment and academic requirements in the next call.",
+    "research": "Potential mentors are listed by faculty.",
+    "route": "Use the SRP portal once the new call is published.",
+    "notes": "The official announcement covers the completed 2026 intake.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Гонконг",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летняя исследовательская программа Graduate School с наставником.",
+  "eligibility": "Проверь допустимые курсы, формат обучения и академические требования в следующем наборе.",
+  "research": "Публикуются списки потенциальных руководителей по факультетам.",
+  "route": "Используй портал SRP после публикации текущего конкурса.",
+  "notes": "Официальная страница относится к завершённому набору 2026.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "mentor",
+      "ru": "Выбери темы по списку наставников",
+      "en": "Choose topics from the mentor lists"
+    },
+    {
+      "id": "submit",
+      "ru": "Подготовь пакет по требованиям актуального набора",
+      "en": "Prepare the package for the current intake"
+    }
+  ]
+}

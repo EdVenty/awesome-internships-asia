@@ -1,0 +1,66 @@
+{
+  "id": "adobe-research-bengaluru",
+  "title": "Adobe Research Internships · Bengaluru",
+  "org": "Adobe Research",
+  "region": "IN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "3D-графика",
+    "Компьютерное зрение",
+    "ИИ и ML"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+05:30",
+  "sources": [
+    {
+      "url": "https://research.adobe.com/careers/internships/",
+      "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://research.adobe.com/careers/bangalore/",
+      "label": "Площадка в Бенгалуру"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page",
+      "Bengaluru office"
+    ],
+    "city": "Bengaluru",
+    "period": "Next intake dates are pending.",
+    "description": "Industrial research placement at Adobe Research.",
+    "eligibility": "Check for an India-based opening and required study level.",
+    "research": "Research areas include graphics, computer vision and ML. Internship topics depend on the role.",
+    "route": "Find a Bengaluru position via Adobe Research Careers.",
+    "funding": "Confirm funding terms in the current call.",
+    "audienceLabel": "Undergraduate, Master’s, PhD"
+  },
+  "city": "Бенгалуру",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Индустриальная исследовательская практика Adobe Research.",
+  "eligibility": "Проверь наличие позиции в Индии и требуемую ступень обучения.",
+  "research": "Графика, компьютерное зрение и ML относятся к областям Adobe Research. Темы стажировки зависят от вакансии.",
+  "route": "Выбери позицию Bengaluru в Adobe Research Careers.",
+  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Сверь допуск по объявлению",
+      "en": "Check eligibility in the call"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай по ссылке организатора",
+      "en": "Apply via the organiser"
+    }
+  ]
+}

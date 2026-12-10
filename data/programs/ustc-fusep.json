@@ -1,0 +1,73 @@
+{
+  "id": "ustc-fusep",
+  "title": "Future Scientist Exchange Program · FuSEP Summer Research",
+  "org": "University of Science and Technology of China",
+  "region": "CN",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Физика",
+    "Инженерия",
+    "Информатика",
+    "Химия"
+  ],
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "pending",
+  "offset": "+08:00",
+  "sources": [
+    {
+      "url": "https://fusep.ustc.edu.cn/fusep/",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Hefei",
+    "period": "Next intake dates are pending.",
+    "description": "Summer research placement for international students at USTC.",
+    "eligibility": "Check current year-of-study, nationality and enrolment requirements.",
+    "research": "Use the FuSEP project and mentor roster.",
+    "route": "Apply through the programme portal. The 2026 call requested a passport copy and one recommendation.",
+    "notes": "22 March was the extended deadline for the 2026 call.",
+    "funding": "In 2026, tuition, registration and campus housing fees were waived.",
+    "audienceLabel": "Undergraduate, Master’s"
+  },
+  "city": "Хэфэй",
+  "period": "Даты следующего набора уточняются.",
+  "description": "Летний исследовательский проект USTC для иностранных студентов.",
+  "eligibility": "Проверь актуальные ограничения по курсу, гражданству и статусу обучения.",
+  "research": "Тема и наставник выбираются по списку FuSEP.",
+  "route": "Используй портал программы. В наборе 2026 требовались паспорт и одно рекомендательное письмо.",
+  "notes": "Срок 22 марта был продлённым дедлайном набора 2026.",
+  "funding": "В 2026 не взималась плата за обучение, регистрацию и жильё на кампусе.",
+  "audienceLabel": "Бакалавриат, Магистратура",
+  "checklist": [
+    {
+      "id": "project",
+      "ru": "Выбери принимающий проект",
+      "en": "Select a host project"
+    },
+    {
+      "id": "passport",
+      "ru": "Подготовь копию страницы паспорта",
+      "en": "Prepare a passport copy"
+    },
+    {
+      "id": "reference",
+      "ru": "Запроси рекомендацию",
+      "en": "Request a recommendation"
+    },
+    {
+      "id": "submit",
+      "ru": "Сверь новый срок подачи",
+      "en": "Check the new submission deadline"
+    }
+  ]
+}
