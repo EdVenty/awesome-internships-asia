@@ -17,7 +17,7 @@
   "period": "1 июля – 31 августа 2027",
   "description": "Двухмесячный исследовательский проект под наставничеством преподавателя NTU.",
   "eligibility": "Студенты выпускного курса бакалавриата или исследовательской магистратуры с выпуском в 2027 или 2028. Предпочтительны STEM и интерес к исследовательской карьере.",
-  "research": "Выбор темы из проектов NTU на текущий набор.",
+  "research": "Стажировка проходит под руководством преподавателя NTU. Для знакомства с направлениями можно посмотреть каталог исследовательских институтов и центров NTU. Конкретный проект и руководителя сверяй в материалах текущего набора GCF.",
   "languageType": "varies",
   "language": "Подтверждение языка и формат документов проверь в форме текущего набора.",
   "fundingType": "stipend",
@@ -36,6 +36,10 @@
     {
       "label": "Общая инструкция по подготовке заявки",
       "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/how-to-apply"
+    },
+    {
+      "label": "Исследовательские институты и центры NTU",
+      "url": "https://www.ntu.edu.sg/research/research-capabilities"
     }
   ],
   "opens": "2027-01-15",
@@ -49,7 +53,7 @@
     "period": "1 July – 31 August 2027",
     "description": "A two-month faculty-mentored research project at NTU.",
     "eligibility": "Final-year bachelor’s or research master’s students graduating in 2027 or 2028. STEM and an interest in research are preferred.",
-    "research": "Review NTU’s research projects for the current intake.",
+    "research": "Fellows work under NTU faculty mentorship. Use NTU’s research institute and center directory to explore fields, then consult the current GCF application materials for project and supervisor availability.",
     "language": "Check the current form for language requirements. NTU’s guidance asks for an official transcript in English.",
     "fundingLabel": "SGD 5,000 and housing",
     "funding": "The fellowship includes SGD 5,000 and accommodation.",
@@ -57,7 +61,8 @@
     "sourceLabels": [
       "NTU · 2027 intake",
       "Programme details",
-      "Application preparation guidance"
+      "Application preparation guidance",
+      "NTU research institutes and centers"
     ],
     "zone": "Singapore time"
   },
@@ -143,5 +148,9 @@
       "en": "Verify the final requirements in the 2027 portal and submit there.",
       "ru": "Сверь окончательные требования в форме 2027 года и отправь заявку через неё."
     }
+  ],
+  "researchSources": [
+    2,
+    3
   ]
 }

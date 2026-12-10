@@ -19,7 +19,7 @@
   "period": "От 6 недель с 1 июня по 30 сентября 2027",
   "description": "Исследовательская работа в лаборатории Цинхуа под руководством преподавателя.",
   "eligibility": "Очное обучение за пределами материкового Китая. Как минимум один год бакалавриата к началу стажировки, GPA от 3,0/4,0 или эквивалент. На странице также указано ограничение по гражданству / постоянному резидентству материкового Китая.",
-  "research": "Группа Tao Du в IIIS занимается компьютерной графикой, машинным обучением и робототехникой. Уточни, принимает ли группа стажёров в этом раунде.",
+  "research": "В перечне GRP есть группы по фотоэнергетике и хранению энергии (Solar Energy Conversion and Storage Laboratory), теории информации (Laboratory for Information Theory and Its Applications) и медицинскому ИИ (AIMS Laboratory). Группа Тао Ду занимается графикой, машинным обучением и робототехникой. Доступность сверяй с перечнем GRP и руководителем.",
   "languageType": "proof",
   "language": "Английский. В качестве подтверждения указаны, например, TOEFL от 78, IELTS от 6.0 или справка об обучении на английском. Китайский не требуется.",
   "costType": "free",
@@ -35,6 +35,10 @@
     {
       "label": "IIIS · группа Tao Du",
       "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/The_research_group_of_Professor_Du_Tao_s_laborator.htm"
+    },
+    {
+      "label": "Список лабораторий Tsinghua GRP (PDF)",
+      "url": "https://www.tsinghua.edu.cn/__local/2/CC/B2/ADFB12D98D71DAFB926DC11BB2F_C68070DA_4A9E6.pdf"
     }
   ],
   "opens": "2027-01-20",
@@ -56,14 +60,15 @@
     "period": "At least 6 weeks between 1 June and 30 September 2027",
     "description": "A faculty-supervised research placement in a Tsinghua laboratory.",
     "eligibility": "Full-time enrolment outside mainland China, at least one undergraduate year completed by the start, and a GPA of 3.0/4.0 or equivalent. Review the mainland Chinese citizenship and permanent residency rules.",
-    "research": "Tao Du’s IIIS group works on computer graphics, machine learning and robotics. Confirm host availability for the current intake.",
+    "research": "The GRP roster includes the Solar Energy Conversion and Storage Laboratory, the Laboratory for Information Theory and Its Applications, and the AIMS Laboratory for medical AI. Tao Du’s IIIS group works on graphics, machine learning and robotics. Confirm availability against the GRP roster and with the supervisor.",
     "language": "English is required. The program lists TOEFL 78, IELTS 6.0 or a medium-of-instruction certificate as examples. Chinese is optional.",
     "fundingLabel": "No tuition or application fee",
     "funding": "Tsinghua waives tuition and application fees. Participants cover other expenses.",
     "route": "Send a CV and a proposal to a prospective supervisor. Apply online after the mentor confirms the placement with the international office.",
     "sourceLabels": [
       "Tsinghua Global Research Program 2027",
-      "IIIS · Tao Du research group"
+      "IIIS · Tao Du research group",
+      "Tsinghua GRP laboratory roster (PDF)"
     ],
     "zone": "Beijing time",
     "notes": "Decisions are expected in April 2027. The university deadline follows mentor approval."
@@ -139,5 +144,9 @@
       "en": "Confirm the mentor has notified the international office, then submit through the program portal.",
       "ru": "Убедись, что научрук подтвердил место международному офису, и отправь форму программы."
     }
+  ],
+  "researchSources": [
+    2,
+    1
   ]
 }

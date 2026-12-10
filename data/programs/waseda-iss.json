@@ -16,7 +16,7 @@
   "period": "До 90 дней",
   "description": "Исследовательский визит в выбранную группу через International Scholar Services.",
   "eligibility": "На момент заявки нужно быть зачисленным в магистратуру вуза за пределами Японии.",
-  "research": "Группу выбирает заявитель. Для графики и компьютерного зрения стоит проверить исследования в выбранном подразделении и возможность приёма.",
+  "research": "Лаборатория зависит от приглашения научного руководителя. Используй официальный справочник Waseda для поиска по теме, например по компьютерному зрению, графике или инженерии, и обсуждай возможность стажировки напрямую.",
   "languageType": "varies",
   "language": "Язык работы и применимые документы уточняются у принимающей группы.",
   "fundingType": "unknown",
@@ -33,6 +33,10 @@
     {
       "label": "Требования для Research Intern",
       "url": "https://www.waseda.jp/top/en/about/work/organizations/international-affairs-division/iss/subject"
+    },
+    {
+      "label": "Справочник исследователей Waseda",
+      "url": "https://w-rdb.waseda.jp/search?m=home&l=en"
     }
   ],
   "offset": "+09:00",
@@ -48,14 +52,15 @@
     "period": "Up to 90 days",
     "description": "An individual lab visit through Waseda International Scholar Services.",
     "eligibility": "Applicants must be currently enrolled in a master’s degree at a university outside Japan.",
-    "research": "Identify a suitable supervisor and discuss potential graphics, vision or engineering research.",
+    "research": "The host lab depends on an invitation from a supervisor. Use Waseda’s official researcher directory to search by topic, such as computer vision, graphics or engineering, then discuss the visit with the researcher.",
     "language": "Check the working language and applicable documentation with your host.",
     "fundingLabel": "Ask the host about funding",
     "funding": "Confirm costs, accommodation and potential support with the host.",
     "route": "Get preliminary agreement from a supervisor and submit to ISS. Allow at least four months for processing a complete set of documents.",
     "sourceLabels": [
       "Waseda ISS application instructions",
-      "Research Intern eligibility"
+      "Research Intern eligibility",
+      "Waseda researcher directory"
     ],
     "deadlineNote": "Allow at least four months for the complete package before your proposed start date."
   },
@@ -108,5 +113,9 @@
       "en": "Submit the complete ISS package with at least four months of processing time before the intended start.",
       "ru": "Подай полный пакет ISS с запасом не менее четырёх месяцев до желаемой даты начала."
     }
+  ],
+  "researchSources": [
+    2,
+    0
   ]
 }

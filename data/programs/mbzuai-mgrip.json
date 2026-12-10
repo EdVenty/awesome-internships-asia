@@ -17,7 +17,7 @@
   "period": "7 июня – 2 июля 2027",
   "description": "Четыре недели научной работы в области искусственного интеллекта. Прежнее название — UGRIP.",
   "eligibility": "Предпоследний курс бакалавриата или магистратуры по STEM. Ожидаемое завершение текущей программы после сентября 2027. CGPA от 3,5/4,0 или эквивалент.",
-  "research": "Доступные направления включают компьютерное зрение, машинное обучение, обработку языка, робототехнику и другие темы из списка проектов 2027.",
+  "research": "На 2027 год опубликованы проекты, включая ассистента для умных очков, который анализирует видео в реальном времени. В заявке нужно указать три проекта по приоритету. Имена руководителей MBZUAI сообщает принятым участникам.",
   "languageType": "proof",
   "language": "IELTS Academic от 6,5 или TOEFL iBT от 90, также есть другие признанные тесты. DET от 120 допускается при ограниченном доступе к другим вариантам. Университет также принимает официальное подтверждение об обучении на английском по правилам программы.",
   "fundingType": "stipend",
@@ -28,6 +28,10 @@
     {
       "label": "MBZUAI · MGRIP 2027",
       "url": "https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program"
+    },
+    {
+      "label": "Проекты MBZUAI на 2027 год",
+      "url": "https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program#what-research-will-you-undertake"
     }
   ],
   "opens": "2027-01-01",
@@ -46,13 +50,14 @@
     "period": "7 June – 2 July 2027",
     "description": "Four weeks of hands-on AI research. Formerly called UGRIP.",
     "eligibility": "Penultimate year of a STEM bachelor’s or master’s degree, with graduation expected after September 2027. Minimum CGPA 3.5/4.0 or equivalent.",
-    "research": "Projects include computer vision, machine learning, language processing and robotics.",
+    "research": "The 2027 project list includes a real-time video assistant for smart glasses. Rank three projects in your application. MBZUAI shares the supervisors’ names with admitted candidates.",
     "language": "Examples include IELTS Academic 6.5 and TOEFL iBT 90. DET 120 is accepted where access to other listed tests is limited. Official confirmation of English-medium instruction is another option under program rules.",
     "fundingLabel": "Funded program",
     "funding": "See the official MGRIP page for what the program covers.",
     "route": "Apply via the MBZUAI portal and indicate preferred projects. Applications are reviewed during the intake.",
     "sourceLabels": [
-      "MBZUAI MGRIP 2027"
+      "MBZUAI MGRIP 2027",
+      "MBZUAI 2027 research projects"
     ],
     "zone": "GST (UTC+4)"
   },
@@ -133,5 +138,8 @@
       "en": "Upload the complete application in the MBZUAI portal before the GST deadline.",
       "ru": "Загрузи полный комплект в портал MBZUAI до дедлайна по времени GST."
     }
+  ],
+  "researchSources": [
+    1
   ]
 }

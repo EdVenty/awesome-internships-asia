@@ -17,7 +17,7 @@
   "period": "Срок определяется вместе с научным руководителем",
   "description": "Индивидуальная исследовательская стажировка на кампусе Ягами со статусом visiting research student.",
   "eligibility": "Для студентов зарубежных вузов на профильных программах. Конкретные условия зависят от лаборатории и необходимости студенческой визы.",
-  "research": "Инженерные и естественно-научные проекты по профилю выбранной лаборатории.",
+  "research": "Руководителя из Faculty of Science and Technology нужно найти самостоятельно и получить его согласие до подачи. В каталоге преподавателей можно искать по информатике, системному проектированию, механике и другим кафедрам.",
   "languageType": "varies",
   "language": "Сверь требования конкретного руководителя и пакет документов для своего маршрута.",
   "fundingType": "self",
@@ -36,6 +36,10 @@
     {
       "label": "Подача без студенческой визы",
       "url": "https://www.keio.ac.jp/en/st/admissions-en/research_internship/noneed_visa/"
+    },
+    {
+      "label": "Преподаватели и исследовательские группы Keio",
+      "url": "https://www.keio.ac.jp/en/st/faculty/"
     }
   ],
   "status": "rolling",
@@ -49,7 +53,7 @@
     "period": "Dates agreed with the host supervisor",
     "description": "An individual placement at Keio’s Yagami campus as an international visiting research student.",
     "eligibility": "Enrolment in a relevant degree at a university abroad is required. Check the laboratory and student-visa conditions.",
-    "research": "Research topics depend on the host science or engineering lab.",
+    "research": "Find a supervisor in the Faculty of Science and Technology and obtain their agreement before applying. The faculty directory lists researchers in information and computer science, system design engineering, mechanical engineering and other departments.",
     "language": "Confirm the working language and application documents for your route with the supervisor.",
     "fundingLabel": "",
     "funding": "¥253,000 for a term of up to four months. If a student visa is needed, the handling fee is ¥30,000. Housing and insurance are separate. Keio lists no scholarships for this route.",
@@ -57,7 +61,8 @@
     "sourceLabels": [
       "Keio Research Internship",
       "Student visa route",
-      "Route without student visa"
+      "Route without student visa",
+      "Keio Science and Technology faculty directory"
     ],
     "fee": "¥253,000",
     "deadlineNote": "Depends on your visa route and start date"
@@ -122,5 +127,8 @@
       "en": "Submit the complete set online. After acceptance follow Keio’s payment and visa instructions.",
       "ru": "Отправь полный комплект онлайн. После отбора следуй инструкциям Keio по оплате и визе."
     }
+  ],
+  "researchSources": [
+    3
   ]
 }

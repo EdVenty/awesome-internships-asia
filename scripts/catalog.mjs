@@ -11,6 +11,8 @@ export function readCatalogContent(entries) {
         ['city', 'audienceLabel', 'period', 'description', 'eligibility', 'research', 'language', 'fundingLabel',
           'funding', 'route', 'notes', 'zone', 'opensLabel', 'deadlineNote', 'fee']
           .some(key => program[key] && typeof en[key] !== 'string') ||
+        (program.researchSources !== undefined && (!Array.isArray(program.researchSources) ||
+          program.researchSources.some(index => !Number.isInteger(index) || !program.sources[index]))) ||
         new Set(checklist.map(step => step.id)).size !== checklist.length ||
         checklist.some(step => !step.id || !step.en || !step.ru ||
           (step.previousId && checklist.some(current => current.id === step.previousId)) ||

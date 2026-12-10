@@ -18,7 +18,7 @@
   "period": "13 июля – 24 августа 2027",
   "description": "Летний исследовательский проект на факультете естественных наук Университета Осаки.",
   "eligibility": "Участник должен оставаться студентом своей текущей программы весь период ISP. Минимальный GPA — 2,10 по шкале 3,00 в пересчёте по формуле университета.",
-  "research": "Подбор лаборатории по заявке. Следи за перечнем подразделений и условиями конкретных проектов.",
+  "research": "В заявке укажи три группы или руководителей. Есть направления по математике, физике, химии, биологии, наукам о полимерах, Земле и космосе. Среди полимерных групп перечислены Synthetic Polymer Chemistry и Polymer Physical Chemistry. В списке ISP есть ограничения по кафедрам и кампусам.",
   "languageType": "proof",
   "language": "Нужно подтверждение английского. Подтверждение японского прикладывается при наличии и применимости.",
   "fundingType": "partial",
@@ -33,6 +33,14 @@
     {
       "label": "Форма подачи",
       "url": "https://reg.sci.osaka-u.ac.jp/lm/index.php/285724?lang=en"
+    },
+    {
+      "label": "Допустимые группы Osaka ISP",
+      "url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/#research-groups"
+    },
+    {
+      "label": "Группы по наукам о полимерах",
+      "url": "https://www.chem.sci.osaka-u.ac.jp/graduate/mms/en/lab/index.html"
     }
   ],
   "opens": "2026-11-30",
@@ -49,14 +57,16 @@
     "period": "13 July – 24 August 2027",
     "description": "A summer lab placement at the University of Osaka School of Science.",
     "eligibility": "Remain enrolled in your current degree throughout the placement. The minimum converted GPA is 2.10 on the university’s 3.00 scale.",
-    "research": "List your preferred School of Science research fields. The program matches you with a lab.",
+    "research": "List three research groups or supervisors. Options cover mathematics, physics, chemistry, biology, macromolecular science, and earth and space science. Examples include Synthetic Polymer Chemistry and Polymer Physical Chemistry. Check the ISP roster for department and campus restrictions.",
     "language": "Provide proof of English. Add proof of Japanese if applicable.",
     "fundingLabel": "Limited scholarships",
     "funding": "Tuition is ¥57,600. Lab fees are waived. Accommodation, travel and insurance are separate. Certain partner nominations qualify for a tuition waiver.",
     "route": "Apply through the ISP portal. Get the Nomination & Declaration form signed before submitting.",
     "sourceLabels": [
       "Osaka ISP 2027",
-      "Application form"
+      "Application form",
+      "Eligible Osaka ISP research groups",
+      "Macromolecular Science research groups"
     ],
     "fee": "¥57,600",
     "zone": "JST (UTC+9)"
@@ -132,5 +142,9 @@
       "en": "Check the file limits and upload the required PDFs to the ISP form.",
       "ru": "Проверь лимиты файлов и загрузи обязательные PDF в форму ISP."
     }
+  ],
+  "researchSources": [
+    2,
+    3
   ]
 }

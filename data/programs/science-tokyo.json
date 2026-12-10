@@ -18,7 +18,7 @@
   "period": "Индивидуальный срок до одного года",
   "description": "Исследовательский визит в лабораторию Science Tokyo. Этот путь доступен в том числе студентам вузов без партнёрского соглашения.",
   "eligibility": "Для студентов со второго курса бакалавриата и студентов последующих ступеней. Перед заявкой необходимо найти лабораторию и получить согласие научного руководителя.",
-  "research": "Из направлений для поиска подойдут компьютерное зрение, проекционная AR и 3D-реконструкция. Наличие места уточняется у конкретного руководителя.",
+  "research": "Кандидат сам находит лабораторию и согласует место с руководителем. В каталоге преподавателей можно искать по магистерским направлениям: например, по информатике и инженерным специальностям. Условия и наличие мест уточняй у выбранной группы.",
   "languageType": "varies",
   "language": "Проверь актуальные варианты подтверждения языка и условия принимающей группы.",
   "fundingType": "self",
@@ -29,6 +29,10 @@
     {
       "label": "Science Tokyo · International Visiting Students",
       "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/non-degree/visiting"
+    },
+    {
+      "label": "Преподаватели по магистерским направлениям",
+      "url": "https://www.titech.ac.jp/english/0/prospective-students/faculty"
     }
   ],
   "status": "rolling",
@@ -49,13 +53,14 @@
     "period": "Individual visit of up to one year",
     "description": "A laboratory visit at Science Tokyo, including a fee-paying route for students from non-partner universities.",
     "eligibility": "Open to undergraduates from their second year and to graduate students. Secure a host supervisor before applying.",
-    "research": "Look for groups working on computer vision, projection AR or 3D reconstruction and confirm availability directly.",
+    "research": "Applicants arrange a placement directly with a supervisor. Browse the faculty directory by graduate major, including computing and engineering, then confirm availability with the group.",
     "language": "Submit acceptable proof of English unless exempt. The official instructions list IELTS, TOEFL, TOEIC and Duolingo among the options.",
     "fundingLabel": "",
     "funding": "Tuition is ¥29,700 per month. The application fee is ¥9,800 and the enrolment fee is ¥84,600. Science Tokyo lists no scholarship for this route.",
     "route": "Arrange dates and written consent with a supervisor, then contact Global Education for online submission.",
     "sourceLabels": [
-      "Science Tokyo International Visiting Students"
+      "Science Tokyo International Visiting Students",
+      "Faculty by graduate major"
     ],
     "fee": "¥29,700/month",
     "deadlineNote": "By the 10th of a month more than three months before enrolment. For example, by 10 May for a 1 September start."
@@ -153,5 +158,8 @@
       "en": "Pay the ¥9,800 application fee and submit the payment confirmation with the application.",
       "ru": "Оплати взнос за заявку ¥9 800 и приложи подтверждение к форме."
     }
+  ],
+  "researchSources": [
+    1
   ]
 }

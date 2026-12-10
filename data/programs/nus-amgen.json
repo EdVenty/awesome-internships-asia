@@ -15,7 +15,7 @@
   "period": "Лето 2027",
   "description": "Летняя исследовательская программа под руководством преподавателей и сотрудников лабораторий NUS.",
   "eligibility": "Бакалавры, обучающиеся в вузах из списка стран и регионов NUS. Казахстан входит в список, Россия не перечислена. Вуз обучения важнее паспорта для этого критерия.",
-  "research": "Исследовательские проекты по биологии и смежным областям.",
+  "research": "Программа проходит в NUS и охватывает биологию, биотехнологию и смежные области. Предложения по конкретным проектам получают кандидаты, прошедшие предварительный отбор. Направления исследований можно посмотреть на сайте Department of Biological Sciences.",
   "languageType": "proof",
   "language": "Среди допустимых подтверждений TOEFL iBT от 72 или IELTS от 5,5. Для полностью англоязычного вуза подходит официальное письмо.",
   "fundingType": "stipend",
@@ -30,6 +30,10 @@
     {
       "label": "Официальный чек-лист 2027",
       "url": "https://www.dbs.nus.edu.sg/wp-content/uploads/sites/7/2026/09/Amgen-Application-Checklist-2027.pdf"
+    },
+    {
+      "label": "Department of Biological Sciences · исследования",
+      "url": "https://www.dbs.nus.edu.sg/research/"
     }
   ],
   "opens": "2026-11-01",
@@ -43,14 +47,15 @@
     "period": "Summer 2027",
     "description": "An intensive summer research attachment in life sciences at NUS.",
     "eligibility": "Applicants must be undergraduates at an institution on NUS’s Asia eligibility list. The list includes Kazakhstan. Russia is not listed.",
-    "research": "Research in biology, biotechnology and related fields. Projects are offered to shortlisted applicants.",
+    "research": "NUS Amgen covers biology, biotechnology and related fields. Project options are shared with shortlisted applicants. Explore the Department of Biological Sciences for an overview of its research.",
     "language": "NUS lists TOEFL iBT 72, IELTS 5.5 and other options, including a letter documenting English-medium study.",
     "fundingLabel": "SGD 6,000, housing and travel grant",
     "funding": "NUS lists an SGD 6,000 stipend and arranged accommodation. International scholars may receive up to SGD 1,500 for travel. Participants arrange their insurance.",
     "route": "Apply through the NUS page and use the 2027 checklist for file names and upload instructions.",
     "sourceLabels": [
       "NUS Amgen Scholars 2027",
-      "Official 2027 application checklist"
+      "Official 2027 application checklist",
+      "Department of Biological Sciences research"
     ],
     "zone": "Singapore time"
   },
@@ -114,5 +119,9 @@
       "en": "Name your PDFs as specified and place them in one ZIP. Follow the upload instructions received after applying.",
       "ru": "Назови PDF по шаблону и собери их в один ZIP. Следуй инструкции по загрузке из письма после заполнения заявки."
     }
+  ],
+  "researchSources": [
+    0,
+    2
   ]
 }

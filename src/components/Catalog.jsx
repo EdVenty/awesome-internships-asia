@@ -132,7 +132,18 @@ function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, t
       <p>{program.funding}</p>
     </section>
     <DetailSection title={t.eligibility}>{program.eligibility}</DetailSection>
-    <DetailSection title={t.research}>{program.research}</DetailSection>
+    {program.research && <section className="detail-section">
+      <h3>{t.research}</h3>
+      <p>{program.research}</p>
+      {program.researchSources?.length > 0 && <ul>
+        {program.researchSources.map(index => {
+          const source = program.sources[index];
+          return <li key={source.url}>
+            <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
+          </li>;
+        })}
+      </ul>}
+    </section>}
     <DetailSection title={t.languageReqs}>{program.language}</DetailSection>
     <DetailSection title={t.route}>{program.route}</DetailSection>
     <Checklist items={program.checklist} sources={program.sources} steps={steps} toggleStep={toggleStep} locale={locale} t={t} />
