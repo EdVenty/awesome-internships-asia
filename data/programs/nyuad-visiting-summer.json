@@ -1,6 +1,6 @@
 {
   "id": "nyuad-visiting-summer",
-  "title": "Visiting Student Summer Undergraduate Research Program 2027",
+  "title": "Visiting Student Summer Undergraduate Research Program 2027 · UAE-Based Students",
   "org": "NYU Abu Dhabi",
   "region": "AE",
   "audience": [
@@ -28,24 +28,24 @@
       "Official program page"
     ],
     "city": "Abu Dhabi",
-    "period": "Seven weeks, starting in May for NYU and June for UAE-based students",
+    "period": "June–23 July 2027, seven weeks",
     "description": "On-site faculty research projects at NYU Abu Dhabi.",
-    "eligibility": "For full-time students at UAE universities or NYU New York/Shanghai. UAE citizenship or a valid UAE residence visa is required. The programme cannot sponsor that visa. Target GPA is above 3.3.",
+    "eligibility": "Full-time undergraduates at UAE universities with UAE citizenship or a valid UAE residence visa. The programme primarily targets sophomores and juniors. The target GPA is above 3.3, with exceptions at the supervisor’s discretion.",
     "research": "Projects are listed by division with supervisor, duties and requirements.",
-    "route": "Apply through your route. The UAE-based and NYU priority deadline is 15 February at 17:00 GST; NYU final deadline is 1 April.",
+    "route": "Apply by 15 February at 17:00 GST. You can apply for up to three projects, with a separate application for each.",
     "funding": "Campus-based participants are offered USD 150 per week and accommodation if needed.",
-    "audienceLabel": "Undergraduate",
+    "audienceLabel": "Undergraduates at UAE universities",
     "zone": "GST (UTC+4)",
     "fundingLabel": "USD 150 per week and conditional housing"
   },
   "city": "Абу-Даби",
-  "period": "Семь недель, с мая для NYU и с июня для студентов вузов ОАЭ",
+  "period": "Июнь – 23 июля 2027, семь недель",
   "description": "Очные исследовательские проекты с преподавателями NYU Abu Dhabi.",
-  "eligibility": "Для очных студентов вузов ОАЭ либо NYU New York и NYU Shanghai. Нужно гражданство ОАЭ или действующая резидентская виза; университет не спонсирует визу только для этого визита. Целевой GPA выше 3,3.",
+  "eligibility": "Очные бакалавры вузов ОАЭ с гражданством ОАЭ или действующей резидентской визой. Программа рассчитана прежде всего на 2–3 курсы. Целевой GPA выше 3,3, исключения возможны по решению руководителя.",
   "research": "Проекты опубликованы по факультетам. У каждого указаны руководитель, обязанности и требования.",
-  "route": "Подай по своему маршруту. Для вузов ОАЭ и приоритетной заявки NYU срок 15 февраля 17:00 GST, финальный срок NYU 1 апреля.",
+  "route": "Подай до 15 февраля, 17:00 GST. Можно выбрать до трёх проектов, на каждый нужна отдельная заявка.",
   "funding": "Для участников, работающих на кампусе, заявлены USD 150 в неделю и жильё при необходимости.",
-  "audienceLabel": "Бакалавриат",
+  "audienceLabel": "Бакалавры вузов ОАЭ",
   "checklist": [
     {
       "id": "visa",

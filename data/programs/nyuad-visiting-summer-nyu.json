@@ -1,0 +1,71 @@
+{
+  "id": "nyuad-visiting-summer-nyu",
+  "title": "Visiting Student Summer Undergraduate Research Program 2027 · NYU New York and Shanghai",
+  "org": "NYU Abu Dhabi",
+  "region": "AE",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Биология"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-11",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+04:00",
+  "sources": [
+    {
+      "url": "https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html",
+      "label": "Официальная страница программы"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official program page"
+    ],
+    "city": "Abu Dhabi",
+    "period": "24 May–9 July 2027",
+    "description": "On-site faculty research projects at NYU Abu Dhabi.",
+    "eligibility": "Full-time undergraduates at NYU New York or NYU Shanghai with UAE citizenship or a valid UAE residence visa. NYU Abu Dhabi cannot sponsor residence solely for this programme. At least 44 completed credits and good academic and disciplinary standing are required. The target GPA is above 3.3, with exceptions at the supervisor’s discretion.",
+    "research": "Projects are listed by division with supervisor, duties and requirements.",
+    "route": "The priority deadline is 15 February at 17:00 GST. The final deadline is 1 April. Submit a separate application for each of up to three projects.",
+    "funding": "Campus-based participants are offered USD 150 per week and accommodation if needed.",
+    "audienceLabel": "NYU New York and NYU Shanghai undergraduates",
+    "zone": "GST (UTC+4)",
+    "fundingLabel": "USD 150 per week and conditional housing",
+    "notes": "The university does not specify a cutoff time for 1 April."
+  },
+  "city": "Абу-Даби",
+  "period": "24 мая – 9 июля 2027",
+  "description": "Очные исследовательские проекты с преподавателями NYU Abu Dhabi.",
+  "eligibility": "Очные бакалавры NYU New York или NYU Shanghai. Нужно гражданство ОАЭ или действующая резидентская виза. NYU Abu Dhabi не оформляет резидентство специально для программы. Требуется минимум 44 кредита и хорошая академическая и дисциплинарная репутация. Целевой GPA выше 3,3, исключения возможны по решению руководителя.",
+  "research": "Проекты опубликованы по факультетам. У каждого указаны руководитель, обязанности и требования.",
+  "route": "Приоритетная подача до 15 февраля, 17:00 GST. Окончательный дедлайн — 1 апреля. Можно выбрать до трёх проектов, на каждый нужна отдельная заявка.",
+  "funding": "Для участников, работающих на кампусе, заявлены USD 150 в неделю и жильё при необходимости.",
+  "audienceLabel": "Бакалавры NYU New York и NYU Shanghai",
+  "checklist": [
+    {
+      "id": "visa",
+      "ru": "Подтверди действующий статус в ОАЭ",
+      "en": "Confirm valid UAE residential status"
+    },
+    {
+      "id": "project",
+      "ru": "Выбери проект по специализации",
+      "en": "Choose a project aligned with your degree"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь заявку до срока своего маршрута",
+      "en": "Apply before your route’s cutoff"
+    }
+  ],
+  "deadline": "2027-04-01",
+  "zone": "GST (UTC+4)",
+  "fundingLabel": "USD 150 в неделю и жильё по условиям",
+  "notes": "Время окончания приёма 1 апреля университет не указал."
+}

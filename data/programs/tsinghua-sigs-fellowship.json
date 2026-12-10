@@ -5,8 +5,7 @@
   "region": "CN",
   "audience": [
     "bachelor",
-    "master",
-    "phd"
+    "master"
   ],
   "tags": [
     "Инженерия",
@@ -32,23 +31,23 @@
     "city": "Shenzhen",
     "period": "Next intake dates are pending.",
     "description": "Inbound research placement at Tsinghua SIGS.",
-    "eligibility": "Confirm study level, invitation and timing in the SIGS call.",
+    "eligibility": "For undergraduates and master’s students currently enrolled at other universities.",
     "research": "Identify a research team at the Shenzhen campus.",
     "funding": "Confirm funding terms in the current call.",
-    "audienceLabel": "Undergraduate, Master’s, PhD"
+    "audienceLabel": "Undergraduate and master’s students"
   },
   "city": "Шэньчжэнь",
   "period": "Даты следующего набора уточняются.",
   "description": "Входящий исследовательский визит в Tsinghua SIGS.",
-  "eligibility": "Сверь допустимый уровень обучения, приглашение и условия своего периода по объявлению SIGS.",
+  "eligibility": "Для действующих студентов бакалавриата и магистратуры других университетов.",
   "research": "Подбери группу по направлениям кампуса в Шэньчжэне.",
   "funding": "Условия финансирования уточни по текущему объявлению.",
-  "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
+  "audienceLabel": "Бакалавриат и магистратура",
   "checklist": [
     {
       "id": "eligibility",
-      "ru": "Сверь допуск по объявлению",
-      "en": "Check eligibility in the call"
+      "ru": "Подтверди обучение на бакалавриате или в магистратуре другого вуза",
+      "en": "Confirm undergraduate or master’s enrolment at another university"
     },
     {
       "id": "submit",

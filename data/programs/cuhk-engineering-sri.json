@@ -29,27 +29,27 @@
     ],
     "city": "Hong Kong",
     "period": "Next intake dates are pending.",
-    "description": "Faculty-based research internship.",
-    "eligibility": "Non-final-year engineering undergraduates with CGPA of at least 3.4 under published rules. Check eligible applicants and supervisor endorsement.",
+    "description": "An internal research internship run by CUHK’s Faculty of Engineering.",
+    "eligibility": "Open only to non-final-year CUHK engineering undergraduates with a CGPA of at least 3.4. More advanced students receive priority.",
     "research": "The project is arranged with a Faculty of Engineering supervisor.",
-    "route": "Check external eligibility, then prepare the project proposal and application under faculty instructions.",
+    "route": "Arrange a project with a CUHK engineering professor, prepare a one-page proposal and upload the signed application and endorsed proposal as a PDF.",
     "funding": "Grant terms depend on the track and completion of the report and poster.",
-    "audienceLabel": "Undergraduate",
+    "audienceLabel": "CUHK engineering undergraduates",
     "fundingLabel": "Conditional grant"
   },
   "city": "Гонконг",
   "period": "Даты следующего набора уточняются.",
-  "description": "Факультетская программа выполнения исследовательского проекта.",
-  "eligibility": "Инженерный бакалавриат до выпускного курса, CGPA от 3,4 по опубликованным правилам. Проверь список допустимых заявителей и согласование с научруком.",
+  "description": "Внутренняя исследовательская стажировка инженерного факультета CUHK.",
+  "eligibility": "Только бакалавры инженерного факультета CUHK до выпускного курса, с CGPA от 3,4. Приоритет у студентов старших курсов.",
   "research": "Проект согласуется с руководителем Faculty of Engineering.",
-  "route": "Проверь условия внешнего допуска. Подготовь заявку и предложение проекта по факультетской инструкции.",
+  "route": "Согласуй проект с преподавателем инженерного факультета CUHK, подготовь одностраничное предложение и отправь подписанную форму и одобренное предложение в PDF.",
   "funding": "Условия гранта зависят от трека и выполнения требований к отчёту и постеру.",
-  "audienceLabel": "Бакалавриат",
+  "audienceLabel": "Бакалавры инженерного факультета CUHK",
   "checklist": [
     {
       "id": "eligibility",
-      "ru": "Проверь допуск внешних студентов на выбранный трек",
-      "en": "Check external-student eligibility"
+      "ru": "Подтверди, что учишься на инженерном факультете CUHK до выпускного курса и CGPA не ниже 3,4",
+      "en": "Confirm CUHK engineering enrolment, non-final-year status and a CGPA of at least 3.4"
     },
     {
       "id": "proposal",
