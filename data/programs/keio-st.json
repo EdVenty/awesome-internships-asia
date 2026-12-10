@@ -1,0 +1,92 @@
+{
+  "id": "keio-st",
+  "title": "Research Internship@Keio-ST",
+  "org": "Keio University · Science and Technology",
+  "region": "JP",
+  "city": "Йокогама",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "audienceLabel": "Студенты технических и естественно-научных направлений",
+  "tags": [
+    "Инженерия",
+    "Информатика"
+  ],
+  "period": "Срок определяется вместе с научным руководителем",
+  "description": "Индивидуальная исследовательская стажировка на кампусе Ягами со статусом visiting research student.",
+  "eligibility": "Для студентов зарубежных вузов на профильных программах. Конкретные условия зависят от лаборатории и необходимости студенческой визы.",
+  "research": "Инженерные и естественно-научные проекты по профилю выбранной лаборатории.",
+  "languageType": "varies",
+  "language": "Сверь требования конкретного руководителя и пакет документов для своего маршрута.",
+  "fundingType": "self",
+  "fundingLabel": "",
+  "funding": "Взнос ¥253 000 за период до четырёх месяцев. Если требуется оформление студенческой визы, сбор за обработку — ¥30 000. Жильё и страховка оплачиваются отдельно. Стипендии по этому маршруту отсутствуют.",
+  "route": "Получить согласие потенциального руководителя в Graduate School of Science and Technology. Затем выбрать инструкцию для заявителей со студенческой визой или без неё.",
+  "sources": [
+    {
+      "label": "Keio · Research Internship",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/research_internship/"
+    },
+    {
+      "label": "Подача со студенческой визой",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/research_internship/need_visa/"
+    },
+    {
+      "label": "Подача без студенческой визы",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/research_internship/noneed_visa/"
+    }
+  ],
+  "status": "rolling",
+  "deadlineNote": "По маршруту и сроку визы",
+  "priority": 6,
+  "offset": "+09:00",
+  "fee": "¥253 000",
+  "en": {
+    "city": "Yokohama",
+    "audienceLabel": "Science and engineering students",
+    "period": "Dates agreed with the host supervisor",
+    "description": "An individual placement at Keio’s Yagami campus as an international visiting research student.",
+    "eligibility": "Enrolment in a relevant degree at a university abroad is required. Check the laboratory and student-visa conditions.",
+    "research": "Research topics depend on the host science or engineering lab.",
+    "language": "Confirm the working language and application documents for your route with the supervisor.",
+    "fundingLabel": "",
+    "funding": "¥253,000 for a term of up to four months. If a student visa is needed, the handling fee is ¥30,000. Housing and insurance are separate. Keio lists no scholarships for this route.",
+    "route": "Obtain the supervisor’s permission, choose the applicable visa route and submit during its window.",
+    "sourceLabels": [
+      "Keio Research Internship",
+      "Student visa route",
+      "Route without student visa"
+    ],
+    "fee": "¥253,000",
+    "deadlineNote": "Depends on your visa route and start date"
+  },
+  "checklist": [
+    {
+      "id": "mentor",
+      "en": "Get explicit permission from a Keio Science and Technology supervisor.",
+      "ru": "Получи согласие научрука Keio Science and Technology."
+    },
+    {
+      "id": "route",
+      "en": "Choose the visa or no-visa route and check the window for your intended start date.",
+      "ru": "Определи визовый маршрут и проверь окно подачи для выбранной даты начала."
+    },
+    {
+      "id": "forms",
+      "en": "Prepare the route-specific forms, photograph, agreement and research plan.",
+      "ru": "Заполни формы своего маршрута, подготовь фото, соглашение и исследовательский план."
+    },
+    {
+      "id": "university",
+      "en": "Request English proof of university enrolment and gather the remaining route-specific documents.",
+      "ru": "Запроси справку об обучении на английском и собери остальные документы по выбранному маршруту."
+    },
+    {
+      "id": "submit",
+      "en": "Submit the complete set online. After acceptance follow Keio’s payment and visa instructions.",
+      "ru": "Отправь полный комплект онлайн. После отбора следуй инструкциям Keio по оплате и визе."
+    }
+  ]
+}

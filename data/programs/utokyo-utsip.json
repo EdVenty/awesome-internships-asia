@@ -1,0 +1,88 @@
+{
+  "id": "utokyo-utsip",
+  "title": "UTSIP Kashiwa",
+  "org": "The University of Tokyo · Frontier Sciences",
+  "region": "JP",
+  "city": "Касива",
+  "audience": [
+    "bachelor"
+  ],
+  "audienceLabel": "Бакалавриат в зарубежном вузе",
+  "tags": [
+    "Инженерия",
+    "Энергетика",
+    "Биология",
+    "Экология"
+  ],
+  "period": "21 июня – 6 августа 2027",
+  "description": "Лабораторная работа в Graduate School of Frontier Sciences, включая презентацию результатов и общие занятия участников.",
+  "eligibility": "Нужно сохранять статус бакалавра в зарубежном вузе на весь срок программы. Программа ориентирована на тех, кто рассматривает дальнейшую учёбу в магистратуре в Японии.",
+  "research": "Материаловедение, энергетика, сложные системы, биология и медицина, окружающая среда и устойчивое развитие.",
+  "languageType": "proof",
+  "language": "TOEFL, IELTS или TOEIC. Есть исключения по гражданству, стране обучения или языку преподавания. Для англоязычного вуза нужна официальная справка.",
+  "fundingType": "stipend",
+  "fundingLabel": "¥130 000 и жильё",
+  "funding": "Университет указывает стипендию ¥130 000 и размещение. Взнос за участие — ¥70 000, невозвратный.",
+  "route": "Подать онлайн-заявку через сайт UTSIP и выбрать интересующие проекты.",
+  "sources": [
+    {
+      "label": "UTSIP · описание и финансирование",
+      "url": "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/utsip/"
+    },
+    {
+      "label": "Инструкция по подаче",
+      "url": "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/how_to_apply/"
+    }
+  ],
+  "deadline": "2027-01-13",
+  "time": "17:00",
+  "zone": "JST (UTC+9)",
+  "priority": 5,
+  "offset": "+09:00",
+  "fee": "¥70 000",
+  "en": {
+    "city": "Kashiwa",
+    "audienceLabel": "Undergraduates enrolled outside Japan",
+    "period": "21 June – 6 August 2027",
+    "description": "A Graduate School of Frontier Sciences research placement with a final presentation and shared activities.",
+    "eligibility": "Remain an undergraduate at an overseas institution throughout the program. The program is intended for students interested in future graduate study in Japan.",
+    "research": "Topics include materials, energy, complex systems, bioscience, environmental studies and sustainability.",
+    "language": "TOEFL, IELTS or TOEIC is accepted. The university lists exemptions by nationality, place of study or language of instruction.",
+    "fundingLabel": "¥130,000 scholarship and housing",
+    "funding": "The university lists a ¥130,000 scholarship and accommodation. The ¥70,000 participation fee is non-refundable.",
+    "route": "Choose a host lab and apply via the overseas-undergraduate UTSIP form.",
+    "sourceLabels": [
+      "UTSIP program and funding",
+      "Application instructions"
+    ],
+    "fee": "¥70,000",
+    "zone": "JST (UTC+9)"
+  },
+  "checklist": [
+    {
+      "id": "lab",
+      "en": "Choose a lab from the list for Program B and check that you can attend the full period.",
+      "ru": "Выбери лабораторию программы B и убедись, что можешь участвовать весь срок."
+    },
+    {
+      "id": "registration",
+      "en": "Request a transcript and a current certificate of registration from your university.",
+      "ru": "Запроси транскрипт и актуальную справку об обучении."
+    },
+    {
+      "id": "language",
+      "en": "Prepare your English test result or the relevant exemption document.",
+      "ru": "Подготовь результат теста или документ для освобождения от него."
+    },
+    {
+      "id": "application",
+      "en": "Complete the UTSIP form using the instructions for overseas undergraduates and submit the required documents.",
+      "ru": "Заполни форму UTSIP для студентов зарубежных вузов и отправь комплект документов."
+    },
+    {
+      "id": "budget",
+      "en": "Budget for the ¥70,000 participation fee payable after acceptance.",
+      "ru": "Учти взнос ¥70 000, который нужно будет оплатить после отбора."
+    }
+  ]
+}

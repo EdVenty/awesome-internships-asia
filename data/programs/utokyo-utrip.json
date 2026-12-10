@@ -1,0 +1,100 @@
+{
+  "id": "utokyo-utrip",
+  "title": "UTokyo Research Internship Program",
+  "org": "The University of Tokyo · School of Science",
+  "region": "JP",
+  "city": "Токио",
+  "audience": [
+    "bachelor"
+  ],
+  "audienceLabel": "Бакалавриат после 1 года обучения",
+  "tags": [
+    "Физика",
+    "Химия",
+    "Биология",
+    "Науки о Земле"
+  ],
+  "period": "23 июня – 3 августа 2027, 6 недель",
+  "description": "Лабораторный проект School of Science для студентов зарубежных вузов.",
+  "eligibility": "Нужно завершить минимум один год бакалавриата до старта и вернуться к обучению после стажировки. Программа рассчитана на направления естественных наук и смежные специальности.",
+  "research": "Выбор проекта из списка School of Science. Набор направлений зависит от лабораторий текущего цикла.",
+  "languageType": "proof",
+  "language": "TOEFL или эквивалент, например IELTS. Для носителей английского и студентов с 8 годами непрерывного обучения на английском есть исключение. Ранее истёкший результат допускается при наличии подтверждения.",
+  "fundingType": "stipend",
+  "fundingLabel": "Поддержка и жильё",
+  "funding": "Подробности покрытия и размер финансовой поддержки указаны в разделе программы и в условиях оффера.",
+  "route": "Заполнить онлайн-форму и проверить, что рекомендатель отдельно отправил свою форму.",
+  "sources": [
+    {
+      "label": "UTRIP · подача и требования",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/"
+    },
+    {
+      "label": "UTRIP · сайт программы",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/"
+    },
+    {
+      "label": "Расписание программы",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/program/schedule.html"
+    },
+    {
+      "label": "Финансовая поддержка",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/financial-support/"
+    }
+  ],
+  "deadline": "2026-12-25",
+  "time": "17:00",
+  "zone": "JST (UTC+9)",
+  "keywords": [
+    "Токийский университет",
+    "Tokyo University"
+  ],
+  "priority": 3,
+  "offset": "+09:00",
+  "en": {
+    "city": "Tokyo",
+    "audienceLabel": "Undergraduates after one year of study",
+    "period": "23 June – 3 August 2027 · 6 weeks",
+    "description": "A School of Science lab project for undergraduates enrolled abroad.",
+    "eligibility": "Complete at least one undergraduate year by the start and return to your degree after the placement. Relevant fields include natural sciences and related disciplines.",
+    "research": "Choose among the School of Science projects published for the current intake.",
+    "language": "Submit TOEFL or equivalent proof such as IELTS, unless you qualify for an exemption. The program accepts an expired score if you can document it.",
+    "fundingLabel": "Funding and accommodation",
+    "funding": "See the official funding page and your offer for the coverage and award amount.",
+    "route": "Submit the online application and confirm that your referee submits their recommendation separately.",
+    "sourceLabels": [
+      "UTRIP application and eligibility",
+      "UTRIP program",
+      "Program schedule",
+      "Financial support"
+    ],
+    "zone": "JST (UTC+9)"
+  },
+  "checklist": [
+    {
+      "id": "project",
+      "en": "Choose a School of Science project and check your enrolment both before and after the internship.",
+      "ru": "Выбери проект School of Science и проверь статус обучения до и после стажировки."
+    },
+    {
+      "id": "materials",
+      "en": "Prepare the motivation statement, CV and recent academic transcript.",
+      "ru": "Подготовь мотивационный текст, CV и актуальный транскрипт."
+    },
+    {
+      "id": "english",
+      "en": "Upload English test results if required, or use the program’s exemption if eligible.",
+      "ru": "Приложи результат языкового теста, если он нужен, или подтверди право на освобождение."
+    },
+    {
+      "id": "reference",
+      "en": "Register one referee and confirm they submitted the recommendation in the system.",
+      "ru": "Укажи одного рекомендателя и проверь, что рекомендация отправлена через систему."
+    },
+    {
+      "id": "submit",
+      "en": "Submit the online application before the published JST deadline.",
+      "ru": "Отправь онлайн-заявку до дедлайна по японскому времени."
+    }
+  ]
+}

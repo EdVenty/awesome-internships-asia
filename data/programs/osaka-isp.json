@@ -1,0 +1,91 @@
+{
+  "id": "osaka-isp",
+  "title": "International Summer Program · ISP",
+  "org": "The University of Osaka · School of Science",
+  "region": "JP",
+  "city": "Осака",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "audienceLabel": "Бакалавриат, магистратура",
+  "tags": [
+    "Физика",
+    "Математика",
+    "Химия",
+    "Биология"
+  ],
+  "period": "13 июля – 24 августа 2027",
+  "description": "Летний исследовательский проект на факультете естественных наук Университета Осаки.",
+  "eligibility": "Участник должен оставаться студентом своей текущей программы весь период ISP. Минимальный GPA — 2,10 по шкале 3,00 в пересчёте по формуле университета.",
+  "research": "Подбор лаборатории по заявке. Следи за перечнем подразделений и условиями конкретных проектов.",
+  "languageType": "proof",
+  "language": "Нужно подтверждение английского. Подтверждение японского прикладывается при наличии и применимости.",
+  "fundingType": "partial",
+  "fundingLabel": "Ограниченные стипендии",
+  "funding": "Плата за обучение — ¥57 600. Лабораторный сбор отменён; жильё, дорога и страховка оплачиваются отдельно. Для отдельных номинаций от партнёров предусмотрено освобождение от платы; варианты стипендий ограничены.",
+  "route": "Подать заявку на портале ISP. Заранее получить подписанную форму Nomination & Declaration.",
+  "sources": [
+    {
+      "label": "Osaka · ISP 2027",
+      "url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/"
+    },
+    {
+      "label": "Форма подачи",
+      "url": "https://reg.sci.osaka-u.ac.jp/lm/index.php/285724?lang=en"
+    }
+  ],
+  "opens": "2026-11-30",
+  "openTime": "13:00",
+  "deadline": "2027-01-08",
+  "time": "17:00",
+  "zone": "JST (UTC+9)",
+  "priority": 4,
+  "offset": "+09:00",
+  "fee": "¥57 600",
+  "en": {
+    "city": "Osaka",
+    "audienceLabel": "Undergraduates and master’s students",
+    "period": "13 July – 24 August 2027",
+    "description": "A summer lab placement at the University of Osaka School of Science.",
+    "eligibility": "Remain enrolled in your current degree throughout the placement. The minimum converted GPA is 2.10 on the university’s 3.00 scale.",
+    "research": "List your preferred School of Science research fields. The program matches you with a lab.",
+    "language": "Provide proof of English. Add proof of Japanese if applicable.",
+    "fundingLabel": "Limited scholarships",
+    "funding": "Tuition is ¥57,600. Lab fees are waived. Accommodation, travel and insurance are separate. Certain partner nominations qualify for a tuition waiver.",
+    "route": "Apply through the ISP portal. Get the Nomination & Declaration form signed before submitting.",
+    "sourceLabels": [
+      "Osaka ISP 2027",
+      "Application form"
+    ],
+    "fee": "¥57,600",
+    "zone": "JST (UTC+9)"
+  },
+  "checklist": [
+    {
+      "id": "eligibility",
+      "en": "Convert your GPA using the Osaka formula and confirm your enrolment for the whole placement.",
+      "ru": "Пересчитай GPA по формуле Осаки и подтверди статус студента на весь срок."
+    },
+    {
+      "id": "nomination",
+      "en": "Download and obtain signatures on the Nomination & Declaration form.",
+      "ru": "Скачай и подпиши форму Nomination & Declaration вместе с вузом."
+    },
+    {
+      "id": "motivation",
+      "en": "Prepare the ISP motivation letter and request one recommendation.",
+      "ru": "Подготовь мотивационное письмо ISP и запроси одну рекомендацию."
+    },
+    {
+      "id": "proof",
+      "en": "Collect your official transcript and proof of English. Include Japanese proof where applicable.",
+      "ru": "Подготовь официальный транскрипт и подтверждение английского. Приложи японский, если применимо."
+    },
+    {
+      "id": "submit",
+      "en": "Check the file limits and upload the required PDFs to the ISP form.",
+      "ru": "Проверь лимиты файлов и загрузи обязательные PDF в форму ISP."
+    }
+  ]
+}

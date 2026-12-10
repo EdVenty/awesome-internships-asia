@@ -1,0 +1,100 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import Catalog from './Catalog.jsx';
+import { messages } from '../lib/i18n.js';
+import { repositoryUrl } from '../lib/repository.js';
+import '../styles/catalog.css';
+
+const { locale } = Astro.props;
+const t = messages[locale];
+const catalogPaths = { en: getRelativeLocaleUrl('en'), ru: getRelativeLocaleUrl('ru') };
+const apiUrl = import.meta.env.BASE_URL.replace(/\/$/, '') + '/api/internships.json';
+const alternatives = ['en', 'ru'].map(code => ({
+  code,
+  path: catalogPaths[code] + '?lang=' + code,
+  label: code === 'en' ? 'English' : 'Русский',
+}));
+---
+<!doctype html>
+<html lang={locale}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#eeedf7" />
+  <meta name="description" content={t.description} />
+  <title>Awesome Internships Asia</title>
+  <script define:vars={{ locale, catalogPaths }}>
+    const current = new URL(location.href);
+    const explicit = current.searchParams.get('lang');
+    const key = 'internships_locale';
+    let saved;
+    try { saved = localStorage.getItem(key); } catch {}
+    if (explicit === 'en' || explicit === 'ru') {
+      try { localStorage.setItem(key, explicit); } catch {}
+      current.searchParams.delete('lang');
+      if (explicit === locale) history.replaceState(history.state, '', current);
+      else {
+        current.pathname = catalogPaths[explicit];
+        location.replace(current);
+      }
+    } else if (locale === 'en') {
+      const browser = navigator.languages.map(value => value.toLowerCase().split('-')[0])
+        .find(code => code === 'en' || code === 'ru');
+      if ((saved || browser) === 'ru') {
+        current.pathname = catalogPaths.ru;
+        location.replace(current);
+      }
+    }
+  </script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap top-inner">
+    <a class="brand" href={getRelativeLocaleUrl(locale)}><span class="brand-icon" aria-hidden="true">✳</span><span>Awesome Internships<br /><span class="brand-region">Asia</span></span></a>
+    <nav class="top-nav" aria-label={t.navigation}>
+      <a class="top-link catalog-nav" href="#catalog">{t.navCatalog}</a>
+      <a class="header-action" href={repositoryUrl} target="_blank" rel="noopener noreferrer">GitHub</a>
+      <div class="language-switch" aria-label={t.siteLanguage}>
+        {alternatives.map(({code, path, label}) => (
+          <a href={path} data-locale={code} hreflang={code} lang={code} aria-label={label} aria-current={code === locale ? 'true' : undefined}>{code.toUpperCase()}</a>
+        ))}
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="signal"></span>{t.heroLabel}</p>
+      <h1 id="title">Awesome<br />Internships <em>Asia</em></h1>
+      <p class="intro">{t.intro}</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="orbit orbit-c"></div><div class="orbit orbit-d"></div>
+      <span class="art-star">✳</span><span class="art-plus one">+</span><span class="art-plus two">+</span>
+      <span class="art-year">2027</span>
+    </div>
+  </section>
+  <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+    <Catalog client:load locale={locale} apiUrl={apiUrl} />
+  </section>
+  <footer><strong>Awesome Internships Asia</strong><span>{t.footer}</span></footer>
+</main>
+<script>
+  function updateLocaleLinks() {
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-locale]')) {
+      const destination = new URL(link.href);
+      destination.search = location.search;
+      destination.searchParams.set('lang', link.dataset.locale!);
+      destination.hash = location.hash;
+      link.href = destination.href;
+    }
+  }
+  updateLocaleLinks();
+  window.addEventListener('popstate', updateLocaleLinks);
+  window.addEventListener('catalog:navigation', updateLocaleLinks);
+  window.addEventListener('hashchange', updateLocaleLinks);
+</script>
+</body>
+</html>

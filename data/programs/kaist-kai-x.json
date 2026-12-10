@@ -1,0 +1,79 @@
+{
+  "id": "kaist-kai-x",
+  "title": "Summer KAI-X Research Internship",
+  "org": "KAIST Advanced Institute for Science-X",
+  "region": "KR",
+  "city": "Тэджон",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "audienceLabel": "Старшие курсы бакалавриата, магистратура",
+  "tags": [
+    "Физика",
+    "Химия",
+    "Биология",
+    "Математика"
+  ],
+  "period": "Около 7 недель, июль – август",
+  "description": "Интенсивный исследовательский проект по фундаментальным наукам в лаборатории KAIST.",
+  "eligibility": "Студенты 3–4 курсов бакалавриата или магистратуры зарубежного вуза по фундаментальным наукам.",
+  "research": "Сверяй тематику по списку хозяев лабораторий в объявлении конкретного набора.",
+  "languageType": "varies",
+  "language": "Требования к подтверждению английского уточняются по объявлению набора.",
+  "fundingType": "stipend",
+  "fundingLabel": "₩600 000, жильё и перелёт по последним условиям",
+  "funding": "По последним опубликованным условиям: ₩600 000 на проживание, общежитие и компенсация перелёта до ₩1 000 000. Условия 2027 следует сверить после публикации набора.",
+  "route": "Следить за разделом Announcements на сайте KAI-X и подать заявку по инструкции нового набора.",
+  "sources": [
+    {
+      "label": "KAIST · KAI-X Internship",
+      "url": "https://kai-x.kaist.ac.kr/experience-internship"
+    },
+    {
+      "label": "Инструкция по подаче в 2026 году",
+      "url": "https://kai-x.kaist.ac.kr/experience-announcements/view/id/5"
+    }
+  ],
+  "status": "pending",
+  "priority": 8,
+  "offset": "+09:00",
+  "en": {
+    "city": "Daejeon",
+    "audienceLabel": "Junior and senior undergraduates, and master’s students",
+    "period": "About 7 weeks · July to August",
+    "description": "A basic-science summer research placement with a KAIST host lab.",
+    "eligibility": "The previous intake targeted junior and senior undergraduates and master’s students at overseas universities studying basic sciences.",
+    "research": "Choose from the majors and research fields listed for the current intake.",
+    "language": "The 2026 instructions requested English materials and notarised English translations for official documents issued in another language.",
+    "fundingLabel": "₩600,000, dormitory and travel support in the last call",
+    "funding": "The previous call listed ₩600,000 for living expenses, dormitory support and airfare reimbursement up to ₩1,000,000. Check the 2027 announcement for the new terms.",
+    "route": "Check the KAIST KAI-X announcements and follow the instructions for the new intake.",
+    "sourceLabels": [
+      "KAI-X research internship",
+      "2026 application instructions"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "call",
+      "en": "Check the 2027 intake notice for dates and changes. The preparation items below follow the 2026 call.",
+      "ru": "Сверь сроки и изменения в объявлении 2027. Пункты подготовки ниже основаны на наборе 2026."
+    },
+    {
+      "id": "plan",
+      "en": "Draft a statement of purpose explaining your studies, research interests and goals.",
+      "ru": "Подготовь Statement of Purpose об учёбе, исследовательских интересах и целях."
+    },
+    {
+      "id": "records",
+      "en": "Arrange an official transcript and one recommendation. Check the current issue-date and translation rules.",
+      "ru": "Запроси официальный транскрипт и одну рекомендацию. Сверь срок давности и правила перевода."
+    },
+    {
+      "id": "fields",
+      "en": "Shortlist the advertised major and research fields, then confirm the upload format before submission.",
+      "ru": "Выбери специальность и направления из объявления. Перед подачей проверь формат загрузки."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "hkust-summer",
+  "title": "Summer Undergraduate Research Program",
+  "org": "HKUST",
+  "region": "HK",
+  "city": "Гонконг",
+  "audience": [
+    "bachelor"
+  ],
+  "audienceLabel": "Бакалавриат после 2 лет обучения",
+  "tags": [
+    "Инженерия",
+    "ИИ и ML",
+    "Науки о Земле"
+  ],
+  "period": "14 июня – 6 августа 2027, 8 недель",
+  "description": "Работа над выбранным исследовательским проектом с руководителем и итоговая презентация на английском.",
+  "eligibility": "Очное обучение в зарубежном вузе за пределами Китая. К началу программы — 18 лет и минимум два завершённых года обучения. CGA от 3,0/4,0 или эквивалент.",
+  "research": "Темы и доступность мест указаны в списке проектов HKUST.",
+  "languageType": "proof",
+  "language": "На открытом маршруте требуется подтверждение английского, если это не язык обучения в домашнем вузе.",
+  "fundingType": "self",
+  "fundingLabel": "",
+  "funding": "Сбор за заявку — HKD 200. Программный взнос — HKD 17 700. При платном маршруте стоимость обучения — HKD 21 600 за 3 кредита. Для номинированных участников обмена действуют отдельные условия.",
+  "route": "При номинации действовать через международный офис вуза. Без номинации отправить подписанный Endorsement Form в HKUST до 5 февраля, затем заполнить онлайн-заявку.",
+  "sources": [
+    {
+      "label": "HKUST · требования и подача",
+      "url": "https://summercampus.hkust.edu.hk/summer-school-ug-application"
+    },
+    {
+      "label": "Описание программы и стоимость",
+      "url": "https://summercampus.hkust.edu.hk/hkust-summer-ug-research-program"
+    }
+  ],
+  "deadline": "2027-02-15",
+  "zone": "по времени Гонконга",
+  "status": "scheduled",
+  "notes": "Точную дату открытия онлайн-формы университет обозначает как начало января. Номинация — до 5 февраля, на открытом маршруте форму поддержки просят отправить до 5 февраля. Онлайн-заявка — до 15 февраля. Места распределяются по мере подачи.",
+  "priority": 10,
+  "offset": "+08:00",
+  "opensLabel": "Начало января 2027, точная дата не указана",
+  "fee": "HKD 17 700",
+  "en": {
+    "city": "Hong Kong",
+    "audienceLabel": "Undergraduates after two years of study",
+    "period": "14 June – 6 August 2027 · 8 weeks",
+    "description": "A mentored project and final research presentation in English.",
+    "eligibility": "Full-time undergraduate enrolment at an overseas non-Chinese institution, age 18 or older and two completed academic years by the start, with a CGA of at least 3.0/4.0 or equivalent.",
+    "research": "Check the available Summer Undergraduate Research projects and placements.",
+    "language": "On the open route, English evidence is required where English is not the teaching language at your university.",
+    "fundingLabel": "",
+    "funding": "HKD 200 to apply and HKD 17,700 for the program fee. Tuition for three credits is HKD 21,600 and is waived for nominated exchange students. Visa charges may vary.",
+    "route": "Apply through your university for a nomination or send the signed Endorsement Form on the open route. Complete the online application separately.",
+    "sourceLabels": [
+      "HKUST requirements and application",
+      "Program details and fees"
+    ],
+    "fee": "HKD 17,700",
+    "zone": "Hong Kong time",
+    "opensLabel": "Early January 2027 · exact date not published",
+    "notes": "Nomination is due by 5 February. Open-route endorsements are requested before 5 February. The online application is due by 15 February. Placements are allocated on a rolling basis."
+  },
+  "checklist": [
+    {
+      "id": "route",
+      "en": "Choose nominated exchange or open application, and confirm eligibility and CGA.",
+      "ru": "Выбери маршрут с номинацией или открытую подачу, проверь курс и CGA."
+    },
+    {
+      "id": "endorsement",
+      "en": "Arrange nomination by 5 February, or email the signed Endorsement Form before 5 February on the open route.",
+      "ru": "Оформи номинацию до 5 февраля или отправь подписанный Endorsement Form до 5 февраля на открытом маршруте."
+    },
+    {
+      "id": "materials",
+      "en": "Prepare your transcript, résumé, personal statement and passport copy.",
+      "ru": "Подготовь транскрипт, резюме, мотивационный текст и копию паспорта."
+    },
+    {
+      "id": "english",
+      "en": "Add proof of English if required on the open route.",
+      "ru": "Приложи подтверждение английского, если оно требуется на открытом маршруте."
+    },
+    {
+      "id": "submit",
+      "en": "Choose projects and submit the online application by 15 February. Check the application fee and visa procedure.",
+      "ru": "Выбери проекты и подай онлайн-заявку до 15 февраля. Сверь сбор за подачу и визовую процедуру."
+    }
+  ]
+}

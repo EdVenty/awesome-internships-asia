@@ -1,0 +1,84 @@
+{
+  "id": "nus-amgen",
+  "title": "Amgen Scholars Asia at NUS",
+  "org": "National University of Singapore",
+  "region": "SG",
+  "city": "Сингапур",
+  "audience": [
+    "bachelor"
+  ],
+  "audienceLabel": "Бакалавриат в вузе региона Азии",
+  "tags": [
+    "Биология",
+    "Биотехнологии"
+  ],
+  "period": "Лето 2027",
+  "description": "Летняя исследовательская программа под руководством преподавателей и сотрудников лабораторий NUS.",
+  "eligibility": "Бакалавры, обучающиеся в вузах из списка стран и регионов NUS. Казахстан входит в список, Россия не перечислена. Вуз обучения важнее паспорта для этого критерия.",
+  "research": "Исследовательские проекты по биологии и смежным областям.",
+  "languageType": "proof",
+  "language": "Среди допустимых подтверждений TOEFL iBT от 72 или IELTS от 5,5. Для полностью англоязычного вуза подходит официальное письмо.",
+  "fundingType": "stipend",
+  "fundingLabel": "SGD 6 000, жильё и грант на дорогу",
+  "funding": "Стипендия SGD 6 000 за программу, жильё организует NUS. Для международных участников указан грант на дорогу до SGD 1 500. Страховку участник оформляет самостоятельно.",
+  "route": "Подать онлайн по чек-листу Amgen Application Checklist 2027.",
+  "sources": [
+    {
+      "label": "NUS · Amgen Scholars 2027",
+      "url": "https://www.dbs.nus.edu.sg/outreach/amgen-scholars-program/"
+    },
+    {
+      "label": "Официальный чек-лист 2027",
+      "url": "https://www.dbs.nus.edu.sg/wp-content/uploads/sites/7/2026/09/Amgen-Application-Checklist-2027.pdf"
+    }
+  ],
+  "opens": "2026-11-01",
+  "deadline": "2027-02-01",
+  "zone": "по времени Сингапура",
+  "priority": 15,
+  "offset": "+08:00",
+  "en": {
+    "city": "Singapore",
+    "audienceLabel": "Undergraduates at eligible institutions in Asia",
+    "period": "Summer 2027",
+    "description": "An intensive summer research attachment in life sciences at NUS.",
+    "eligibility": "Applicants must be undergraduates at an institution on NUS’s Asia eligibility list. The list includes Kazakhstan. Russia is not listed.",
+    "research": "Research in biology, biotechnology and related fields. Projects are offered to shortlisted applicants.",
+    "language": "NUS lists TOEFL iBT 72, IELTS 5.5 and other options, including a letter documenting English-medium study.",
+    "fundingLabel": "SGD 6,000, housing and travel grant",
+    "funding": "NUS lists an SGD 6,000 stipend and arranged accommodation. International scholars may receive up to SGD 1,500 for travel. Participants arrange their insurance.",
+    "route": "Apply through the NUS page and use the 2027 checklist for file names and upload instructions.",
+    "sourceLabels": [
+      "NUS Amgen Scholars 2027",
+      "Official 2027 application checklist"
+    ],
+    "zone": "Singapore time"
+  },
+  "checklist": [
+    {
+      "id": "records",
+      "en": "Request the university status letter and latest English transcript.",
+      "ru": "Запроси официальную справку о статусе студента и последний транскрипт на английском."
+    },
+    {
+      "id": "writing",
+      "en": "Prepare a one-page CV and one-page personal statement.",
+      "ru": "Подготовь одностраничное CV и одностраничный Personal Statement."
+    },
+    {
+      "id": "english",
+      "en": "Prepare accepted proof of English. Check the one-year validity rule for test scores.",
+      "ru": "Подготовь подходящее подтверждение английского. Для тестовых результатов проверь срок действия в один год."
+    },
+    {
+      "id": "referees",
+      "en": "Nominate at least two referees with professional email addresses. They submit reports independently.",
+      "ru": "Укажи не менее двух рекомендателей с рабочими адресами. Они отправляют отзывы самостоятельно."
+    },
+    {
+      "id": "submit",
+      "en": "Name your PDFs as specified and place them in one ZIP. Follow the upload instructions received after applying.",
+      "ru": "Назови PDF по шаблону и собери их в один ZIP. Следуй инструкции по загрузке из письма после заполнения заявки."
+    }
+  ]
+}

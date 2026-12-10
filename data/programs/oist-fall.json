@@ -1,0 +1,104 @@
+{
+  "id": "oist-fall",
+  "title": "OIST Research Internship · Fall 2027",
+  "org": "Okinawa Institute of Science and Technology",
+  "region": "JP",
+  "city": "Онна, Окинава",
+  "audience": [
+    "bachelor",
+    "master",
+    "graduate"
+  ],
+  "audienceLabel": "Бакалавриат (последние 2 года), магистратура, выпускники",
+  "tags": [
+    "3D-графика",
+    "Биология",
+    "ИИ и ML",
+    "Робототехника"
+  ],
+  "period": "4–6 месяцев в окне 1 октября 2027 – 31 марта 2028",
+  "description": "Работа в исследовательской группе OIST. Содержание стажировки определяется выбранной лабораторией.",
+  "eligibility": "Можно податься, если к началу стажировки ты будешь на одном из двух последних курсов бакалавриата. Также принимают магистрантов и выпускников бакалавриата или магистратуры. Действующим студентам нужно согласие своего вуза.",
+  "research": "В Biodiversity and Biocomplexity Unit среди тем перечислены 3D-визуализация и моделирование. Сверяй доступность подразделений OIST в выбранном раунде.",
+  "languageType": "no",
+  "language": "Заявка и рекомендации на английском. IELTS/TOEFL необязательны. Сертификат можно приложить по желанию.",
+  "fundingType": "stipend",
+  "fundingLabel": "¥2 400 за рабочий день",
+  "funding": "Предоставляют меблированное жильё, перелёт туда и обратно, проездной на шаттл и помощь с оформлением визовых документов.",
+  "route": "Подать единую онлайн-заявку OIST, указав интересующие лаборатории. OIST просит воздержаться от предварительного согласования места напрямую с руководителями групп.",
+  "sources": [
+    {
+      "label": "OIST · подача заявки",
+      "url": "https://www.oist.jp/admissions/research-internship/apply-research-internship"
+    },
+    {
+      "label": "Условия и поддержка",
+      "url": "https://www.oist.jp/admissions/research-internship/program-description"
+    },
+    {
+      "label": "Доступность лабораторий и проектов",
+      "url": "https://www.oist.jp/admissions/research-internship/ri-faculty-project-availability"
+    }
+  ],
+  "deadline": "2027-04-15",
+  "time": "23:59",
+  "zone": "JST (UTC+9)",
+  "notes": "Результаты ожидаются в середине июня 2027. Дату открытия раунда и список лабораторий сверяй на сайте OIST.",
+  "priority": 1,
+  "offset": "+09:00",
+  "status": "scheduled",
+  "keywords": [
+    "Микро-КТ",
+    "3DGS",
+    "Gaussian Splatting",
+    "ОИСТ"
+  ],
+  "fee": "¥5 000",
+  "en": {
+    "city": "Onna, Okinawa",
+    "audienceLabel": "Final two undergraduate years, master’s students and graduates",
+    "period": "4–6 months between 1 October 2027 and 31 March 2028",
+    "description": "Join an OIST research unit and work on a project with its researchers.",
+    "eligibility": "You may apply if you will be in the final two years of a bachelor’s degree when the placement starts. Master’s students and bachelor’s or master’s graduates are also eligible. Enrolled students need approval from their home institution.",
+    "research": "The Biodiversity and Biocomplexity Unit lists 3D imaging and modelling among its research topics. Check unit availability for the relevant intake.",
+    "language": "Application materials and recommendations are in English. IELTS and TOEFL scores are optional.",
+    "fundingLabel": "¥2,400 per workday, housing and flights",
+    "funding": "OIST provides a furnished room, a round-trip ticket, a shuttle pass and administrative visa support.",
+    "route": "Apply through the OIST portal and list the units you are interested in. OIST asks applicants to use the central application process for selecting labs.",
+    "sourceLabels": [
+      "OIST application instructions",
+      "Program and funding",
+      "Faculty and project availability"
+    ],
+    "fee": "¥5,000",
+    "zone": "JST (UTC+9)",
+    "notes": "Results are expected in mid-June 2027. Check the official site for the opening date and participating units."
+  },
+  "checklist": [
+    {
+      "id": "eligibility",
+      "en": "Check your year at the start of the placement and obtain home-university approval if enrolled.",
+      "ru": "Проверь курс на дату начала и получи согласие домашнего вуза, если ещё учишься."
+    },
+    {
+      "id": "unit",
+      "en": "Shortlist eligible OIST units for Fall 2027 once their availability is published.",
+      "ru": "Выбери подходящие подразделения OIST после публикации списка для Fall 2027."
+    },
+    {
+      "id": "materials",
+      "en": "Prepare your CV, statement of purpose of up to 250 words, and transcript or proof of enrolment as applicable.",
+      "ru": "Подготовь CV, Statement of Purpose до 250 слов, транскрипт и справку об обучении или диплом."
+    },
+    {
+      "id": "references",
+      "en": "Request 1–3 references from professors. At least one must arrive through the portal before you can submit.",
+      "ru": "Запроси 1–3 рекомендации у преподавателей профессорского уровня. До отправки заявки в системе должна появиться хотя бы одна."
+    },
+    {
+      "id": "submit",
+      "en": "Upload your passport and recent photo, pay the ¥5,000 fee and submit.",
+      "ru": "Загрузи паспорт и свежее фото, оплати ¥5 000 и отправь заявку."
+    }
+  ]
+}

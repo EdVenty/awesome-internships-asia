@@ -1,0 +1,97 @@
+{
+  "id": "tsinghua-grp",
+  "title": "Tsinghua Global Research Program",
+  "org": "Tsinghua University",
+  "region": "CN",
+  "city": "Пекин",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "audienceLabel": "После 1 года бакалавриата, студенты старших ступеней",
+  "tags": [
+    "3D-графика",
+    "Симуляция",
+    "Робототехника",
+    "ИИ и ML"
+  ],
+  "period": "От 6 недель с 1 июня по 30 сентября 2027",
+  "description": "Исследовательская работа в лаборатории Цинхуа под руководством преподавателя.",
+  "eligibility": "Очное обучение за пределами материкового Китая. Как минимум один год бакалавриата к началу стажировки, GPA от 3,0/4,0 или эквивалент. На странице также указано ограничение по гражданству / постоянному резидентству материкового Китая.",
+  "research": "Группа Tao Du в IIIS занимается компьютерной графикой, машинным обучением и робототехникой. Уточни, принимает ли группа стажёров в этом раунде.",
+  "languageType": "proof",
+  "language": "Английский. В качестве подтверждения указаны, например, TOEFL от 78, IELTS от 6.0 или справка об обучении на английском. Китайский не требуется.",
+  "fundingType": "self",
+  "fundingLabel": "Без платы за обучение и подачу",
+  "funding": "Университет освобождает от платы за обучение и подачу заявки. Остальные расходы оплачивает участник.",
+  "route": "Написать потенциальному научруку с CV и предложением исследования. После предварительного согласия наставник подтверждает место в международном офисе, затем подаётся онлайн-заявка.",
+  "sources": [
+    {
+      "label": "Tsinghua · Global Research Program 2027",
+      "url": "https://www.tsinghua.edu.cn/gjhz/dqyjyxx.htm"
+    },
+    {
+      "label": "IIIS · группа Tao Du",
+      "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/The_research_group_of_Professor_Du_Tao_s_laborator.htm"
+    }
+  ],
+  "opens": "2027-01-20",
+  "deadline": "2027-03-31",
+  "zone": "по времени Пекина",
+  "notes": "Результаты ожидаются в апреле 2027. Срок относится к университетской программе; договорённость с лабораторией нужна до подачи.",
+  "keywords": [
+    "Цинхуа",
+    "Циньхуа",
+    "Gaussian Splatting",
+    "3DGS",
+    "Tao Du"
+  ],
+  "priority": 2,
+  "offset": "+08:00",
+  "en": {
+    "city": "Beijing",
+    "audienceLabel": "After one undergraduate year; graduate students",
+    "period": "At least 6 weeks between 1 June and 30 September 2027",
+    "description": "A faculty-supervised research placement in a Tsinghua laboratory.",
+    "eligibility": "Full-time enrolment outside mainland China, at least one undergraduate year completed by the start, and a GPA of 3.0/4.0 or equivalent. Review the mainland Chinese citizenship and permanent residency rules.",
+    "research": "Tao Du’s IIIS group works on computer graphics, machine learning and robotics. Confirm host availability for the current intake.",
+    "language": "English is required. The program lists TOEFL 78, IELTS 6.0 or a medium-of-instruction certificate as examples. Chinese is optional.",
+    "fundingLabel": "No tuition or application fee",
+    "funding": "Tsinghua waives tuition and application fees. Participants cover other expenses.",
+    "route": "Send a CV and a proposal to a prospective supervisor. Apply online after the mentor confirms the placement with the international office.",
+    "sourceLabels": [
+      "Tsinghua Global Research Program 2027",
+      "IIIS · Tao Du research group"
+    ],
+    "zone": "Beijing time",
+    "notes": "Decisions are expected in April 2027. The university deadline follows mentor approval."
+  },
+  "checklist": [
+    {
+      "id": "mentor",
+      "en": "Identify a host and get their preliminary agreement before applying.",
+      "ru": "Выбери научрука и получи предварительное согласие до подачи."
+    },
+    {
+      "id": "proposal",
+      "en": "Prepare an English CV and a research proposal of 500–1,000 words.",
+      "ru": "Подготовь CV на английском и исследовательское предложение на 500–1000 слов."
+    },
+    {
+      "id": "proof",
+      "en": "Gather your official transcript, English-language proof and passport scan.",
+      "ru": "Подготовь официальный транскрипт, подтверждение английского и скан паспорта."
+    },
+    {
+      "id": "references",
+      "en": "Request one or two recommendations in English. Add publications or awards if relevant.",
+      "ru": "Запроси 1–2 рекомендации на английском. Приложи публикации и награды, если они есть."
+    },
+    {
+      "id": "submit",
+      "en": "Confirm the mentor has notified the international office, then submit through the program portal.",
+      "ru": "Убедись, что научрук подтвердил место международному офису, и отправь форму программы."
+    }
+  ]
+}

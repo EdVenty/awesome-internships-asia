@@ -1,0 +1,75 @@
+{
+  "id": "gist-gip",
+  "title": "Global Intern Program · GIP",
+  "org": "Gwangju Institute of Science and Technology",
+  "region": "KR",
+  "city": "Кванджу",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "audienceLabel": "Старшие курсы бакалавриата, магистратура",
+  "tags": [
+    "Инженерия",
+    "ИИ и ML",
+    "Материаловедение"
+  ],
+  "period": "Около 8 недель по последнему объявлению",
+  "description": "Исследовательский проект с участием лабораторий GIST и культурная программа.",
+  "eligibility": "Проверь статус обучения, GPA и ограничения по текущему набору. Объявление 2026 используется как ориентир для поиска.",
+  "research": "Темы зависят от перечня подразделений и проектов GIST.",
+  "languageType": "varies",
+  "language": "Сверяй требования к английскому в новом объявлении.",
+  "fundingType": "unknown",
+  "fundingLabel": "Условия 2027 уточняются",
+  "funding": "Финансирование, жильё и дорогу нужно сверить по условиям нового набора.",
+  "route": "Дождаться объявления 2027 на сайте GIST и подать онлайн-заявку.",
+  "sources": [
+    {
+      "label": "GIST · объявление прошлого набора",
+      "url": "https://www.gist.ac.kr/site/en/html/sub06/060101.html?mode=V&no=220447"
+    }
+  ],
+  "status": "pending",
+  "notes": "2–27 февраля было окном набора 2026. Для 2027 даты пока не подтверждены в источнике карточки.",
+  "priority": 9,
+  "offset": "+09:00",
+  "en": {
+    "city": "Gwangju",
+    "audienceLabel": "Upper-year undergraduates and master’s students",
+    "period": "About 8 weeks in the previous call",
+    "description": "A GIST lab project combined with a Korean cultural program.",
+    "eligibility": "Check the next intake for enrolment, GPA and other eligibility criteria. The card links to the 2026 call for reference.",
+    "research": "Placements depend on laboratories taking part in the new call.",
+    "language": "Verify English-language evidence and document language in the new call.",
+    "fundingLabel": "2027 terms pending",
+    "funding": "Check funding, housing and travel provisions in the 2027 call.",
+    "route": "Wait for GIST to publish the new Global Intern Program notice, then apply through its linked portal.",
+    "sourceLabels": [
+      "GIST · previous intake announcement"
+    ],
+    "notes": "The previous call ran from 2 to 27 February 2026. The 2027 application dates are still unconfirmed."
+  },
+  "checklist": [
+    {
+      "id": "call",
+      "en": "Find the 2027 GIP announcement and confirm eligibility, dates and the application portal.",
+      "ru": "Найди объявление GIP на 2027 год и сверь требования, сроки и портал подачи."
+    },
+    {
+      "id": "lab",
+      "en": "Shortlist GIST labs and record the research topics you would propose.",
+      "ru": "Выбери лаборатории GIST и выпиши темы, которые предложишь."
+    },
+    {
+      "id": "records",
+      "en": "Prepare an English transcript and identify possible academic referees. Confirm the required package when the call opens.",
+      "ru": "Подготовь транскрипт на английском и выбери возможных рекомендателей. Сверь обязательный комплект после открытия набора."
+    },
+    {
+      "id": "confirm",
+      "en": "Check the new call for English proof and funding before submitting.",
+      "ru": "Проверь подтверждение английского и условия финансирования в новом объявлении перед подачей."
+    }
+  ]
+}

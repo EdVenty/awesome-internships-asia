@@ -1,0 +1,87 @@
+{
+  "id": "kyoto-amgen",
+  "title": "Kyoto University Amgen Scholars",
+  "org": "Kyoto University",
+  "region": "JP",
+  "city": "Киото",
+  "audience": [
+    "bachelor"
+  ],
+  "audienceLabel": "Бакалавриат в вузе региона Азии",
+  "tags": [
+    "Биология",
+    "Химия",
+    "Биотехнологии"
+  ],
+  "period": "4 июня – 5 августа 2027",
+  "description": "Летняя стажировка по естественным наукам и биотехнологиям с международным симпозиумом.",
+  "eligibility": "Студенты бакалавриата на естественно-научной специальности в вузе региона Азии. Проверь региональный критерий по вузу обучения на странице программы.",
+  "research": "Лабораторные проекты, связанные с биотехнологиями и смежными областями.",
+  "languageType": "proof",
+  "language": "Для международной заявки проверь действующие требования к английскому и допустимые подтверждения.",
+  "fundingType": "stipend",
+  "fundingLabel": "¥180 000, перелёт и жильё",
+  "funding": "Стипендия ¥180 000, транспортные расходы, проживание и участие в официальных мероприятиях.",
+  "route": "Подать напрямую через сайт Kyoto University Amgen Scholars.",
+  "sources": [
+    {
+      "label": "Kyoto · набор 2027",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/en/国際支援/8366.html"
+    },
+    {
+      "label": "Kyoto · страница программы",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"
+    }
+  ],
+  "deadline": "2027-02-01",
+  "time": "15:00",
+  "zone": "JST (UTC+9)",
+  "priority": 14,
+  "offset": "+09:00",
+  "opens": "2026-11-01",
+  "openTime": "15:00",
+  "en": {
+    "city": "Kyoto",
+    "audienceLabel": "Undergraduates at eligible institutions in Asia",
+    "period": "4 June – 5 August 2027",
+    "description": "Summer science and biotechnology research with the Amgen Scholars Asia Symposium.",
+    "eligibility": "Undergraduates at eligible institutions in Asia who will complete one undergraduate year by the start and return to study for at least one term afterwards.",
+    "research": "Choose from the biotechnology and related host laboratories.",
+    "language": "Review the official English criteria and exemptions. Examples include TOEFL iBT 72 and IELTS 5.5.",
+    "fundingLabel": "¥180,000, travel and housing",
+    "funding": "The award includes a ¥180,000 scholarship, travel, accommodation and official events. Insurance is separate.",
+    "route": "Apply through Kyoto and arrange for both recommendations to arrive before the same deadline.",
+    "sourceLabels": [
+      "Kyoto 2027 application call",
+      "Kyoto program and application guide"
+    ],
+    "zone": "JST (UTC+9)"
+  },
+  "checklist": [
+    {
+      "id": "eligibility",
+      "en": "Check your university’s eligibility and that you will return for at least one further term.",
+      "ru": "Проверь, есть ли твой вуз в допустимом регионе и вернёшься ли ты на учёбу минимум на один семестр."
+    },
+    {
+      "id": "materials",
+      "en": "Choose labs, prepare the statement of purpose and check the academic documents in the full guide.",
+      "ru": "Выбери лаборатории, подготовь Statement of Purpose и сверь документы с полным руководством."
+    },
+    {
+      "id": "english",
+      "en": "Check proof of English or the applicable exemption.",
+      "ru": "Подготовь подтверждение английского или проверь условия освобождения."
+    },
+    {
+      "id": "references",
+      "en": "Get two referees’ consent. Submit early enough for them to upload their letters by 1 February at 15:00 JST.",
+      "ru": "Получи согласие двух рекомендателей и подай заявку заранее, чтобы письма поступили до 1 февраля в 15:00 JST."
+    },
+    {
+      "id": "video",
+      "en": "If shortlisted, record the requested motivation video by the second-stage deadline.",
+      "ru": "Если пройдёшь первый этап, подготовь мотивационное видео до срока второго этапа."
+    }
+  ]
+}

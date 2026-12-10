@@ -1,0 +1,91 @@
+{
+  "id": "ntu-gcf",
+  "title": "Global Connect Fellowship",
+  "org": "Nanyang Technological University",
+  "region": "SG",
+  "city": "Сингапур",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "audienceLabel": "Выпускной курс бакалавриата или магистратуры",
+  "tags": [
+    "Инженерия",
+    "ИИ и ML",
+    "Робототехника"
+  ],
+  "period": "1 июля – 31 августа 2027",
+  "description": "Двухмесячный исследовательский проект под наставничеством преподавателя NTU.",
+  "eligibility": "Студенты выпускного курса бакалавриата или исследовательской магистратуры с выпуском в 2027 или 2028. Предпочтительны STEM и интерес к исследовательской карьере.",
+  "research": "Выбор темы из проектов NTU на текущий набор.",
+  "languageType": "varies",
+  "language": "Подтверждение языка и формат документов проверь в форме текущего набора.",
+  "fundingType": "stipend",
+  "fundingLabel": "SGD 5 000 и жильё",
+  "funding": "Fellowship SGD 5 000 за программу, предусмотрено проживание.",
+  "route": "Подавать через страницу Global Connect для набора 2027. Даты проведения фиксированы.",
+  "sources": [
+    {
+      "label": "NTU · набор 2027",
+      "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship"
+    },
+    {
+      "label": "Условия программы",
+      "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/programme-details"
+    },
+    {
+      "label": "Общая инструкция по подготовке заявки",
+      "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/how-to-apply"
+    }
+  ],
+  "opens": "2027-01-15",
+  "deadline": "2027-02-15",
+  "zone": "по времени Сингапура",
+  "priority": 11,
+  "offset": "+08:00",
+  "en": {
+    "city": "Singapore",
+    "audienceLabel": "Final-year undergraduate or research master’s students",
+    "period": "1 July – 31 August 2027",
+    "description": "A two-month faculty-mentored research project at NTU.",
+    "eligibility": "Final-year bachelor’s or research master’s students graduating in 2027 or 2028. STEM and an interest in research are preferred.",
+    "research": "Review NTU’s research projects for the current intake.",
+    "language": "Check the current form for language requirements. NTU’s guidance asks for an official transcript in English.",
+    "fundingLabel": "SGD 5,000 and housing",
+    "funding": "The fellowship includes SGD 5,000 and accommodation.",
+    "route": "Apply through the link on the 2027 Global Connect page. Check the latest form against the general guidance.",
+    "sourceLabels": [
+      "NTU · 2027 intake",
+      "Programme details",
+      "Application preparation guidance"
+    ],
+    "zone": "Singapore time"
+  },
+  "checklist": [
+    {
+      "id": "eligibility",
+      "en": "Check your graduation year, project fit and availability for the full period.",
+      "ru": "Проверь год выпуска, соответствие проекту и доступность на весь срок."
+    },
+    {
+      "id": "records",
+      "en": "Prepare an English official transcript, passport copy, photo and academic details.",
+      "ru": "Подготовь официальный транскрипт на английском, паспорт, фото и сведения об образовании."
+    },
+    {
+      "id": "motivation",
+      "en": "Draft a statement of purpose. The general application guide also lists a two-to-three-minute motivation video.",
+      "ru": "Напиши Statement of Purpose. В общей инструкции также указано мотивационное видео на 2–3 минуты."
+    },
+    {
+      "id": "optional",
+      "en": "Check whether referee letters are still optional in the current form.",
+      "ru": "Проверь, остались ли рекомендации необязательными в актуальной форме."
+    },
+    {
+      "id": "submit",
+      "en": "Verify the final requirements in the 2027 portal and submit there.",
+      "ru": "Сверь окончательные требования в форме 2027 года и отправь заявку через неё."
+    }
+  ]
+}

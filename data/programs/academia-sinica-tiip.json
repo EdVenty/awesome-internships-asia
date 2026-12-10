@@ -1,0 +1,92 @@
+{
+  "id": "academia-sinica-tiip",
+  "title": "Taiwan International Internship Program",
+  "org": "Academia Sinica · TIGP",
+  "region": "TW",
+  "city": "Тайбэй и другие площадки",
+  "audience": [
+    "bachelor",
+    "master",
+    "graduate"
+  ],
+  "audienceLabel": "Старшие курсы бакалавриата, магистратура и выпускники",
+  "tags": [
+    "Биология",
+    "Химия",
+    "Информатика"
+  ],
+  "period": "Летний исследовательский визит, сроки по лаборатории",
+  "description": "Исследовательская стажировка в Academia Sinica или университете-партнёре.",
+  "eligibility": "Участвуют студенты старших курсов бакалавриата, магистранты и обладатели степени бакалавра или магистра. Аспиранты и прошлые участники TIIP не допускаются.",
+  "research": "Выбери наставника из списка 2027. Некоторые лаборатории находятся за пределами Тайбэя.",
+  "languageType": "varies",
+  "language": "Следуй инструкции текущего набора и условиям проекта.",
+  "fundingType": "stipend",
+  "fundingLabel": "Программа с финансированием",
+  "funding": "Условия ежемесячной поддержки и перелёта публикуются на сайте TIIP.",
+  "route": "Сверить наставников на сайте TIIP и подать заявку через портал TIGP-IIP.",
+  "sources": [
+    {
+      "label": "TIIP · требования и список наставников",
+      "url": "https://tiip.dia.sinica.edu.tw/pages/4048"
+    },
+    {
+      "label": "Инструкция подачи 2027",
+      "url": "https://tigp.sinica.edu.tw/archives/7a31198da5269cc7"
+    },
+    {
+      "label": "Портал подачи",
+      "url": "https://tigpsip.apps.sinica.edu.tw/index.php"
+    }
+  ],
+  "opens": "2026-12-15",
+  "deadline": "2027-01-15",
+  "zone": "по времени Тайваня",
+  "priority": 13,
+  "offset": "+08:00",
+  "en": {
+    "city": "Taipei and other locations",
+    "audienceLabel": "Upper-year undergraduates, master’s students and graduates",
+    "period": "Summer lab placement · exact dates depend on the host",
+    "description": "A research placement at Academia Sinica or a partner university.",
+    "eligibility": "Upper-year undergraduates, master’s students and holders of bachelor’s or master’s degrees may apply. Current PhD students and previous TIIP participants are ineligible.",
+    "research": "Choose an eligible mentor from the 2027 list. Some projects are located outside Taipei.",
+    "language": "Follow the current application instructions and check project-specific requirements.",
+    "fundingLabel": "Funded program",
+    "funding": "The TIIP site publishes details of the monthly allowance and airfare support.",
+    "route": "Choose a mentor and apply through the TIGP internship portal.",
+    "sourceLabels": [
+      "TIIP eligibility and mentor list",
+      "2027 application instructions",
+      "Application portal"
+    ],
+    "zone": "Taiwan time"
+  },
+  "checklist": [
+    {
+      "id": "mentor",
+      "en": "Select one available mentor from the 2027 list. Keep this person separate from your referees.",
+      "ru": "Выбери одного доступного наставника из списка 2027. Он не может быть твоим рекомендателем."
+    },
+    {
+      "id": "materials",
+      "en": "Prepare your passport number, CV and statement of purpose explaining your mentor choice and plans.",
+      "ru": "Подготовь номер паспорта, CV и Statement of Purpose с выбором наставника и дальнейшими планами."
+    },
+    {
+      "id": "transcript",
+      "en": "Upload a signed and stamped official transcript or a copy certified as specified by TIIP.",
+      "ru": "Загрузи официальный транскрипт с подписью и печатью или копию, заверенную по правилам TIIP."
+    },
+    {
+      "id": "references",
+      "en": "Register two referees early. Both must submit through the portal by the deadline.",
+      "ru": "Заранее укажи двух рекомендателей. Оба должны отправить письма через портал до дедлайна."
+    },
+    {
+      "id": "submit",
+      "en": "Submit the online application and check the status of both references.",
+      "ru": "Отправь онлайн-заявку и проверь статус обеих рекомендаций."
+    }
+  ]
+}

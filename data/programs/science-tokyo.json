@@ -1,0 +1,90 @@
+{
+  "id": "science-tokyo",
+  "title": "International Visiting Students",
+  "org": "Institute of Science Tokyo",
+  "region": "JP",
+  "city": "Токио",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "audienceLabel": "Со 2-го курса, магистратура, аспирантура",
+  "tags": [
+    "3D-графика",
+    "Робототехника",
+    "Инженерия"
+  ],
+  "period": "Индивидуальный срок до одного года",
+  "description": "Исследовательский визит в лабораторию Science Tokyo. Этот путь доступен в том числе студентам вузов без партнёрского соглашения.",
+  "eligibility": "Для студентов со второго курса бакалавриата и студентов последующих ступеней. Перед заявкой необходимо найти лабораторию и получить согласие научного руководителя.",
+  "research": "Из направлений для поиска подойдут компьютерное зрение, проекционная AR и 3D-реконструкция. Наличие места уточняется у конкретного руководителя.",
+  "languageType": "varies",
+  "language": "Проверь актуальные варианты подтверждения языка и условия принимающей группы.",
+  "fundingType": "self",
+  "fundingLabel": "",
+  "funding": "Обучение — ¥29 700 в месяц. При подаче оплачивается ¥9 800, при зачислении — ¥84 600. По этому маршруту Science Tokyo не предоставляет стипендий.",
+  "route": "Самостоятельно связаться с научным руководителем. Затем согласовать даты и отправить документы по его инструкции.",
+  "sources": [
+    {
+      "label": "Science Tokyo · International Visiting Students",
+      "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/non-degree/visiting"
+    }
+  ],
+  "status": "rolling",
+  "deadlineNote": "До 10-го числа месяца, отстоящего от начала визита более чем на три месяца. Например, для старта 1 сентября — до 10 мая.",
+  "keywords": [
+    "Tokyo Tech",
+    "Токио Тех",
+    "3DGS",
+    "Gaussian Splatting",
+    "Watanabe"
+  ],
+  "priority": 7,
+  "offset": "+09:00",
+  "fee": "¥29 700/мес.",
+  "en": {
+    "city": "Tokyo",
+    "audienceLabel": "Second-year undergraduates and above",
+    "period": "Individual visit of up to one year",
+    "description": "A laboratory visit at Science Tokyo, including a fee-paying route for students from non-partner universities.",
+    "eligibility": "Open to undergraduates from their second year and to graduate students. Secure a host supervisor before applying.",
+    "research": "Look for groups working on computer vision, projection AR or 3D reconstruction and confirm availability directly.",
+    "language": "Submit acceptable proof of English unless exempt. The official instructions list IELTS, TOEFL, TOEIC and Duolingo among the options.",
+    "fundingLabel": "",
+    "funding": "Tuition is ¥29,700 per month. The application fee is ¥9,800 and the enrolment fee is ¥84,600. Science Tokyo lists no scholarship for this route.",
+    "route": "Arrange dates and written consent with a supervisor, then contact Global Education for online submission.",
+    "sourceLabels": [
+      "Science Tokyo International Visiting Students"
+    ],
+    "fee": "¥29,700/month",
+    "deadlineNote": "By the 10th of a month more than three months before enrolment. For example, by 10 May for a 1 September start."
+  },
+  "checklist": [
+    {
+      "id": "mentor",
+      "en": "Secure a supervisor and keep a written record of their consent.",
+      "ru": "Найди научрука и сохрани письменное подтверждение согласия."
+    },
+    {
+      "id": "timing",
+      "en": "Confirm the application date with reference to your start month. Ask Global Education for the online form.",
+      "ru": "Рассчитай срок подачи по месяцу начала и запроси доступ к форме у Global Education."
+    },
+    {
+      "id": "academic",
+      "en": "Arrange the English transcript, academic recommendation and home-university status confirmation.",
+      "ru": "Запроси транскрипт на английском, рекомендацию и подтверждение статуса студента."
+    },
+    {
+      "id": "personal",
+      "en": "Prepare English-language proof, passport scan, photo and Certificate of Eligibility materials when required.",
+      "ru": "Подготовь подтверждение английского, скан паспорта, фото и документы для Certificate of Eligibility, если нужны."
+    },
+    {
+      "id": "submit",
+      "en": "Pay the ¥9,800 application fee and submit the payment confirmation with the application.",
+      "ru": "Оплати взнос за заявку ¥9 800 и приложи подтверждение к форме."
+    }
+  ]
+}
