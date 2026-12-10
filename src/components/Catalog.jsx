@@ -33,9 +33,11 @@ function Favorite({ saved, onClick, t }) {
 function Funding({ program, t, compact = false }) {
   const funded = program.fundingType === 'stipend';
   if (compact) {
+    const label = fundingSummary(program, t);
+    if (!label?.trim()) return null;
     const tone = funded ? 'funding-award' : program.fee ? 'funding-fee' : '';
     return <div className="funding-value" aria-label={t.financing}>
-      <strong className={'funding-badge ' + tone}>{fundingSummary(program, t)}</strong>
+      <strong className={'funding-badge ' + tone}>{label}</strong>
     </div>;
   }
   return <div className="funding-value" aria-label={t.financing}>
