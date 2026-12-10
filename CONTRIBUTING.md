@@ -1,32 +1,40 @@
-# Add an internship program
+# Contributing to Awesome Internships Asia
 
-1. [Fork this repository](https://github.com/EdVenty/awesome-internships-asia/fork)
-   or create a branch if you have write access.
-2. Copy an existing [program record](data/programs/) to
-   `data/programs/<slug>.json`. Use lowercase letters, digits and hyphens
-   for the slug. Set the record's `id` to the filename without `.json`.
-3. Fill in the program details using official sources.
-   - Write the Russian copy in the top-level fields and the corresponding
-     English copy under `en`. Keep shared values like the ID, region and
-     dates at the top level.
-   - Record eligibility, language requirements, research topics, how to
-     apply, fees and funding. Give amounts and currencies where published.
-     Indicate when future intake details are pending.
-   - Use `YYYY-MM-DD` dates. When a deadline has a local time, include the
-     time, UTC offset and time zone label. Leave unpublished dates out and
-     explain where to check for updates.
-   - Put the official program page first in `sources`. Add official HTTPS
-     links for any other details and list the English labels under
-     `en.sourceLabels` in the same order.
-   - Include a bilingual application checklist with unique step IDs.
-     Optional checklist guides use a zero-based `source` index into
-     `sources`.
-4. Run the build with Node.js 24.
+Open a pull request to add a research internship, update an existing entry, or fix the catalog.
 
-   ```sh
-   npm ci
-   npm run build
-   ```
+## Submit a pull request
 
-5. Open a pull request against `main` and include the official program URL
-   in the description.
+1. [Fork EdVenty/awesome-internships-asia](https://github.com/EdVenty/awesome-internships-asia/fork) and create a branch from `main` in your fork. If you have write access, you can create the branch in this repository.
+2. Make your changes, commit them, and push your branch to GitHub.
+3. [Open a pull request](https://github.com/EdVenty/awesome-internships-asia/compare) with `EdVenty/awesome-internships-asia` as the base repository and `main` as the base branch. If you used a fork, select **compare across forks** and choose your branch.
+4. Give the PR a specific title, such as **Add the 2027 Example University Summer Research Program**. In the description, summarize what you added or changed, link the official sources, flag any pending details, and say what you checked.
+
+You can copy this into the PR description:
+
+```markdown
+## Changes
+- Program name and intake, or the catalog change you made.
+
+## Sources
+- Official program announcement or other source used to verify the change.
+
+## Pending details
+- Dates, fees, funding or host labs still awaiting confirmation, if applicable.
+
+## Verification
+- Build result or the catalog page you checked.
+```
+
+## Edit program data
+
+- **New program.** Copy a similar file from [`data/programs/`](data/programs/). Give it a unique lowercase, hyphenated filename and set `id` to the filename without `.json`.
+- **Existing program.** Edit its JSON file in place. Keep its `id` so existing program links continue to work.
+- **Program details.** Include eligibility, dates and deadline, fees, funding, labs or research topics, and how to apply. Use official sources and mark details that the organizer has yet to confirm. Put the official program page first in `sources`.
+- **Languages.** Put Russian text in the top-level fields and English text under `en`. Keep `en.sourceLabels` in the same order as `sources`. Include both languages in each checklist step.
+
+Run the build with Node.js 24 before opening the PR:
+
+```sh
+npm ci
+npm run build
+```
