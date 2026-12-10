@@ -1,7 +1,7 @@
 import { messages, topicName } from './i18n.js';
 
 export const defaultFilters = {
-  q: '', region: '', audience: '', funding: '', language: '', deadline: '',
+  q: '', region: '', audience: '', cost: '', funding: '', language: '', deadline: '',
   status: '', topic: '', sort: 'priority', view: '',
 };
 
@@ -51,6 +51,7 @@ export function filterPrograms(programs, filters, favorites, locale, now) {
       words.every(word => search.includes(word)) &&
       (!filters.region || filters.region === program.region) &&
       (!filters.audience || program.audience.includes(filters.audience)) &&
+      (!filters.cost || filters.cost === (program.costType || (program.fee ? 'fee' : 'unknown'))) &&
       (!filters.funding || filters.funding === program.fundingType) &&
       (!filters.language || filters.language === program.languageType) &&
       (!filters.status || filters.status === statusOf(program, now)) &&

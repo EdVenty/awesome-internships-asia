@@ -284,6 +284,7 @@ export default function Catalog({ locale, apiUrl }) {
         </div>
         <FilterSelect {...selectProps} name="region" label={t.region} placeholder={t.anyRegion} options={regions} />
         <FilterSelect {...selectProps} name="audience" label={t.audience} placeholder={t.anyAudience} options={t.levels} />
+        <FilterSelect {...selectProps} name="cost" label={t.costFilter} placeholder={t.anyCost} options={t.costs} />
         <FilterSelect {...selectProps} name="funding" label={t.fundingFilter} placeholder={t.anyFunding} options={t.funding} />
         <FilterSelect {...selectProps} name="language" label={t.language} placeholder={t.anyLanguage} options={t.languages} />
         <FilterSelect {...selectProps} name="deadline" label={t.deadline} placeholder={t.anyDeadline}
