@@ -20,7 +20,7 @@
   "eligibility": "Для студентов со второго курса бакалавриата и студентов последующих ступеней. Перед заявкой необходимо найти лабораторию и получить согласие научного руководителя.",
   "research": "Кандидат сам находит лабораторию и согласует место с руководителем. В каталоге преподавателей можно искать по магистерским направлениям: например, по информатике и инженерным специальностям. Условия и наличие мест уточняй у выбранной группы.",
   "languageType": "varies",
-  "language": "Проверь актуальные варианты подтверждения языка и условия принимающей группы.",
+  "language": "Если нет освобождения, нужно подтверждение английского. Среди вариантов: TOEFL, TOEIC, IELTS, Duolingo English Test, Cambridge English и Linguaskill.",
   "fundingType": "self",
   "fundingLabel": "",
   "funding": "Обучение — ¥29 700 в месяц. При подаче оплачивается ¥9 800, при зачислении — ¥84 600. По этому маршруту Science Tokyo не предоставляет стипендий.",
@@ -54,7 +54,7 @@
     "description": "A laboratory visit at Science Tokyo, including a fee-paying route for students from non-partner universities.",
     "eligibility": "Open to undergraduates from their second year and to graduate students. Secure a host supervisor before applying.",
     "research": "Applicants arrange a placement directly with a supervisor. Browse the faculty directory by graduate major, including computing and engineering, then confirm availability with the group.",
-    "language": "Submit acceptable proof of English unless exempt. The official instructions list IELTS, TOEFL, TOEIC and Duolingo among the options.",
+    "language": "Provide proof of English unless exempt. Listed tests include TOEFL, TOEIC, IELTS, Duolingo English Test, Cambridge English and Linguaskill.",
     "fundingLabel": "",
     "funding": "Tuition is ¥29,700 per month. The application fee is ¥9,800 and the enrolment fee is ¥84,600. Science Tokyo lists no scholarship for this route.",
     "route": "Arrange dates and written consent with a supervisor, then contact Global Education for online submission.",
@@ -114,8 +114,8 @@
       "en": "Prepare proof of English",
       "ru": "Подготовь подтверждение английского",
       "guide": {
-        "en": "Check the accepted tests, alternative documents and exemptions in the International Visiting Students guide.",
-        "ru": "Сверь список допустимых тестов или справок и условия освобождения в инструкции для International Visiting Students.",
+        "ru": "Среди доступных тестов есть Duolingo English Test (DET). Сверь альтернативные документы и условия освобождения в инструкции.",
+        "en": "The list includes the Duolingo English Test (DET). Check alternative evidence and exemptions in the official guide.",
         "source": 0
       },
       "previousId": "personal"
@@ -161,5 +161,6 @@
   ],
   "researchSources": [
     1
-  ]
+  ],
+  "checked": "2026-12-11"
 }

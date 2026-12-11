@@ -10,28 +10,34 @@
   "tags": [
     "Инженерия",
     "ИИ и ML",
-    "Информатика"
+    "Информатика",
+    "3D-графика"
   ],
   "languageType": "varies",
   "fundingType": "stipend",
   "checked": "2026-12-11",
   "priority": 30,
-  "status": "scheduled",
+  "status": "open",
   "offset": "+08:00",
   "sources": [
     {
       "url": "https://nusgs.nus.edu.sg/page/irisnus/",
       "label": "Официальная страница программы"
+    },
+    {
+      "label": "Официальный список проектов IRIS 2027 (PDF)",
+      "url": "https://nusgs.nus.edu.sg/wp-content/uploads/2026/12/IRIS_project_list_May_Aug_2027.pdf#page=1"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "Official program page",
+      "Official IRIS 2027 project list (PDF)"
     ],
     "city": "Singapore",
     "period": "24 May–23 July, 2 August–1 October or 2 August–29 October 2027",
     "description": "A supervised research attachment run by NUS Graduate School, with exposure to its graduate programmes.",
-    "eligibility": "Minimum overall or major GPA of 3.5/4.0. Undergraduates must complete two years by the start. Current NUS students are ineligible.",
+    "eligibility": "Minimum overall or major GPA of 3.5/4.0. Undergraduates must complete two years by the start. Current NUS students are ineligible. Full-time enrolment must continue throughout the internship.",
     "research": "Check available dates and the projects and supervisors linked from the programme page. The May intake has more places.",
     "route": "Apply through the portal and verify that both references arrive by 15 January.",
     "notes": "Results are expected the week of 5 April.",
@@ -44,7 +50,7 @@
   "city": "Сингапур",
   "period": "24 мая – 23 июля, 2 августа – 1 октября или 2 августа – 29 октября 2027",
   "description": "Исследовательская стажировка NUS Graduate School с наставником и возможностью познакомиться с магистратурой и аспирантурой NUS.",
-  "eligibility": "Общий GPA или GPA по специальности от 3,5/4,0. Бакалаврам нужно завершить два года обучения к старту. Действующие студенты NUS не допускаются.",
+  "eligibility": "Общий GPA или GPA по специальности от 3,5/4,0. Бакалаврам нужно завершить два года обучения к старту. Действующие студенты NUS не допускаются. Нужно учиться очно и сохранять статус студента весь срок стажировки.",
   "research": "Выбери доступные сроки и изучи проекты и руководителей на странице программы. Мест в майском потоке больше.",
   "route": "Подай заявку через портал и проверь поступление двух рекомендаций к 15 января.",
   "notes": "Результаты ожидаются на неделе 5 апреля.",
@@ -57,9 +63,9 @@
       "ru": "Выбери подходящие даты",
       "en": "Choose feasible dates",
       "guide": {
-        "ru": "Отметь все периоды, на которые можешь приехать полностью.",
-        "en": "Select all periods for which you can attend in full.",
-        "source": 0
+        "ru": "Отметь периоды, на которые можешь приехать полностью. Сверь доступность выбранного проекта по списку: у проектов бывают разные даты.",
+        "en": "Select periods you can attend in full. Check the project list for supervisor-specific dates.",
+        "source": 1
       }
     },
     {
@@ -81,5 +87,27 @@
   "deadline": "2027-01-08",
   "time": "23:59",
   "zone": "SGT (UTC+8)",
-  "fundingLabel": "SGD 1 200/мес., дорога и жильё"
+  "fundingLabel": "SGD 1 200/мес., дорога и жильё",
+  "researchSources": [
+    1
+  ],
+  "keywords": [
+    "3DGS",
+    "Gaussian Splatting",
+    "Quest 3",
+    "Unity",
+    "Godot",
+    "XR",
+    "VR",
+    "GraspGS",
+    "Anand Bhojan"
+  ],
+  "labs": [
+    {
+      "name": "Anand Bhojan · Interaction-Driven Spatial Fidelity",
+      "url": "https://nusgs.nus.edu.sg/wp-content/uploads/2026/12/IRIS_project_list_May_Aug_2027.pdf#page=1",
+      "ru": "Адаптивная детализация 3D Gaussian Splatting и коллизий в standalone VR на Quest 3. Проект опирается на GraspGS в Godot; опыт Unity3D тоже подходит. Для этого проекта доступны только 2 августа – 1 октября или 2 августа – 29 октября 2027.",
+      "en": "Adaptive Gaussian rendering and collision fidelity on standalone Quest 3. The project builds on GraspGS in Godot; Unity3D experience is also relevant. This project is listed only for 2 August–1 October or 2 August–29 October 2027."
+    }
+  ]
 }

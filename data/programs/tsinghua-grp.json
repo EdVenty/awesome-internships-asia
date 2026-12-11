@@ -39,6 +39,10 @@
     {
       "label": "Список лабораторий Tsinghua GRP (PDF)",
       "url": "https://www.tsinghua.edu.cn/__local/2/CC/B2/ADFB12D98D71DAFB926DC11BB2F_C68070DA_4A9E6.pdf"
+    },
+    {
+      "label": "Tsinghua GRP · группа Tao Du в списке принимающих лабораторий",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2706.htm"
     }
   ],
   "opens": "2027-01-20",
@@ -68,7 +72,8 @@
     "sourceLabels": [
       "Tsinghua Global Research Program 2027",
       "IIIS · Tao Du research group",
-      "Tsinghua GRP laboratory roster (PDF)"
+      "Tsinghua GRP laboratory roster (PDF)",
+      "Tsinghua GRP · Tao Du’s official host listing"
     ],
     "zone": "Beijing time",
     "notes": "Decisions are expected in April 2027. The university deadline follows mentor approval."
@@ -146,7 +151,17 @@
     }
   ],
   "researchSources": [
+    3,
     2,
     1
-  ]
+  ],
+  "labs": [
+    {
+      "name": "Tao Du · Institute for Interdisciplinary Information Sciences",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2706.htm",
+      "ru": "Группа по компьютерной графике, ИИ и робототехнике указана в списке GRP. Наличие места не подтверждено; перед подачей нужно согласие руководителя.",
+      "en": "The GRP roster lists this group for computer graphics, AI and robotics. A placement is not guaranteed; supervisor agreement is required before applying."
+    }
+  ],
+  "checked": "2026-12-11"
 }

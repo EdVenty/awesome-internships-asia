@@ -19,7 +19,7 @@
   "eligibility": "Нужно сохранять статус бакалавра в зарубежном вузе на весь срок программы. Программа ориентирована на тех, кто рассматривает дальнейшую учёбу в магистратуре в Японии.",
   "research": "Среди лабораторий UTSIP 2027 есть Yuki Nagai Lab (машинное обучение и физика конденсированного состояния), Sakai Laboratory (гиперзвуковая аэротермодинамика) и Iyoki Laboratory (материалы для экологических задач). В заявке можно указать до трёх лабораторий.",
   "languageType": "proof",
-  "language": "TOEFL, IELTS или TOEIC. Есть исключения по гражданству, стране обучения или языку преподавания. Для англоязычного вуза нужна официальная справка.",
+  "language": "TOEFL, IELTS или TOEIC. Есть исключения по гражданству, стране обучения или языку преподавания. Для англоязычного вуза нужна официальная справка. Если подтверждения нет, в форме можно выбрать «None to submit (→ others)» и объяснить причину. Решение принимает комиссия.",
   "fundingType": "stipend",
   "fundingLabel": "¥130 000 и жильё",
   "funding": "Университет указывает стипендию ¥130 000 и размещение. Взнос за участие — ¥70 000, невозвратный.",
@@ -36,6 +36,10 @@
     {
       "label": "Принимающие лаборатории UTSIP 2027 (PDF)",
       "url": "https://www.k.u-tokyo.ac.jp/assets/files/UTSIP%202027%20Host%20Laboratory%20List.pdf"
+    },
+    {
+      "label": "FAQ UTSIP · подтверждение английского, вопрос 15",
+      "url": "https://www.ilo.k.u-tokyo.ac.jp/utsip-apply/helpdesk/kb/24/"
     }
   ],
   "deadline": "2027-01-13",
@@ -51,14 +55,15 @@
     "description": "A Graduate School of Frontier Sciences research placement with a final presentation and shared activities.",
     "eligibility": "Remain an undergraduate at an overseas institution throughout the program. The program is intended for students interested in future graduate study in Japan.",
     "research": "The 2027 host list includes Yuki Nagai Lab (machine learning and condensed matter physics), Sakai Laboratory (hypersonic aerothermodynamics) and Iyoki Laboratory (materials for environmental applications). Applicants can list up to three labs.",
-    "language": "TOEFL, IELTS or TOEIC is accepted. The university lists exemptions by nationality, place of study or language of instruction.",
+    "language": "TOEFL, IELTS or TOEIC is accepted. The university lists exemptions by nationality, place of study or language of instruction. If you have no evidence, select “None to submit (→ others)” and explain why. The selection committee decides whether the application can be accepted without it.",
     "fundingLabel": "¥130,000 scholarship and housing",
     "funding": "The university lists a ¥130,000 scholarship and accommodation. The ¥70,000 participation fee is non-refundable.",
     "route": "Choose a host lab and apply via the overseas-undergraduate UTSIP form.",
     "sourceLabels": [
       "UTSIP program and funding",
       "Application instructions",
-      "UTSIP 2027 host laboratory list (PDF)"
+      "UTSIP 2027 host laboratory list (PDF)",
+      "UTSIP FAQ · evidence of English proficiency, question 15"
     ],
     "fee": "¥70,000",
     "zone": "JST (UTC+9)"
@@ -93,8 +98,13 @@
     },
     {
       "id": "language",
-      "en": "Prepare your English test result or the relevant exemption document.",
-      "ru": "Подготовь результат теста или документ для освобождения от него."
+      "en": "Prepare proof of English or explain why you have none.",
+      "ru": "Подготовь подтверждение английского или объясни, почему его нет.",
+      "guide": {
+        "ru": "Если нет ни результата теста, ни другого подтверждения, выбери «None to submit (→ others)» и объясни причину. Это не гарантирует освобождение.",
+        "en": "If you have no test result or alternative evidence, select “None to submit (→ others)” and explain why. This is not a guaranteed waiver.",
+        "source": 3
+      }
     },
     {
       "id": "application",
@@ -139,5 +149,6 @@
   ],
   "researchSources": [
     2
-  ]
+  ],
+  "checked": "2026-12-11"
 }
