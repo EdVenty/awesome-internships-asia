@@ -32,10 +32,10 @@
     "period": "Seven weeks from 5 July 2027",
     "description": "A non-credit summer research placement supervised by a faculty member.",
     "eligibility": "International undergraduates from partner or invited institutions. Confirm institutional eligibility with your international office.",
-    "research": "Join a ShanghaiTech research group. Review available schools and follow the instructions for securing a host.",
+    "research": "Rank three prospective supervisors in the form. The international office contacts them in your preference order; a host may request an online interview.",
     "route": "Follow the selection procedure and submit the linked form by 1 April. Confirm acceptance so the university can issue visa documents.",
-    "language": "Confirm working language with the host.",
-    "funding": "Tuition and registration are waived for eligible participants. Check accommodation, travel and compulsory insurance separately.",
+    "language": "Good spoken communication in English is expected. Chinese is not required. The announcement does not list a language certificate.",
+    "funding": "Tuition and registration are waived for eligible partner or invited institutions. Participants arrange and pay for off-campus housing; budget separately for travel and compulsory insurance.",
     "audienceLabel": "Undergraduate",
     "zone": "China Standard Time (UTC+8)"
   },
@@ -43,10 +43,10 @@
   "period": "С 5 июля 2027, семь недель",
   "description": "Летнее исследование под руководством преподавателя, без начисления кредитов.",
   "eligibility": "Иностранные бакалавры из вузов-партнёров или приглашённых вузов. Право на участие проверь в международном офисе своего вуза.",
-  "research": "Работа в исследовательской группе ShanghaiTech. Проверь доступные школы и группы и договорись с принимающим преподавателем по инструкции.",
+  "research": "Выбери трёх потенциальных руководителей и укажи их в форме по приоритету. Международный офис сам свяжется с ними; возможно онлайн-собеседование.",
   "route": "Выполни процедуру отбора и отправь связанную форму до 1 апреля. После оффера подтверди участие для оформления визовых документов.",
-  "language": "Сверь требования к рабочему языку с принимающей группой.",
-  "funding": "Плата за обучение и регистрацию отменена для подходящих участников. Условия жилья, проезда и обязательного страхования сверяй отдельно.",
+  "language": "Нужно уверенно общаться на английском. Китайский не обязателен. Языковой сертификат в объявлении не указан.",
+  "funding": "Плата за обучение и регистрацию отменена для участников из вузов-партнёров или приглашённых вузов. Жильё вне кампуса участники ищут и оплачивают сами; учитывай также проезд и обязательную страховку.",
   "audienceLabel": "Бакалавриат",
   "checklist": [
     {
@@ -56,8 +56,13 @@
     },
     {
       "id": "host",
-      "ru": "Согласуй принимающую группу",
-      "en": "Arrange a host group"
+      "ru": "Выбери трёх научных руководителей и расставь их по приоритету",
+      "en": "Choose and rank three prospective supervisors",
+      "guide": {
+        "ru": "Укажи троих в форме заявки. Международный офис свяжется с ними по порядку.",
+        "en": "List all three in the form. The international office contacts them in order.",
+        "source": 0
+      }
     },
     {
       "id": "submit",

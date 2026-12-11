@@ -1,0 +1,100 @@
+{
+  "id": "aist-social-intelligence",
+  "title": "AIST Social Intelligence Research Team · Spring 2027",
+  "org": "National Institute of Advanced Industrial Science and Technology (AIST)",
+  "region": "JP",
+  "city": "Токио или Цукуба, по согласованию",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "audienceLabel": "Бакалавриат и последующие ступени; условия для зарубежных вузов уточняются",
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "Симуляция",
+    "ИИ и ML"
+  ],
+  "keywords": [
+    "AIST",
+    "Onishi",
+    "Yoko Sasaki",
+    "mapping",
+    "картографирование"
+  ],
+  "period": "12 февраля – 31 марта 2027, не менее 30 рабочих дней",
+  "description": "Исследовательская стажировка одной команды AIST в формате технической практики, не общеинститутский набор.",
+  "eligibility": "Ёко Сасаки указывает стажировки для бакалавров. Для зачисления требуется согласие преподавателя или научного руководителя домашнего вуза. Приём студентов зарубежных вузов и визовую поддержку уточняй у команды.",
+  "research": "Темы команды: автономные мобильные роботы, распознавание среды, картографирование и симуляция. В работе рассчитывают на представление результатов или подготовку публикации.",
+  "languageType": "varies",
+  "language": "В объявлении не указан языковой сертификат или рабочий язык. Возможность работы на английском нужно уточнить.",
+  "costType": "unknown",
+  "fundingType": "partial",
+  "funding": "Зарплаты нет. AIST может оплатить дорогу и проживание через программу технической практики; покрытие не гарантировано.",
+  "route": "Свяжись с руководителем команды по адресу из объявления. Для заявки укажи имя, вуз и курс, короткую биографию после школы, навыки, желаемые даты и тему.",
+  "notes": "Время закрытия не указано. Места могут закончиться раньше. Аналогичный летний набор планируется, точных дат 2027 пока нет.",
+  "sources": [
+    {
+      "label": "AIST · объявление команды и инструкция",
+      "url": "https://staff.aist.go.jp/onishi-masaki/joinus/intern/index.html"
+    },
+    {
+      "label": "AIST · Ёко Сасаки, робототехника и стажировки",
+      "url": "https://staff.aist.go.jp/y-sasaki/"
+    }
+  ],
+  "researchSources": [
+    1
+  ],
+  "deadline": "2026-12-31",
+  "zone": "JST (UTC+9)",
+  "offset": "+09:00",
+  "status": "open",
+  "priority": 18,
+  "checked": "2026-12-11",
+  "en": {
+    "city": "Tokyo or Tsukuba, by arrangement",
+    "audienceLabel": "Undergraduates and above; confirm eligibility for overseas institutions",
+    "period": "12 February–31 March 2027, at least 30 working days",
+    "description": "A research placement run by one AIST team under its technical training arrangement, not an institute-wide intake.",
+    "eligibility": "Yoko Sasaki lists internships starting at undergraduate level. Final acceptance requires permission from a teacher or academic supervisor at the home institution. Confirm eligibility for overseas institutions and any visa support with the team.",
+    "research": "Topics include autonomous mobile robots, scene perception, mapping and simulation. The team expects interns to work toward presenting results or submitting a paper.",
+    "language": "The call specifies neither a language certificate nor a working language. Confirm whether research can be conducted in English.",
+    "funding": "There is no salary. Travel and accommodation can potentially be covered by the technical training arrangement, but support is not guaranteed.",
+    "route": "Contact the team lead at the address in the call. Include your name, institution and year, a short biography since high school, relevant strengths, preferred dates and topic.",
+    "notes": "No cutoff hour is published. The intake may close early if full. A similar summer intake is planned, without confirmed 2027 dates.",
+    "zone": "JST (UTC+9)",
+    "sourceLabels": [
+      "AIST team call and application instructions",
+      "AIST · Yoko Sasaki, robotics and internships"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Уточни допуск зарубежного вуза, рабочий язык и визовую поддержку",
+      "en": "Confirm overseas eligibility, working language and visa support",
+      "guide": {
+        "ru": "Используй контакт из объявления. Сверь возможность участия минимум 30 рабочих дней.",
+        "en": "Use the contact in the call. Confirm you can attend for at least 30 working days.",
+        "source": 0
+      }
+    },
+    {
+      "id": "apply",
+      "ru": "Подготовь заявку письмом до 31 декабря",
+      "en": "Prepare the email application by 31 December",
+      "guide": {
+        "ru": "Используй тему письма из объявления и приложи перечисленные в нём сведения.",
+        "en": "Use the subject line in the call and include the requested information.",
+        "source": 0
+      }
+    },
+    {
+      "id": "permission",
+      "ru": "Согласуй участие с преподавателем своего вуза",
+      "en": "Arrange permission from your academic supervisor"
+    }
+  ]
+}
