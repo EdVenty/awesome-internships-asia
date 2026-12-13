@@ -8,58 +8,99 @@
     "master"
   ],
   "tags": [
-    "Биология",
     "Инженерия",
+    "Компьютерное зрение",
+    "Робототехника",
+    "Биология",
     "Материаловедение"
   ],
-  "languageType": "varies",
-  "fundingType": "unknown",
-  "checked": "2026-12-11",
+  "languageType": "proof",
+  "fundingType": "stipend",
+  "checked": "2026-12-13",
   "priority": 30,
-  "status": "pending",
+  "status": "open",
   "offset": "+08:00",
   "sources": [
     {
       "url": "https://en.westlake.edu.cn/admissions/summer_sessions/westlake_international_research_exchange/",
       "label": "Официальная страница программы"
+    },
+    {
+      "url": "https://auto.lab.westlake.edu.cn/",
+      "label": "Westlake AutoLab · профиль лаборатории"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "Official program page",
+      "Westlake AutoLab · lab profile"
     ],
     "city": "Hangzhou",
-    "period": "Next intake dates are pending.",
+    "period": "1–6 months; submit at least three months before the proposed start date.",
     "description": "International research exchange with Westlake University laboratories.",
-    "eligibility": "Confirm eligible degree level, institutional agreements and nomination arrangements.",
-    "research": "Available host labs and fields depend on the exchange route.",
-    "route": "Use the WIRE page and your international office’s instructions.",
-    "funding": "Confirm funding terms in the current call.",
-    "audienceLabel": "Undergraduate, Master’s"
+    "eligibility": "STEM undergraduates and master’s students at leading institutions outside China. The published minimum GPA is 3.0/4.0.",
+    "research": "List one or two labs from the program directory. AutoLab is a possible 3D reconstruction and robotics lead; its WIRE participation and availability are not confirmed.",
+    "route": "Email a single PDF to WIRE@westlake.edu.cn at least three months before the start. See the official page for the form and file instructions.",
+    "funding": "CNY 1,750/month and free on-campus housing. Interns cover visas, health insurance, meals and travel.",
+    "audienceLabel": "Undergraduate, Master’s",
+    "language": "IELTS 6.5+ (each section 6+), TOEFL iBT 90+ (each section 20+) or equivalent.",
+    "fundingLabel": "CNY 1,750/month and housing"
   },
   "city": "Ханчжоу",
-  "period": "Даты следующего набора уточняются.",
+  "period": "1–6 месяцев; подача минимум за три месяца до желаемого старта.",
   "description": "Международный исследовательский обмен с лабораториями Westlake University.",
-  "eligibility": "Уточни подходящую ступень, наличие соглашения и порядок выдвижения кандидатов.",
-  "research": "Принимающие лаборатории и академические темы зависят от маршрута обмена.",
-  "route": "Используй официальную страницу WIRE и инструкции своего международного офиса.",
-  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "eligibility": "Бакалавры и магистранты STEM из ведущих вузов за пределами Китая. Указан GPA от 3,0/4,0.",
+  "research": "Укажи 1–2 лаборатории из списка программы. AutoLab — возможный контакт по 3D-реконструкции и робототехнике, но его участие в WIRE и наличие мест не подтверждены.",
+  "route": "Отправь единый PDF на WIRE@westlake.edu.cn минимум за три месяца до старта. Требования к файлу и форму смотри на официальной странице.",
+  "funding": "Стипендия 1 750 CNY в месяц и бесплатное жильё на кампусе. Визу, медстраховку, питание и дорогу участник оплачивает сам.",
   "audienceLabel": "Бакалавриат, Магистратура",
   "checklist": [
     {
       "id": "eligibility",
-      "ru": "Уточни условия своего вуза",
-      "en": "Confirm your institution’s route"
+      "ru": "Проверь требования к вузу, направлению и GPA",
+      "en": "Check institution, field and GPA criteria"
     },
     {
       "id": "lab",
-      "ru": "Выбери исследовательскую группу",
-      "en": "Shortlist a research group"
+      "ru": "Выбери 1–2 группы из списка программы",
+      "en": "Shortlist one or two labs from the program directory"
+    },
+    {
+      "id": "statement",
+      "ru": "Напиши о своём опыте и интересе к выбранным группам",
+      "en": "Explain your background and fit with your lab choices"
+    },
+    {
+      "id": "cv",
+      "ru": "Подготовь CV",
+      "en": "Prepare your CV"
+    },
+    {
+      "id": "transcript",
+      "ru": "Возьми выписку с оценками",
+      "en": "Obtain your academic transcript"
+    },
+    {
+      "id": "passport",
+      "ru": "Подготовь страницу паспорта с данными",
+      "en": "Prepare the passport biodata page"
+    },
+    {
+      "id": "english",
+      "ru": "Проверь, какое подтверждение английского приложить",
+      "en": "Check which English proficiency evidence to include"
     },
     {
       "id": "submit",
-      "ru": "Запроси инструкцию актуального набора",
-      "en": "Obtain instructions for the current intake"
+      "ru": "Отправь форму и документы одним PDF минимум за три месяца до старта",
+      "en": "Email the form and documents as one PDF at least three months before starting",
+      "guide": {
+        "ru": "Файл: WIRE Application Packet_Your Name.",
+        "en": "Name the file WIRE Application Packet_Your Name.",
+        "source": 0
+      }
     }
-  ]
+  ],
+  "language": "IELTS от 6,5 (каждая часть от 6), TOEFL iBT от 90 (каждая часть от 20) или эквивалент.",
+  "fundingLabel": "1 750 CNY в месяц и жильё"
 }

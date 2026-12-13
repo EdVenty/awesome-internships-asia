@@ -1,0 +1,73 @@
+{
+  "id": "dgist-sail",
+  "title": "DGIST Soft Augmented Intelligence Lab · Undergraduate Researcher",
+  "org": "Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
+  "region": "KR",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Робототехника",
+    "ИИ и ML",
+    "Инженерия"
+  ],
+  "checked": "2026-12-13",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "costType": "unknown",
+  "fundingType": "stipend",
+  "checklist": [
+    {
+      "id": "cv",
+      "ru": "Подготовь PDF-резюме и при желании портфолио",
+      "en": "Prepare a PDF CV and optionally a portfolio"
+    },
+    {
+      "id": "submit",
+      "ru": "Заполни форму лаборатории",
+      "en": "Complete the lab application form"
+    },
+    {
+      "id": "terms",
+      "ru": "На интервью согласуй даты, оплату и оформление",
+      "en": "Discuss dates, pay and onboarding at the interview"
+    }
+  ],
+  "keywords": [
+    "SAIL",
+    "soft robotics",
+    "wearable robotics",
+    "embodied AI"
+  ],
+  "city": "Тэгу",
+  "en": {
+    "city": "Daegu",
+    "description": "Undergraduate research placement in soft and wearable robotics.",
+    "period": "Typically 3–6 months during a semester or vacation. No fixed deadline is published.",
+    "eligibility": "International applicants are encouraged; confirm arrangements for overseas-enrolled students directly.",
+    "research": "Soft and wearable robotics, human–robot interaction and embodied AI.",
+    "language": "Research discussions are in English; Korean is not required.",
+    "fundingLabel": "Paid; amount arranged individually",
+    "funding": "The lab lists paid undergraduate roles, with terms arranged after interview. Visa support and travel coverage are not specified.",
+    "route": "Apply through the Google Form on the lab’s recruitment page.",
+    "sourceLabels": [
+      "Official recruitment page"
+    ]
+  },
+  "description": "Стажировка бакалавров в лаборатории мягкой и носимой робототехники.",
+  "period": "Обычно 3–6 месяцев, в учебный семестр или на каникулах. Фиксированный дедлайн не опубликован.",
+  "eligibility": "Лаборатория приглашает международных кандидатов; детали оформления для студентов зарубежных вузов уточняй напрямую.",
+  "research": "Мягкая и носимая робототехника, взаимодействие человека и робота, embodied AI.",
+  "language": "Исследовательские обсуждения на английском; корейский не требуется.",
+  "fundingLabel": "Оплачивается; сумма индивидуальна",
+  "funding": "Лаборатория указывает оплату бакалавров; детали согласуются после интервью. Визовая поддержка и расходы на поездку не оговорены.",
+  "route": "Подайся через Google Form, указанную на странице лаборатории.",
+  "sources": [
+    {
+      "url": "https://dgist-sail.github.io/joining.html",
+      "label": "Официальная страница набора"
+    }
+  ]
+}

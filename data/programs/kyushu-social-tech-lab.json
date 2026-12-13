@@ -1,0 +1,71 @@
+{
+  "id": "kyushu-social-tech-lab",
+  "title": "Kyushu University Social Tech Lab · Research Internship",
+  "org": "Kyushu University",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Информатика",
+    "Инженерия"
+  ],
+  "checked": "2026-12-13",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "costType": "unknown",
+  "fundingType": "unknown",
+  "checklist": [
+    {
+      "id": "fit",
+      "ru": "Выбери проект по социальной или ассистивной технологии",
+      "en": "Identify a social or assistive technology project"
+    },
+    {
+      "id": "contact",
+      "ru": "Напиши через контакты лаборатории, предложи формат и даты",
+      "en": "Contact the lab with preferred dates and format"
+    },
+    {
+      "id": "funding",
+      "ru": "Уточни условия стипендии и личные расходы",
+      "en": "Clarify stipend terms and any personal expenses"
+    }
+  ],
+  "keywords": [
+    "HCI",
+    "social innovation",
+    "assistive technology"
+  ],
+  "city": "Фукуока или удалённо",
+  "en": {
+    "city": "Fukuoka or remote",
+    "description": "Interdisciplinary research internship for international students, available on site, online or in hybrid form.",
+    "period": "3–6 months with flexible scheduling; no common deadline is listed.",
+    "eligibility": "Undergraduates and graduate students in CS, engineering, social science, design or a related field.",
+    "research": "Social innovation and technology; projects may involve data analysis, literature review and presentations.",
+    "language": "Strong communication skills in English; no specific test is listed.",
+    "funding": "Stipend availability and terms are negotiated individually.",
+    "route": "Use the contact linked from the lab’s internship page.",
+    "sourceLabels": [
+      "Official recruitment page"
+    ]
+  },
+  "description": "Междисциплинарная исследовательская стажировка для иностранных студентов; очно, онлайн или гибридно.",
+  "period": "3–6 месяцев, даты гибкие; общего дедлайна нет в объявлении.",
+  "eligibility": "Бакалавры и студенты следующих ступеней по CS, инженерии, социальным наукам, дизайну и смежным направлениям.",
+  "research": "Социальные инновации и технологии; работа с данными, обзор литературы и доклады по проекту.",
+  "language": "Нужно уверенно общаться на английском. Отдельный экзамен не указан.",
+  "funding": "Наличие стипендии и сумма обсуждаются индивидуально.",
+  "route": "Воспользуйся контактом на странице лаборатории.",
+  "sources": [
+    {
+      "url": "https://app.socialtech.ait.kyushu-u.ac.jp/opportunities/internship",
+      "label": "Официальная страница набора"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "pku-intelligent-bionic-design",
+  "title": "Peking University Intelligent Bionic Design Lab · Undergraduate Internship",
+  "org": "Peking University",
+  "region": "CN",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Робототехника",
+    "ИИ и ML",
+    "Инженерия"
+  ],
+  "checked": "2026-12-13",
+  "priority": 30,
+  "status": "open",
+  "offset": "+08:00",
+  "languageType": "varies",
+  "costType": "unknown",
+  "fundingType": "unknown",
+  "checklist": [
+    {
+      "id": "cv",
+      "ru": "Подготовь резюме",
+      "en": "Prepare a CV"
+    },
+    {
+      "id": "transcript",
+      "ru": "Подготовь выписку с оценками",
+      "en": "Prepare an academic transcript"
+    },
+    {
+      "id": "statement",
+      "ru": "Опиши свои исследовательские интересы",
+      "en": "Write a statement of research interests"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь документы на адрес из объявления",
+      "en": "Email the documents to the address in the call",
+      "guide": {
+        "ru": "Тема: Internship application - <имя>.",
+        "en": "Subject: Internship application - <your name>.",
+        "source": 0
+      }
+    }
+  ],
+  "city": "Пекин",
+  "en": {
+    "city": "Beijing",
+    "description": "Research internship for undergraduates worldwide in the Intelligent Bionic Design Lab.",
+    "period": "A common placement length and deadline are not published.",
+    "eligibility": "Relevant backgrounds include robotics, AI, control engineering and related fields.",
+    "research": "Bio-inspired robotics and AI research alongside the lab’s graduate students.",
+    "language": "The call does not specify a working language or certificate requirements.",
+    "funding": "Stipend and housing support are not stated.",
+    "route": "Apply by emailing xiegming@pku.edu.cn.",
+    "sourceLabels": [
+      "Official recruitment page"
+    ]
+  },
+  "description": "Исследовательская стажировка для бакалавров со всего мира в лаборатории интеллектуальной бионики.",
+  "period": "Общая длительность и дедлайн не опубликованы.",
+  "eligibility": "Подходят направления робототехники, ИИ, систем управления и смежные области.",
+  "research": "Биомиметические роботы и ИИ; работа совместно с магистрантами и аспирантами лаборатории.",
+  "language": "Рабочий язык и требования к сертификатам в объявлении не указаны.",
+  "funding": "Оплата и поддержка проживания не опубликованы.",
+  "route": "Подай заявку письмом на xiegming@pku.edu.cn.",
+  "sources": [
+    {
+      "url": "https://ibdl.pku.edu.cn/join_us/visiting_join/index.htm",
+      "label": "Официальная страница набора"
+    }
+  ]
+}

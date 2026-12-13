@@ -9,7 +9,7 @@
     "master",
     "phd"
   ],
-  "audienceLabel": "Бакалавриат и последующие ступени; условия для зарубежных вузов уточняются",
+  "audienceLabel": "Бакалавриат и последующие ступени; зарубежным студентам нужно оформление через свой вуз",
   "tags": [
     "Робототехника",
     "Компьютерное зрение",
@@ -25,7 +25,7 @@
   ],
   "period": "12 февраля – 31 марта 2027, не менее 30 рабочих дней",
   "description": "Исследовательская стажировка одной команды AIST в формате технической практики, не общеинститутский набор.",
-  "eligibility": "Ёко Сасаки указывает стажировки для бакалавров. Для зачисления требуется согласие преподавателя или научного руководителя домашнего вуза. Приём студентов зарубежных вузов и визовую поддержку уточняй у команды.",
+  "eligibility": "Регламент AIST предусматривает стажёров из зарубежных вузов. Уточни у команды, может ли твой вуз выступить направляющей организацией для этого набора. Нужно согласие преподавателя или научрука и подтверждение эквивалентной страховки от несчастных случаев.",
   "research": "Темы команды: автономные мобильные роботы, распознавание среды, картографирование и симуляция. В работе рассчитывают на представление результатов или подготовку публикации.",
   "languageType": "varies",
   "language": "В объявлении не указан языковой сертификат или рабочий язык. Возможность работы на английском нужно уточнить.",
@@ -42,6 +42,10 @@
     {
       "label": "AIST · Ёко Сасаки, робототехника и стажировки",
       "url": "https://staff.aist.go.jp/y-sasaki/"
+    },
+    {
+      "url": "https://www.aist.go.jp/Portals/0/resource_images/aist_j/outline/comp-legal/pdf/gijyutsukensyu.pdf",
+      "label": "AIST · регламент технической подготовки (PDF, японский)"
     }
   ],
   "researchSources": [
@@ -52,13 +56,13 @@
   "offset": "+09:00",
   "status": "open",
   "priority": 18,
-  "checked": "2026-12-11",
+  "checked": "2026-12-13",
   "en": {
     "city": "Tokyo or Tsukuba, by arrangement",
-    "audienceLabel": "Undergraduates and above; confirm eligibility for overseas institutions",
+    "audienceLabel": "Undergraduates and above; overseas students need arrangements through their home institution",
     "period": "12 February–31 March 2027, at least 30 working days",
     "description": "A research placement run by one AIST team under its technical training arrangement, not an institute-wide intake.",
-    "eligibility": "Yoko Sasaki lists internships starting at undergraduate level. Final acceptance requires permission from a teacher or academic supervisor at the home institution. Confirm eligibility for overseas institutions and any visa support with the team.",
+    "eligibility": "AIST rules provide a route for trainees from overseas universities. Confirm whether your institution can act as the sending institution for this intake. Academic supervisor or teacher permission and proof of equivalent accident insurance are required.",
     "research": "Topics include autonomous mobile robots, scene perception, mapping and simulation. The team expects interns to work toward presenting results or submitting a paper.",
     "language": "The call specifies neither a language certificate nor a working language. Confirm whether research can be conducted in English.",
     "funding": "There is no salary. Travel and accommodation can potentially be covered by the technical training arrangement, but support is not guaranteed.",
@@ -67,7 +71,8 @@
     "zone": "JST (UTC+9)",
     "sourceLabels": [
       "AIST team call and application instructions",
-      "AIST · Yoko Sasaki, robotics and internships"
+      "AIST · Yoko Sasaki, robotics and internships",
+      "AIST technical training rules (PDF, Japanese)"
     ]
   },
   "checklist": [
@@ -76,9 +81,9 @@
       "ru": "Уточни допуск зарубежного вуза, рабочий язык и визовую поддержку",
       "en": "Confirm overseas eligibility, working language and visa support",
       "guide": {
-        "ru": "Используй контакт из объявления. Сверь возможность участия минимум 30 рабочих дней.",
-        "en": "Use the contact in the call. Confirm you can attend for at least 30 working days.",
-        "source": 0
+        "ru": "Спроси команду, кто оформляет документы от направляющего вуза, и уточни допустимую страховку до покупки.",
+        "en": "Ask the team who submits the sending institution’s paperwork and which accident coverage is acceptable before buying insurance.",
+        "source": 2
       }
     },
     {

@@ -15,7 +15,7 @@
   ],
   "languageType": "varies",
   "fundingType": "stipend",
-  "checked": "2026-12-11",
+  "checked": "2026-12-13",
   "priority": 30,
   "status": "scheduled",
   "offset": "+09:00",
@@ -64,6 +64,16 @@
       "en": "Choose two host teams"
     },
     {
+      "id": "cv",
+      "ru": "Заполни обе вкладки CV по шаблону RIKEN",
+      "en": "Complete both sheets of the official RIKEN CV template",
+      "guide": {
+        "ru": "Принимают только формат .xlsx по шаблону из объявления.",
+        "en": "Use the template linked from the call and submit it as .xlsx.",
+        "source": 0
+      }
+    },
+    {
       "id": "motivation",
       "ru": "Опиши мотивацию для обеих групп",
       "en": "Explain fit for both teams",
@@ -82,6 +92,16 @@
       "id": "submit",
       "ru": "Загрузи документы до полудня по JST",
       "en": "Upload by noon JST"
+    },
+    {
+      "id": "institution-letter",
+      "ru": "Согласуй официальное письмо от своего вуза",
+      "en": "Arrange the official letter from your home institution",
+      "guide": {
+        "ru": "Сверь требования к подписанту и срок подачи с координаторами R-CCS.",
+        "en": "Check signatory requirements and timing with R-CCS.",
+        "source": 0
+      }
     }
   ],
   "deadline": "2027-02-08",
@@ -90,5 +110,19 @@
   "fundingLabel": "¥3 000 за день, дорога и жильё",
   "researchSources": [
     1
+  ],
+  "labs": [
+    {
+      "name": "Complex Phenomena Unified Simulation Research Team",
+      "url": "https://www.r-ccs.riken.jp/en/research/labs/cpusrt/index.html",
+      "ru": "Команда Макото Цубокуры: моделирование сложных течений и аэродинамики транспорта со сложной геометрией. Допуск бакалавра уточни у R-CCS.",
+      "en": "Makoto Tsubokura’s team works on complex flows and vehicle aerodynamics with complex geometries. Confirm undergraduate eligibility with R-CCS."
+    },
+    {
+      "name": "High Performance Big Data Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "ru": "Команда Кэнто Сато: производительность крупных симуляций, обработка данных и глубокое обучение. В списке не указана минимальная степень.",
+      "en": "Kento Sato’s team studies performance of large-scale simulations, data processing and deep learning. The roster does not specify a minimum degree."
+    }
   ]
 }
