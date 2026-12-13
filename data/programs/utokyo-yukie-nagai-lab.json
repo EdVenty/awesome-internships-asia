@@ -1,0 +1,88 @@
+{
+  "id": "utokyo-yukie-nagai-lab",
+  "title": "UTokyo Yukie Nagai Laboratory · Research Internships",
+  "org": "The University of Tokyo",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Робототехника",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "checked": "2026-12-13",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "costType": "unknown",
+  "fundingType": "self",
+  "checklist": [
+    {
+      "id": "approval",
+      "ru": "Получи согласие научного руководителя или своего вуза",
+      "en": "Obtain approval from your supervisor or home institution"
+    },
+    {
+      "id": "cv",
+      "ru": "Подготовь CV и список публикаций на английском",
+      "en": "Prepare an English CV and publication list"
+    },
+    {
+      "id": "plan",
+      "ru": "Опиши план исследования или свой опыт на английском",
+      "en": "Summarize your research plan or experience in English",
+      "guide": {
+        "ru": "Объём: 2–3 страницы A4.",
+        "en": "Length: 2–3 A4 pages.",
+        "source": 0
+      }
+    },
+    {
+      "id": "funding",
+      "ru": "Подготовь подтверждение стипендии или финансовый план",
+      "en": "Prepare proof of scholarship or a financial plan"
+    },
+    {
+      "id": "submit",
+      "ru": "Отправь пакет и укажи желаемые даты начала и окончания",
+      "en": "Email the packet and include preferred start and end dates"
+    }
+  ],
+  "keywords": [
+    "Yukie Nagai",
+    "HRI",
+    "VR",
+    "IRCN"
+  ],
+  "city": "Токио",
+  "en": {
+    "city": "Tokyo",
+    "description": "Direct research internship in Yukie Nagai’s Cognitive Developmental Robotics Lab.",
+    "period": "Propose dates in your application; no fixed deadline is published.",
+    "eligibility": "Undergraduates and graduate students worldwide with aligned interests may apply with supervisor or home-institution approval.",
+    "research": "Cognitive robotics, human–robot interaction and VR-based perception research.",
+    "language": "Core materials are in English; no mandatory language certificate is listed.",
+    "funding": "The lab does not fund internships. Applicants need external funding or a self-funding plan.",
+    "route": "Email office@developmental-robotics.jp using the subject listed on the lab page.",
+    "sourceLabels": [
+      "Official recruitment page"
+    ]
+  },
+  "description": "Прямая исследовательская стажировка в лаборатории когнитивной робототехники Юкиэ Нагаи.",
+  "period": "Даты предложи в заявке; фиксированный срок подачи не опубликован.",
+  "eligibility": "Бакалавры и аспиранты/магистранты вузов по всему миру с подходящими интересами; требуется согласие научрука или вуза.",
+  "research": "Когнитивная робототехника, взаимодействие человека и робота, исследования восприятия с использованием VR.",
+  "language": "Основные материалы на английском; обязательный языковой сертификат не указан.",
+  "funding": "Лаборатория не финансирует стажировку. Нужна внешняя стипендия или собственный бюджет.",
+  "route": "Отправь документы на office@developmental-robotics.jp, используя тему письма со страницы лаборатории.",
+  "sources": [
+    {
+      "url": "https://developmental-robotics.jp/en/open_position/",
+      "label": "Официальная страница набора"
+    }
+  ]
+}

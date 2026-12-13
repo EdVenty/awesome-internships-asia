@@ -1,0 +1,72 @@
+{
+  "id": "kaist-urban-robotics-winter-2026",
+  "title": "KAIST Urban Robotics Lab · Winter 2026 intake",
+  "org": "KAIST",
+  "region": "KR",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Робототехника",
+    "ИИ и ML",
+    "Инженерия"
+  ],
+  "checked": "2026-12-13",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "costType": "unknown",
+  "fundingType": "unknown",
+  "checklist": [
+    {
+      "id": "eligibility",
+      "ru": "Уточни допуск зарубежного вуза, язык и визу",
+      "en": "Confirm overseas enrollment eligibility, language and visa arrangements"
+    },
+    {
+      "id": "submit",
+      "ru": "Используй Google Form по ссылке в объявлении",
+      "en": "Submit via the Google Form linked from the call"
+    }
+  ],
+  "deadline": "2026-12-13",
+  "keywords": [
+    "Hyun Myung",
+    "navigation",
+    "physical AI"
+  ],
+  "city": "Тэджон",
+  "en": {
+    "city": "Daejeon",
+    "zone": "KST (UTC+9)",
+    "deadlineNote": "The cutoff hour was not published.",
+    "description": "One undergraduate opening in the Urban Robotics Lab Winter 2026 call.",
+    "period": "January–August 2027.",
+    "eligibility": "Current undergraduates at KAIST and other universities may apply. Confirm enrollment at an overseas institution and visa arrangements.",
+    "research": "Interns join an existing project. Lab topics include autonomous navigation and robotics.",
+    "language": "The specific call does not state its working language or certificate requirements.",
+    "funding": "General lab guidelines mention paid internships; the amount and terms for this intake are not specified.",
+    "route": "Use the form linked in the call; inquiries go to intern@urobot.kaist.ac.kr.",
+    "notes": "This record covers one intake. The lab’s general calendar lists May for summer–fall recruitment; check for a separate call.",
+    "sourceLabels": [
+      "Official recruitment page"
+    ]
+  },
+  "zone": "KST (UTC+9)",
+  "deadlineNote": "Точный час закрытия не опубликован.",
+  "description": "Один бакалавр на проект Urban Robotics Lab в наборе Winter 2026.",
+  "period": "Январь – август 2027.",
+  "eligibility": "Принимают зачисленных бакалавров KAIST и других вузов. Зарубежное зачисление и визовые условия нужно уточнить.",
+  "research": "Распределение в текущий проект лаборатории; направления включают автономную навигацию и робототехнику.",
+  "language": "Рабочий язык и требования к сертификатам в объявлении не указаны.",
+  "funding": "Общие правила лаборатории упоминают оплату стажёров; размер и условия для этого набора не указаны.",
+  "route": "Форма по ссылке в объявлении; вопросы — intern@urobot.kaist.ac.kr.",
+  "notes": "Карточка относится к одному набору. Следи за отдельным летне-осенним объявлением: общий график лаборатории указывает май.",
+  "sources": [
+    {
+      "url": "https://urobot.kaist.ac.kr/recruit/?mod=document&pageid=2&uid=664",
+      "label": "Официальная страница набора"
+    }
+  ]
+}
