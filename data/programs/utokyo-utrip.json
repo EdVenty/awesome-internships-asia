@@ -16,14 +16,14 @@
   ],
   "period": "23 июня – 3 августа 2027, 6 недель",
   "description": "Лабораторный проект School of Science для студентов зарубежных вузов.",
-  "eligibility": "Нужно завершить минимум один год бакалавриата до старта и вернуться к обучению после стажировки. Программа рассчитана на направления естественных наук и смежные специальности.",
+  "eligibility": "Минимум один полный год бакалавриата должен быть завершён к моменту подачи заявки. Нужно учиться в вузе за пределами Японии и вернуться к бакалавриату после стажировки. Направление: естественные науки или смежная специальность.",
   "research": "UTRIP публикует руководителей и проекты 2027 года по физике, астрономии, наукам о Земле и планетах, химии и биологии. В заявке можно указать до двух лабораторий в порядке предпочтения.",
   "languageType": "proof",
   "language": "TOEFL или эквивалент, например IELTS. Для носителей английского и студентов с 8 годами непрерывного обучения на английском есть исключение. Ранее истёкший результат допускается при наличии подтверждения.",
   "fundingType": "stipend",
   "fundingLabel": "Поддержка и жильё",
   "funding": "Подробности покрытия и размер финансовой поддержки указаны в разделе программы и в условиях оффера.",
-  "route": "Заполнить онлайн-форму и проверить, что рекомендатель отдельно отправил свою форму.",
+  "route": "Подай онлайн-заявку заранее: система отправит профессору персональную ссылку только после подачи. Рекомендация и заявка должны поступить до одного и того же дедлайна.",
   "sources": [
     {
       "label": "UTRIP · подача и требования",
@@ -44,6 +44,10 @@
     {
       "label": "Лаборатории и проекты UTRIP 2027",
       "url": "https://www.s.u-tokyo.ac.jp/en/utrip/program/hosting-labs.html"
+    },
+    {
+      "label": "UTRIP · FAQ по документам",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/faq/"
     }
   ],
   "deadline": "2026-12-25",
@@ -60,18 +64,19 @@
     "audienceLabel": "Undergraduates after one year of study",
     "period": "23 June – 3 August 2027 · 6 weeks",
     "description": "A School of Science lab project for undergraduates enrolled abroad.",
-    "eligibility": "Complete at least one undergraduate year by the start and return to your degree after the placement. Relevant fields include natural sciences and related disciplines.",
+    "eligibility": "Complete at least one full undergraduate year by the time you apply. You must be enrolled at a university outside Japan and return to your degree after the placement. Your field must be natural science or a related discipline.",
     "research": "The 2027 UTRIP roster lists supervisors and topics in physics, astronomy, earth and planetary science, chemistry, and biological sciences. Rank up to two host labs in the application.",
     "language": "Submit TOEFL or equivalent proof such as IELTS, unless you qualify for an exemption. The program accepts an expired score if you can document it.",
     "fundingLabel": "Funding and accommodation",
     "funding": "See the official funding page and your offer for the coverage and award amount.",
-    "route": "Submit the online application and confirm that your referee submits their recommendation separately.",
+    "route": "Submit early: the system sends your professor a personal link only after you submit your application. Both the application and recommendation are due at the same deadline.",
     "sourceLabels": [
       "UTRIP application and eligibility",
       "UTRIP program",
       "Program schedule",
       "Financial support",
-      "UTRIP 2027 host labs and project topics"
+      "UTRIP 2027 host labs and project topics",
+      "UTRIP application FAQ"
     ],
     "zone": "JST (UTC+9)"
   },
@@ -108,9 +113,9 @@
       "en": "Prepare your latest transcript",
       "ru": "Подготовь свежий транскрипт",
       "guide": {
-        "en": "Use a university-issued grade record. Check the application instructions for format, translation and upload requirements.",
-        "ru": "Возьми университетскую выписку с оценками. Проверь в разделе подачи требования к оформлению, переводу и загрузке.",
-        "source": 0
+        "en": "Use an official university transcript. If it is not in English, you may translate it yourself. Put the translator’s name and a written declaration that the translation is accurate at the top.",
+        "ru": "Возьми официальную выписку вуза. Если она не на английском, можно перевести её самостоятельно. В начале перевода укажи имя переводчика и письменно подтверди точность перевода.",
+        "source": 5
       },
       "previousId": "materials"
     },
@@ -132,5 +137,6 @@
   ],
   "researchSources": [
     4
-  ]
+  ],
+  "checked": "2026-12-14"
 }
