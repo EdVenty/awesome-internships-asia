@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { normalize, defaultFilters, deadlineDate, filterPrograms, filtersFrom, formatDate, fundingSummary, checkedSteps, statusOf } from '../lib/catalog.js';
 import { flags, messages, topicName } from '../lib/i18n.js';
-import { editProgramUrl, newProgramUrl } from '../lib/repository.js';
+import { editProgramUrl, newProgramUrl, repositoryUrl } from '../lib/repository.js';
 
 const statuses = ['open', 'upcoming', 'rolling', 'pending', 'scheduled', 'closed'];
 const progressKey = 'internships_checklist';
@@ -151,6 +151,17 @@ function Checklist({ items, sources, steps, toggleStep, locale, t }) {
   </section>;
 }
 
+function UpdateCredit({ attribution, t }) {
+  if (!attribution?.name) return null;
+  const { name, pull, sha, profile } = attribution;
+  return <span className="update-credit">
+    {t.updatedBy} {profile ? <a href={'https://github.com/' + encodeURIComponent(name)}>@{name}</a> : name}
+    {' · '}
+    {pull ? <a href={repositoryUrl + '/pull/' + pull}>PR #{pull}</a>
+      : <a href={repositoryUrl + '/commit/' + sha}>{sha.slice(0, 7)}</a>}
+  </span>;
+}
+
 function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, toggleStep }) {
   const [copyStatus, setCopyStatus] = useState('copy');
   const deadline = program.deadline
@@ -205,7 +216,10 @@ function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, t
         <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
       </li>)}
     </ul></section>
-    <p className="detail-note">{t.checkedOn(formatDate(program.checked || '2026-12-10', locale))}</p>
+    <p className="detail-note">
+      {t.checkedOn(formatDate(program.checked || '2026-12-10', locale))}
+      <UpdateCredit attribution={program.attribution} t={t} />
+    </p>
   </>;
 }
 

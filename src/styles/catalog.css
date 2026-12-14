@@ -142,6 +142,7 @@ body:has(#detail[open]) { overflow: hidden; }
 .primary, .secondary { display: inline-block; padding: 9px 13px; background: var(--purple); color: #fff; text-decoration: none; border-radius: 8px; border: 1px solid var(--purple); font-size: .875rem; font-weight: 730; }
 .secondary { background: #fff; color: var(--purple); }
 .detail-note { color: var(--muted); font-size: .85rem; }
+.update-credit { display: block; overflow-wrap: anywhere; }
 @media (max-width: 900px) {
   .wrap { padding-inline: 22px; }
   .layout { grid-template-columns: 205px minmax(0,1fr); gap: 14px; }
