@@ -57,5 +57,13 @@
       "ru": "Подготовь материалы по математической подготовке",
       "en": "Prepare evidence of mathematical background"
     }
+  ],
+  "labs": [
+    {
+      "name": "Biomedical Mathematics Group",
+      "url": "https://www.ibs.re.kr/bimag/job-application/internship/",
+      "en": "Institute for Basic Science",
+      "ru": "Institute for Basic Science"
+    }
   ]
 }

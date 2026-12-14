@@ -21,17 +21,27 @@
     {
       "url": "https://global.sjtu.edu.cn/summer-program/index.php",
       "label": "Официальная страница программы"
+    },
+    {
+      "label": "SJTU · Каталог лабораторий",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php"
+    },
+    {
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf",
+      "label": "SJTU · Проекты 2026 года (PDF)"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "Official program page",
+      "SJTU · Laboratory directory",
+      "SJTU · 2026 projects (PDF)"
     ],
     "city": "Shanghai",
     "period": "Next intake dates are pending.",
     "description": "Summer research with an SJTU faculty mentor.",
     "eligibility": "Undergraduates from overseas institutions and specified regions. Check nationality, grades and English in the current call.",
-    "research": "Use the programme project catalogue when applying.",
+    "research": "The SJTU directory lists 16 research groups. The 204 projects that follow come from the 2026 brochure. Check the current call for availability.",
     "route": "Use the SJTU application system and verify registration, housing and visa requirements.",
     "funding": "Confirm funding terms in the current call.",
     "audienceLabel": "Undergraduate"
@@ -40,7 +50,7 @@
   "period": "Даты следующего набора уточняются.",
   "description": "Летняя работа с преподавателем в исследовательской лаборатории SJTU.",
   "eligibility": "Бакалавры из зарубежных вузов и отдельно перечисленных регионов. Сверь требования по гражданству, успеваемости и английскому в текущем конкурсе.",
-  "research": "Проекты публикуются в каталоге программы, направление выбирается при заявке.",
+  "research": "В каталоге SJTU перечислены 16 подразделений. Далее приведены 204 проекта из брошюры за 2026 год. Доступность мест уточняйте в текущем объявлении.",
   "route": "Открой требования и подай через систему SJTU. Сверь информацию о регистрации, жилье и визе.",
   "funding": "Условия финансирования уточни по текущему объявлению.",
   "audienceLabel": "Бакалавриат",
@@ -59,6 +69,1332 @@
       "id": "submit",
       "ru": "Отправь документы через SJTU",
       "en": "Submit through SJTU"
+    }
+  ],
+  "researchSources": [
+    1,
+    2
+  ],
+  "labs": [
+    {
+      "name": "State Key Laboratory of Advanced Optical Communication Systems & Networks",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Ship Model Towing Tank",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "The Space Structures Research Center(SSRC)",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Green Building Materials and Modern Building Structures Laboratory",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Experimental Center for Civil Engineering",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Center for ITS and UAV Applications Research",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Institute of Media Information and Network",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Key Laboratory of Power Transmission and Power Conversion Control of Ministry of Education",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Institute of Sensing and Navigation",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Signal Processing for Optical Communications",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "State Energy Smart Grid R&D Center (Shanghai)",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Institute of Image Processing and Pattern Recognition",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Shanghai Engineering Research Center for Intelligent Diagnosis and Treatment Instrument",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Bio-Circuits and Systems Lab",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Shanghai Key Laboratory of Scalable Computing and Systems",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Digital Media & Computer Vision Laboratory",
+      "url": "https://global.sjtu.edu.cn/summer-program/laboratories.php",
+      "en": "SJTU laboratory directory",
+      "ru": "Общий каталог лабораторий SJTU"
+    },
+    {
+      "name": "Digital Twin Technology in Workshops",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=9",
+      "en": "2026 project 1 · Prof. Hao Wang",
+      "ru": "Проект № 1 за 2026 год · Prof. Hao Wang"
+    },
+    {
+      "name": "Intelligent Assembly Guidance System",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=9",
+      "en": "2026 project 2 · Prof. Hao Wang",
+      "ru": "Проект № 2 за 2026 год · Prof. Hao Wang"
+    },
+    {
+      "name": "The Development of a Myoelectric Recording Device for Motionless Gesture Recognition",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=10",
+      "en": "2026 project 3 · Prof. Xinjun Sheng",
+      "ru": "Проект № 3 за 2026 год · Prof. Xinjun Sheng"
+    },
+    {
+      "name": "Chemistry in Clean Combustion",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=10",
+      "en": "2026 project 4 · Prof. Fei Qi",
+      "ru": "Проект № 4 за 2026 год · Prof. Fei Qi"
+    },
+    {
+      "name": "Gas Turbine Model Reactor: Swirling Flame Dynamics Investigated by Laser Diagnostics",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=11",
+      "en": "2026 project 5 · Prof. Fei Qi",
+      "ru": "Проект № 5 за 2026 год · Prof. Fei Qi"
+    },
+    {
+      "name": "Hand-Eye Coordination Algorithm for a Minimally Invasive Surgical Robot",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=11",
+      "en": "2026 project 6 · Prof. Qixin Cao",
+      "ru": "Проект № 6 за 2026 год · Prof. Qixin Cao"
+    },
+    {
+      "name": "Key Technology in Surgical Robotics Based on Artificial Intelligence and Augmented Reality",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=12",
+      "en": "2026 project 7 · Prof. Xiaojun Chen",
+      "ru": "Проект № 7 за 2026 год · Prof. Xiaojun Chen"
+    },
+    {
+      "name": "Research on Digital Design and Manufacturing of Customized Implants (Surgical Templates) Based on Artificial Intelligence and 3D-Printing",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=12",
+      "en": "2026 project 8 · Prof. Xiaojun Chen",
+      "ru": "Проект № 8 за 2026 год · Prof. Xiaojun Chen"
+    },
+    {
+      "name": "Efficient Usage of Low-Grade Heat",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=13",
+      "en": "2026 project 9 · Dr. Zisheng LU",
+      "ru": "Проект № 9 за 2026 год · Dr. Zisheng LU"
+    },
+    {
+      "name": "Modelling and Simulation of Debris Attachment on the CMM Stylus and the Impact on Measurement Accuracy",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=13",
+      "en": "2026 project 10 · Assoc. Prof. Xiaobing Feng",
+      "ru": "Проект № 10 за 2026 год · Assoc. Prof. Xiaobing Feng"
+    },
+    {
+      "name": "Experimental Investigation of Debris Attachment on the CMM Stylus Particles on the Measurement Accuracy of the CMM",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=14",
+      "en": "2026 project 11 · Assoc. Prof. Xiaobing Feng",
+      "ru": "Проект № 11 за 2026 год · Assoc. Prof. Xiaobing Feng"
+    },
+    {
+      "name": "On-Machine Measurement of the Workpiece on a CNC Machine Tool towards Industry 4.0 and Intelligent Manufacturing",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=14",
+      "en": "2026 project 12 · Assoc. Prof. Xiaobing Feng",
+      "ru": "Проект № 12 за 2026 год · Assoc. Prof. Xiaobing Feng"
+    },
+    {
+      "name": "Preliminary Study on Fuel Cell and DIY for its Catalysts",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=15",
+      "en": "2026 project 13 · Prof. Junliang Zhang",
+      "ru": "Проект № 13 за 2026 год · Prof. Junliang Zhang"
+    },
+    {
+      "name": "Computer Vision for Intelligent Vehicles",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=15",
+      "en": "2026 project 14 · Assoc. Prof. Xuesong Li",
+      "ru": "Проект № 14 за 2026 год · Assoc. Prof. Xuesong Li"
+    },
+    {
+      "name": "Optical Diagnostics for Optical IC Engines",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=16",
+      "en": "2026 project 15 · Assoc. Prof. Xuesong Li",
+      "ru": "Проект № 15 за 2026 год · Assoc. Prof. Xuesong Li"
+    },
+    {
+      "name": "Design & Develop Highly Efficient Heat Exchangers/Heat Sinks by Additive Manufacturing",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=16",
+      "en": "2026 project 16 · Dr. Xu Yamin/ Prof. Yao Yu",
+      "ru": "Проект № 16 за 2026 год · Dr. Xu Yamin/ Prof. Yao Yu"
+    },
+    {
+      "name": "Optical Measurement Technologies for Complex Tube Geometries",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=17",
+      "en": "2026 project 17 · Assoc. Prof. Xiaobo Chen",
+      "ru": "Проект № 17 за 2026 год · Assoc. Prof. Xiaobo Chen"
+    },
+    {
+      "name": "Advanced Motion Control for X-By-Wire Vehicles",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=17",
+      "en": "2026 project 18 · Assoc. Prof. Xiaodong Wu",
+      "ru": "Проект № 18 за 2026 год · Assoc. Prof. Xiaodong Wu"
+    },
+    {
+      "name": "Energy Router for Future Energy Internet",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=18",
+      "en": "2026 project 19 · Prof. Miao Zhu",
+      "ru": "Проект № 19 за 2026 год · Prof. Miao Zhu"
+    },
+    {
+      "name": "Wind Power Generation and Grid-Integration Control",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=18",
+      "en": "2026 project 20 · Assoc. Prof. Jing Lyu",
+      "ru": "Проект № 20 за 2026 год · Assoc. Prof. Jing Lyu"
+    },
+    {
+      "name": "Internet-Distributed Hardware-in-the-Loop Simulation for Renewable Energy Generation",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=19",
+      "en": "2026 project 21 · Assoc. Prof. Jin Xu",
+      "ru": "Проект № 21 за 2026 год · Assoc. Prof. Jin Xu"
+    },
+    {
+      "name": "Learning-Driven Power Maps",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=19",
+      "en": "2026 project 22 · Assoc. Prof. Ce Shang",
+      "ru": "Проект № 22 за 2026 год · Assoc. Prof. Ce Shang"
+    },
+    {
+      "name": "Optimal Design and Operation of Multi-Energy Communities",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=20",
+      "en": "2026 project 23 · Dr. Xuezhi Liu",
+      "ru": "Проект № 23 за 2026 год · Dr. Xuezhi Liu"
+    },
+    {
+      "name": "Optimization Scenario Design and Practice for Electric Vehicles and Smart Grid Interaction",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=20",
+      "en": "2026 project 24 · Dr. Yun Zhou",
+      "ru": "Проект № 24 за 2026 год · Dr. Yun Zhou"
+    },
+    {
+      "name": "Blockchain and its Application in Energy Internet",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=21",
+      "en": "2026 project 25 · Assoc. Prof. Sijie Chen",
+      "ru": "Проект № 25 за 2026 год · Assoc. Prof. Sijie Chen"
+    },
+    {
+      "name": "Learning-based Collaborative Operations of Underwater Robots",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=21",
+      "en": "2026 project 26 · Prof. Jianping He",
+      "ru": "Проект № 26 за 2026 год · Prof. Jianping He"
+    },
+    {
+      "name": "Safe Reinforcement Learning for Precision Grasping Based on Control-Barrier Function",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=22",
+      "en": "2026 project 27 · Prof. Jianping He",
+      "ru": "Проект № 27 за 2026 год · Prof. Jianping He"
+    },
+    {
+      "name": "Multi-Robot Stochastic Patrolling via Graph Partitioning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=22",
+      "en": "2026 project 28 · Prof. Jianping He",
+      "ru": "Проект № 28 за 2026 год · Prof. Jianping He"
+    },
+    {
+      "name": "Network Security in Cyber Physical System",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=23",
+      "en": "2026 project 29 · Prof. Chongrong Fang",
+      "ru": "Проект № 29 за 2026 год · Prof. Chongrong Fang"
+    },
+    {
+      "name": "Remote Sensing lmage Classification with Deep Learning Methods",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=23",
+      "en": "2026 project 30 · Assoc. Prof. Zenghui Zhang",
+      "ru": "Проект № 30 за 2026 год · Assoc. Prof. Zenghui Zhang"
+    },
+    {
+      "name": "Radar Based Human Gesture and Movement Detection and Classification",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=24",
+      "en": "2026 project 31 · Assoc. Prof. Dongying Li",
+      "ru": "Проект № 31 за 2026 год · Assoc. Prof. Dongying Li"
+    },
+    {
+      "name": "Design, Optimization, and Deployment of In-Hand Object Rotation Control",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=24",
+      "en": "2026 project 32 · Prof. Wang Hesheng",
+      "ru": "Проект № 32 за 2026 год · Prof. Wang Hesheng"
+    },
+    {
+      "name": "VLM-Based Robot Task and Motion Planning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=25",
+      "en": "2026 project 33 · Prof. Wang Hesheng",
+      "ru": "Проект № 33 за 2026 год · Prof. Wang Hesheng"
+    },
+    {
+      "name": "Computer Aided Diagnosis Based on Artificial Intelligence and Medical lmage Analysis",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=25",
+      "en": "2026 project 34 · Prof. Jie Yang",
+      "ru": "Проект № 34 за 2026 год · Prof. Jie Yang"
+    },
+    {
+      "name": "Advanced Kernel Methods for Machine Learning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=26",
+      "en": "2026 project 35 · Prof. Xiaolin Huang",
+      "ru": "Проект № 35 за 2026 год · Prof. Xiaolin Huang"
+    },
+    {
+      "name": "Design of System Structures to Achieve Collective Cooperation Based on Machine Learning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=26",
+      "en": "2026 project 36 · Assoc. Prof. Qi Su",
+      "ru": "Проект № 36 за 2026 год · Assoc. Prof. Qi Su"
+    },
+    {
+      "name": "Deep learning-based Motion Planning in High Dimensional Spaces",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=27",
+      "en": "2026 project 37 · Assi. Prof. Xiaoming Duan",
+      "ru": "Проект № 37 за 2026 год · Assi. Prof. Xiaoming Duan"
+    },
+    {
+      "name": "Environment-adaptive 3-D Locomotion of Magnetic Flapping Milliswimmer",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=27",
+      "en": "2026 project 38 · Assoc. Prof. Anzhu Gao",
+      "ru": "Проект № 38 за 2026 год · Assoc. Prof. Anzhu Gao"
+    },
+    {
+      "name": "Motion Control of Micro-Soft Robots based on Reinforcement Learning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=28",
+      "en": "2026 project 39 · Assoc. Prof. Zhuo-Chen Ma",
+      "ru": "Проект № 39 за 2026 год · Assoc. Prof. Zhuo-Chen Ma"
+    },
+    {
+      "name": "Continuum Robot Design for Endoluminal Intervention or Diagnosis",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=28",
+      "en": "2026 project 40 · Prof. Weidong Chen",
+      "ru": "Проект № 40 за 2026 год · Prof. Weidong Chen"
+    },
+    {
+      "name": "Design and Control of Haptic Systems for Robot Surgery",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=29",
+      "en": "2026 project 41 · Assoc. Prof. Hongbing Li",
+      "ru": "Проект № 41 за 2026 год · Assoc. Prof. Hongbing Li"
+    },
+    {
+      "name": "Digital Artist: Creating ART with Deep Learning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=29",
+      "en": "2026 project 42 · Prof. Lizhuang Ma",
+      "ru": "Проект № 42 за 2026 год · Prof. Lizhuang Ma"
+    },
+    {
+      "name": "lmproving Gravitational Wave Detection with Neural Networks",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=30",
+      "en": "2026 project 43 · Prof. Yuan Luo",
+      "ru": "Проект № 43 за 2026 год · Prof. Yuan Luo"
+    },
+    {
+      "name": "Distributed Storage Coding Scheme in HDFS-RAID",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=30",
+      "en": "2026 project 44 · Prof. Yuan Luo",
+      "ru": "Проект № 44 за 2026 год · Prof. Yuan Luo"
+    },
+    {
+      "name": "Screening and Auxiliary Diagnosis System of Diabetic Retinopathy Based on Artificial Intelligence",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=31",
+      "en": "2026 project 45 · Prof. Bin Sheng",
+      "ru": "Проект № 45 за 2026 год · Prof. Bin Sheng"
+    },
+    {
+      "name": "A Diabetes Monitoring and Health Management System Based on Machine Learning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=31",
+      "en": "2026 project 46 · Prof. Bin Sheng",
+      "ru": "Проект № 46 за 2026 год · Prof. Bin Sheng"
+    },
+    {
+      "name": "Intelligent Analysis and Auxiliary Diagnosis System Based on Renal Tissue Pathological lmage",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=32",
+      "en": "2026 project 47 · Prof. Bin Sheng",
+      "ru": "Проект № 47 за 2026 год · Prof. Bin Sheng"
+    },
+    {
+      "name": "Multimodal Event Detection Under Unparalleled Situations",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=32",
+      "en": "2026 project 48 · Assoc. Prof. Mengyue Wu",
+      "ru": "Проект № 48 за 2026 год · Assoc. Prof. Mengyue Wu"
+    },
+    {
+      "name": "Spoken Language Understanding with Graph Neural Network",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=33",
+      "en": "2026 project 49 · Prof. Kai Yu",
+      "ru": "Проект № 49 за 2026 год · Prof. Kai Yu"
+    },
+    {
+      "name": "Automatic Speech Recognition of Accented Speech and Medical Terminology",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=33",
+      "en": "2026 project 50 · Prof. Kai Yu",
+      "ru": "Проект № 50 за 2026 год · Prof. Kai Yu"
+    },
+    {
+      "name": "Decoding Visual Perception from EEG Signals",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=34",
+      "en": "2026 project 51 · Asso.Prof. Wei-Long Zheng",
+      "ru": "Проект № 51 за 2026 год · Asso.Prof. Wei-Long Zheng"
+    },
+    {
+      "name": "Research on DNN-based Deepfake Face Detection Technology",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=34",
+      "en": "2026 project 52 · Prof. Yue Wu",
+      "ru": "Проект № 52 за 2026 год · Prof. Yue Wu"
+    },
+    {
+      "name": "Design and lmplementation Scheme of Privacy Protection in Al-Enabled Internet of Things",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=35",
+      "en": "2026 project 53 · Prof. Yue Wu",
+      "ru": "Проект № 53 за 2026 год · Prof. Yue Wu"
+    },
+    {
+      "name": "Method of Detecting and Defending Network Attacks in the Internet of Vehicles",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=35",
+      "en": "2026 project 54 · Prof. Yue Wu",
+      "ru": "Проект № 54 за 2026 год · Prof. Yue Wu"
+    },
+    {
+      "name": "Large-model-driven Perception and Planning for Humanoid Robots",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=36",
+      "en": "2026 project 55 · Asso. Prof. Yue Gao",
+      "ru": "Проект № 55 за 2026 год · Asso. Prof. Yue Gao"
+    },
+    {
+      "name": "Motion Control of Hexapod Robot based on Reinforcement Learning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=36",
+      "en": "2026 project 56 · Asso. Prof. Yue Gao",
+      "ru": "Проект № 56 за 2026 год · Asso. Prof. Yue Gao"
+    },
+    {
+      "name": "Cloud-Based Model-Driven Service Development",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=37",
+      "en": "2026 project 57 · Prof. Hongming Cai",
+      "ru": "Проект № 57 за 2026 год · Prof. Hongming Cai"
+    },
+    {
+      "name": "Machine/Deep Learning Methods for Medical lmage (CT/WSls) Processing",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=37",
+      "en": "2026 project 58 · Asso. Prof. Lihong Jiang",
+      "ru": "Проект № 58 за 2026 год · Asso. Prof. Lihong Jiang"
+    },
+    {
+      "name": "Al-Driven Time Series Predictionin Healthcare",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=38",
+      "en": "2026 project 59 · Prof. Chenglin Li",
+      "ru": "Проект № 59 за 2026 год · Prof. Chenglin Li"
+    },
+    {
+      "name": "Performance Evaluation of Visual Tracking on Encoded Videos",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=38",
+      "en": "2026 project 60 · Prof. Hongkai Xiong",
+      "ru": "Проект № 60 за 2026 год · Prof. Hongkai Xiong"
+    },
+    {
+      "name": "Machine Learning for Optical Communications",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=39",
+      "en": "2026 project 61 · Prof. Lilin Yi",
+      "ru": "Проект № 61 за 2026 год · Prof. Lilin Yi"
+    },
+    {
+      "name": "Secure Intelligent Wireless or Optical Networks",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=39",
+      "en": "2026 project 62 · Prof. Xuelin Yang",
+      "ru": "Проект № 62 за 2026 год · Prof. Xuelin Yang"
+    },
+    {
+      "name": "High-Speed Integrated Optical Interconnects",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=40",
+      "en": "2026 project 63 · Prof. Wenjia Zhang",
+      "ru": "Проект № 63 за 2026 год · Prof. Wenjia Zhang"
+    },
+    {
+      "name": "Quantum Computation for Wireless Communications",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=40",
+      "en": "2026 project 64 · Assoc. Prof. Zhiyong Chen",
+      "ru": "Проект № 64 за 2026 год · Assoc. Prof. Zhiyong Chen"
+    },
+    {
+      "name": "Active Device Detection in MIMO Massive Access Communication",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=41",
+      "en": "2026 project 65 · Assoc. Prof. Yongpeng Wu",
+      "ru": "Проект № 65 за 2026 год · Assoc. Prof. Yongpeng Wu"
+    },
+    {
+      "name": "Research in the Next Generation of DFM Physical Design Modeling, Verification, and Optimization Algorithm Based on Deep Learning Techniques",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=41",
+      "en": "2026 project 66 · Assoc. Prof. Yongfu Li",
+      "ru": "Проект № 66 за 2026 год · Assoc. Prof. Yongfu Li"
+    },
+    {
+      "name": "All-fiber Acousto-optic Modulator",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=42",
+      "en": "2026 project 67 · Assoc. Prof. Qingwen Liu",
+      "ru": "Проект № 67 за 2026 год · Assoc. Prof. Qingwen Liu"
+    },
+    {
+      "name": "Vortex-induced Vibration of Catenary Riser",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=42",
+      "en": "2026 project 68 · Prof. Zhou Dai",
+      "ru": "Проект № 68 за 2026 год · Prof. Zhou Dai"
+    },
+    {
+      "name": "Dynamic Damage of Geotechnical Structures",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=43",
+      "en": "2026 project 69 · Assoc. Prof. Jianliang Deng",
+      "ru": "Проект № 69 за 2026 год · Assoc. Prof. Jianliang Deng"
+    },
+    {
+      "name": "Study of Transportation and Environment in an Urban Area",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=43",
+      "en": "2026 project 70 · Prof. Hongdi He",
+      "ru": "Проект № 70 за 2026 год · Prof. Hongdi He"
+    },
+    {
+      "name": "Green Building Materials",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=44",
+      "en": "2026 project 71 · Prof. Jian Yang",
+      "ru": "Проект № 71 за 2026 год · Prof. Jian Yang"
+    },
+    {
+      "name": "Modular Construction",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=44",
+      "en": "2026 project 72 · Prof. Jian Yang",
+      "ru": "Проект № 72 за 2026 год · Prof. Jian Yang"
+    },
+    {
+      "name": "Automated Construction Systems of High-Rise Buildings",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=45",
+      "en": "2026 project 73 · Prof. Jian Yang",
+      "ru": "Проект № 73 за 2026 год · Prof. Jian Yang"
+    },
+    {
+      "name": "Study on the Microstructure and Mechanical Properties of the Laser Additive Manufactured CrCoNi Medium Entropy Alloy",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=45",
+      "en": "2026 project 74 · Assoc. Prof. Kai Feng",
+      "ru": "Проект № 74 за 2026 год · Assoc. Prof. Kai Feng"
+    },
+    {
+      "name": "The Joining Between Polymer and Metal for Biomedical Application",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=46",
+      "en": "2026 project 75 · Prof. Ke Chen",
+      "ru": "Проект № 75 за 2026 год · Prof. Ke Chen"
+    },
+    {
+      "name": "Remanufacturing Technology of 3D printed Ti64 Alloy via Laser Welding",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=46",
+      "en": "2026 project 76 · Asso. Prof. Chen Shen",
+      "ru": "Проект № 76 за 2026 год · Asso. Prof. Chen Shen"
+    },
+    {
+      "name": "Design and Application Research of Bio-inspired Hierarchical Hygroscopic Material",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=47",
+      "en": "2026 project 77 · Assoc. Prof. Yao Li",
+      "ru": "Проект № 77 за 2026 год · Assoc. Prof. Yao Li"
+    },
+    {
+      "name": "Design and Fabrication of Wood-inspired Monolithic Porous Carbon Material",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=47",
+      "en": "2026 project 78 · Assoc. Prof. Yao Li",
+      "ru": "Проект № 78 за 2026 год · Assoc. Prof. Yao Li"
+    },
+    {
+      "name": "Design and Application Research of Bio-inspired Stimulus-Response Material",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=48",
+      "en": "2026 project 79 · Assoc. Prof. Yao Li",
+      "ru": "Проект № 79 за 2026 год · Assoc. Prof. Yao Li"
+    },
+    {
+      "name": "Numerical Simulation Aided Manufacturing System Optimization for Single-Crystal Blades",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=48",
+      "en": "2026 project 80 · Prof. Mingxu Xia",
+      "ru": "Проект № 80 за 2026 год · Prof. Mingxu Xia"
+    },
+    {
+      "name": "Coupled Solar Driven Electro-Catalytic Purification of Natural Gas via Simultaneous CO2 and H2S Conversion",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=49",
+      "en": "2026 project 81 · Assoc. Prof. Bai Jing",
+      "ru": "Проект № 81 за 2026 год · Assoc. Prof. Bai Jing"
+    },
+    {
+      "name": "Photocatalytic Production of H2O2 on Modified C3N4 under Simultaneous Sunlight",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=49",
+      "en": "2026 project 82 · Prof. Mingce Long",
+      "ru": "Проект № 82 за 2026 год · Prof. Mingce Long"
+    },
+    {
+      "name": "Human iPSC-Based Mutation Characteristics Evaluation Induced by Carbon Nanomaterials",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=50",
+      "en": "2026 project 83 · Prof. Yanbin Zhao",
+      "ru": "Проект № 83 за 2026 год · Prof. Yanbin Zhao"
+    },
+    {
+      "name": "Selectively Capture of Ionic Resource from Micro-electronic Wastewaters Using an Electrochemical Membrane Reactor",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=50",
+      "en": "2026 project 84 · Prof. Jiahui Shao",
+      "ru": "Проект № 84 за 2026 год · Prof. Jiahui Shao"
+    },
+    {
+      "name": "Analysis of Sources and Degradation Processes of Atmospheric Microplastics",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=51",
+      "en": "2026 project 85 · Dr. Ziyue Li",
+      "ru": "Проект № 85 за 2026 год · Dr. Ziyue Li"
+    },
+    {
+      "name": "Neuro-biomechanical Mechanism and Physical Therapy of Cognitive Behavior in Patients with Cognitive Impairment",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=51",
+      "en": "2026 project 86 · Prof. Dongyun Gu",
+      "ru": "Проект № 86 за 2026 год · Prof. Dongyun Gu"
+    },
+    {
+      "name": "Smart Imaging-Based Functional Evaluation for Contemporary Arthroplasty",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=52",
+      "en": "2026 project 87 · Prof. Tsung Yuan Tsai",
+      "ru": "Проект № 87 за 2026 год · Prof. Tsung Yuan Tsai"
+    },
+    {
+      "name": "Effects of Carpal Tunnel Pressure-induced Changes in Transverse Carpal Ligament Structure on the Shear Wave Velocity: A Multiphysics Study",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=52",
+      "en": "2026 project 88 · Assoc. Prof. Yifei Yao",
+      "ru": "Проект № 88 за 2026 год · Assoc. Prof. Yifei Yao"
+    },
+    {
+      "name": "Development of Myelinated and Vascularized Human Brain Organoid",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=53",
+      "en": "2026 project 89 · Prof. Yaohui Tang",
+      "ru": "Проект № 89 за 2026 год · Prof. Yaohui Tang"
+    },
+    {
+      "name": "In Vitro Brain Modeling with 3D Bioprinting",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=53",
+      "en": "2026 project 90 · Assoc. Prof. Wanlu Li",
+      "ru": "Проект № 90 за 2026 год · Assoc. Prof. Wanlu Li"
+    },
+    {
+      "name": "Developing Biomaterials to Recreate Physiological-Relevant Brain Signaling Cues",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=54",
+      "en": "2026 project 91 · Assoc. Prof. Wanlu Li",
+      "ru": "Проект № 91 за 2026 год · Assoc. Prof. Wanlu Li"
+    },
+    {
+      "name": "Medical Image Synthesis and Multi-Modal Fusion",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=54",
+      "en": "2026 project 92 · Assoc. Prof. Lichi Zhang",
+      "ru": "Проект № 92 за 2026 год · Assoc. Prof. Lichi Zhang"
+    },
+    {
+      "name": "Liquid Sampling Protein Western Blotting to Replace Traditional Labor Intensive Western Blotting",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=55",
+      "en": "2026 project 93 · Prof. Xianting Ding",
+      "ru": "Проект № 93 за 2026 год · Prof. Xianting Ding"
+    },
+    {
+      "name": "Continuous Circulation Capturing of Circulating Tumor Cells from the Whole Blood of Cancer Patients and Exploration of New Biomarkers for Cancer Diagnosis",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=55",
+      "en": "2026 project 94 · Prof. Xianting Ding",
+      "ru": "Проект № 94 за 2026 год · Prof. Xianting Ding"
+    },
+    {
+      "name": "Research on Early Diagnosis Method of Sepsis Based on Microfluidic Multi Target Detection of Neutrophils and Inflammatory Factors",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=56",
+      "en": "2026 project 95 · Prof. Xianting Ding",
+      "ru": "Проект № 95 за 2026 год · Prof. Xianting Ding"
+    },
+    {
+      "name": "Surface-enhanced Raman spectroscopy for Metabolomics and Disease Early Diagnosis",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=56",
+      "en": "2026 project 96 · Prof. Jian Ye/Prof. Li Lin",
+      "ru": "Проект № 96 за 2026 год · Prof. Jian Ye/Prof. Li Lin"
+    },
+    {
+      "name": "Development of AI Models for SERSome Metabolomics Analysis",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=57",
+      "en": "2026 project 97 · Prof. Jian Ye/ Dr. Zhou Chen",
+      "ru": "Проект № 97 за 2026 год · Prof. Jian Ye/ Dr. Zhou Chen"
+    },
+    {
+      "name": "Development of AI Virtual Cell for Single-cell Metabolic State Prediction Based on SERS",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=57",
+      "en": "2026 project 98 · Prof. Jian Ye/ Dr. Zhou Chen",
+      "ru": "Проект № 98 за 2026 год · Prof. Jian Ye/ Dr. Zhou Chen"
+    },
+    {
+      "name": "Portable MRI system and multi-sensing MRI",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=58",
+      "en": "2026 project 99 · Assoc. Prof. Zhiyong Zhang",
+      "ru": "Проект № 99 за 2026 год · Assoc. Prof. Zhiyong Zhang"
+    },
+    {
+      "name": "Smartphone Decimeter Challenge",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=58",
+      "en": "2026 project 100 · Assoc. Prof. Xin Zhang",
+      "ru": "Проект № 100 за 2026 год · Assoc. Prof. Xin Zhang"
+    },
+    {
+      "name": "High-Fidelity Peridynamic Modeling Strategy for Advanced Composites",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=59",
+      "en": "2026 project 101 · Assoc. Prof. Yile Hu",
+      "ru": "Проект № 101 за 2026 год · Assoc. Prof. Yile Hu"
+    },
+    {
+      "name": "Emerging Technologies and Challenges in Low-Altitude Aircraft and Airspace Operations",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=59",
+      "en": "2026 project 102 · Assoc. Prof. Haichao Hong",
+      "ru": "Проект № 102 за 2026 год · Assoc. Prof. Haichao Hong"
+    },
+    {
+      "name": "Imaging Topological Materials via a Scanning Tunneling Microscopy",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=60",
+      "en": "2026 project 103 · Prof. Jinfeng Jia",
+      "ru": "Проект № 103 за 2026 год · Prof. Jinfeng Jia"
+    },
+    {
+      "name": "Molecular Beam Epitaxy Growth of Topological Insulator Thin Films",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=60",
+      "en": "2026 project 104 · Prof. Jinfeng Jia",
+      "ru": "Проект № 104 за 2026 год · Prof. Jinfeng Jia"
+    },
+    {
+      "name": "Ultrafast Optical Investigation of Solid State Materials",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=61",
+      "en": "2026 project 105 · Asso. Prof. Hao Chu",
+      "ru": "Проект № 105 за 2026 год · Asso. Prof. Hao Chu"
+    },
+    {
+      "name": "Nonlinear Optical Investigation of the Symmetries of Solids",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=61",
+      "en": "2026 project 106 · Asso. Prof. Hao Chu",
+      "ru": "Проект № 106 за 2026 год · Asso. Prof. Hao Chu"
+    },
+    {
+      "name": "Ultrafast Dynamics of Magnons",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=62",
+      "en": "2026 project 107 · Asso. Prof. Hao Chu",
+      "ru": "Проект № 107 за 2026 год · Asso. Prof. Hao Chu"
+    },
+    {
+      "name": "Underwater Radiation Measurement and Background Reduction in the PandaX Experiment at the China Jinping Underground Laboratory",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=62",
+      "en": "2026 project 108 · Assoc. Prof. Yue Meng",
+      "ru": "Проект № 108 за 2026 год · Assoc. Prof. Yue Meng"
+    },
+    {
+      "name": "Performance Test and study of state-of-art SiPM Instruments",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=63",
+      "en": "2026 project 109 · Prof. Haijun Yang & Shu Li",
+      "ru": "Проект № 109 за 2026 год · Prof. Haijun Yang & Shu Li"
+    },
+    {
+      "name": "Enantioselective Addition of Inactivated Alkenes",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=63",
+      "en": "2026 project 110 · Prof. Yongqiang Tu",
+      "ru": "Проект № 110 за 2026 год · Prof. Yongqiang Tu"
+    },
+    {
+      "name": "Protein Structure and Dynamics Using Artificial Intelligence and Ultrafast Spectroscopy",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=64",
+      "en": "2026 project 111 · Assoc. Prof. Bei Ding",
+      "ru": "Проект № 111 за 2026 год · Assoc. Prof. Bei Ding"
+    },
+    {
+      "name": "Biomimetic Total Synthesis of Ergot Alkaloids",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=64",
+      "en": "2026 project 112 · Assoc. Prof. Gang CHEN",
+      "ru": "Проект № 112 за 2026 год · Assoc. Prof. Gang CHEN"
+    },
+    {
+      "name": "High-Efficient Low-Platinum Catalysts for Hydrogen Fuel Cells",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=65",
+      "en": "2026 project 113 · Prof. XinHao Li",
+      "ru": "Проект № 113 за 2026 год · Prof. XinHao Li"
+    },
+    {
+      "name": "Microalgae and Ecosystem Sustainability",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=65",
+      "en": "2026 project 114 · Assoc. Prof. Ji Li",
+      "ru": "Проект № 114 за 2026 год · Assoc. Prof. Ji Li"
+    },
+    {
+      "name": "Interpreting and Understanding Dolphins and Other Marine Mammals in a Sea Park",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=66",
+      "en": "2026 project 115 · Assoc. Prof. Ji Li",
+      "ru": "Проект № 115 за 2026 год · Assoc. Prof. Ji Li"
+    },
+    {
+      "name": "Taxonomy and Identification of Polar Marine Benthos",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=66",
+      "en": "2026 project 116 · Assoc. Prof. Cong Zeng",
+      "ru": "Проект № 116 за 2026 год · Assoc. Prof. Cong Zeng"
+    },
+    {
+      "name": "Velocity change of Helheim Glacier from multi-source remote sensing data",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=67",
+      "en": "2026 project 117 · Assoc. Prof. Xianwei Wang",
+      "ru": "Проект № 117 за 2026 год · Assoc. Prof. Xianwei Wang"
+    },
+    {
+      "name": "Detection and Characterization of Microbial Life in the Deep Ocean Crust",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=67",
+      "en": "2026 project 118 · Prof. Fengping Wang",
+      "ru": "Проект № 118 за 2026 год · Prof. Fengping Wang"
+    },
+    {
+      "name": "Assessment of the Blue Carbon Potential in the Marine Ecosystem",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=68",
+      "en": "2026 project 119 · Asso. Prof. Yonghui Gao",
+      "ru": "Проект № 119 за 2026 год · Asso. Prof. Yonghui Gao"
+    },
+    {
+      "name": "Ocean Deoxygenation Over the Paleocene-Eocene Thermal Maximum: Evidence from Thallium Isotopes",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=68",
+      "en": "2026 project 120 · Assoc. Prof. Xinming Chen",
+      "ru": "Проект № 120 за 2026 год · Assoc. Prof. Xinming Chen"
+    },
+    {
+      "name": "Genetic Analysis of the Arabidopsis Hippo Homolog SIK1 and SIK1-interacting Partners",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=69",
+      "en": "2026 project 121 · Prof. Qingqiu Gong",
+      "ru": "Проект № 121 за 2026 год · Prof. Qingqiu Gong"
+    },
+    {
+      "name": "Assessment of Dopamine Neuron Number in the Mouse Models of Parkinson’s Disease",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=69",
+      "en": "2026 project 122 · Assoc. Prof. Ilya A. Vinnikov",
+      "ru": "Проект № 122 за 2026 год · Assoc. Prof. Ilya A. Vinnikov"
+    },
+    {
+      "name": "Production of Autophagy Regulating Peptides by Yeast",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=70",
+      "en": "2026 project 123 · Prof. Zhiping Xie",
+      "ru": "Проект № 123 за 2026 год · Prof. Zhiping Xie"
+    },
+    {
+      "name": "Molecular Mechanisms Controlling Inflorescence and Spikelet Development in Rice and Barley",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=70",
+      "en": "2026 project 124 · Prof. Wanqi Liang",
+      "ru": "Проект № 124 за 2026 год · Prof. Wanqi Liang"
+    },
+    {
+      "name": "Cloning and Functional Characterization of Rice Male Sterile Genes",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=71",
+      "en": "2026 project 125 · Prof. Wanqi Liang",
+      "ru": "Проект № 125 за 2026 год · Prof. Wanqi Liang"
+    },
+    {
+      "name": "Molecular Characterization of GMOs",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=71",
+      "en": "2026 project 126 · Prof. Litao Yang",
+      "ru": "Проект № 126 за 2026 год · Prof. Litao Yang"
+    },
+    {
+      "name": "Research of Genomics Analysis and Genetic Mechanism of Complex Diseases",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=72",
+      "en": "2026 project 127 · Prof. Yongyong Shi",
+      "ru": "Проект № 127 за 2026 год · Prof. Yongyong Shi"
+    },
+    {
+      "name": "Developmental Regulation Mechanism of Germline Stem Cells and Embryonic Stem Cells",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=72",
+      "en": "2026 project 128 · Prof. Ji Wu",
+      "ru": "Проект № 128 за 2026 год · Prof. Ji Wu"
+    },
+    {
+      "name": "The Role of Macrophage During the Very Early Stage of Tumor Progression",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=73",
+      "en": "2026 project 129 · Assoc. Prof. Donglei Sun",
+      "ru": "Проект № 129 за 2026 год · Assoc. Prof. Donglei Sun"
+    },
+    {
+      "name": "AI-Driven Cancer Biomarker Discovery and Neoantigen Immunotherapy",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=73",
+      "en": "2026 project 130 · Assoc. Prof. Yi Shi & Prof. Guang He",
+      "ru": "Проект № 130 за 2026 год · Assoc. Prof. Yi Shi & Prof. Guang He"
+    },
+    {
+      "name": "Investigating the Genetic and Molecular Mechanisms of Individualized Drug Therapy Using C. Elegans and Zebrafish Models",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=74",
+      "en": "2026 project 131 · Prof. Shengying Qin",
+      "ru": "Проект № 131 за 2026 год · Prof. Shengying Qin"
+    },
+    {
+      "name": "Particulate Coagulation Effect on Leaf Surfaces of the Typical Tree Species in Shanghai",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=74",
+      "en": "2026 project 132 · Prof. Shan Yin",
+      "ru": "Проект № 132 за 2026 год · Prof. Shan Yin"
+    },
+    {
+      "name": "Airborne Microbial Communities in Shanghai Neighborhoods: Responses to Garden Age and Urban-rural Gradient",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=75",
+      "en": "2026 project 133 · Assoc. Prof. Nan Hui",
+      "ru": "Проект № 133 за 2026 год · Assoc. Prof. Nan Hui"
+    },
+    {
+      "name": "Plant Synthetic Biology Techniques for Natural Products from Medical Plants",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=75",
+      "en": "2026 project 134 · Prof. Yuliang Wang/ Asso. Prof. Qifang Pan /Prof. Kexuan Tang",
+      "ru": "Проект № 134 за 2026 год · Prof. Yuliang Wang/ Asso. Prof. Qifang Pan /Prof. Kexuan Tang"
+    },
+    {
+      "name": "Viticulture and Enology",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=76",
+      "en": "2026 project 135 · Dr. Peining Fu",
+      "ru": "Проект № 135 за 2026 год · Dr. Peining Fu"
+    },
+    {
+      "name": "Functional Analysis of Proteins Interacting with the Key Factor of Light Signaling Pathway",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=76",
+      "en": "2026 project 136 · Assoc. Prof. Ruohe Yin",
+      "ru": "Проект № 136 за 2026 год · Assoc. Prof. Ruohe Yin"
+    },
+    {
+      "name": "Bacterial Effectors for Plant Immunity",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=77",
+      "en": "2026 project 137 · Prof. Gongyou Chen",
+      "ru": "Проект № 137 за 2026 год · Prof. Gongyou Chen"
+    },
+    {
+      "name": "Optimization of Germinated Conditions with Hydrogen Rich Water for Improving Nutritional Properties in Hulless Barley",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=77",
+      "en": "2026 project 138 · Prof. Zhongquan Sui",
+      "ru": "Проект № 138 за 2026 год · Prof. Zhongquan Sui"
+    },
+    {
+      "name": "The mechanism of microplastics increasing and reducing the absorption of cadmium by Solanum nigrum through \"soil-root-leaf\"",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=78",
+      "en": "2026 project 139 · Prof. Pei Zhou",
+      "ru": "Проект № 139 за 2026 год · Prof. Pei Zhou"
+    },
+    {
+      "name": "Comparative Study on Urban Agriculture among Global Cities: Based on Economic Framework and Typical Cases",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=78",
+      "en": "2026 project 140 · Assi. Prof. Zhengwei Cao",
+      "ru": "Проект № 140 за 2026 год · Assi. Prof. Zhengwei Cao"
+    },
+    {
+      "name": "Synthesis of Photocatalytic Materials and their Application in Pollutant Degradation",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=79",
+      "en": "2026 project 141 · Prof. Pei Zhou",
+      "ru": "Проект № 141 за 2026 год · Prof. Pei Zhou"
+    },
+    {
+      "name": "Mechanism of Synergistic Colonization and Stress Resistance Induction of Trichoderma and Azotobacter in the Wheat Rhizosphere",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=79",
+      "en": "2026 project 142 · Prof. Jie Chen",
+      "ru": "Проект № 142 за 2026 год · Prof. Jie Chen"
+    },
+    {
+      "name": "Development of Novel Active Packaging for Fruit and Vegetable Preservation",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=80",
+      "en": "2026 project 143 · Prof. Jin Yue",
+      "ru": "Проект № 143 за 2026 год · Prof. Jin Yue"
+    },
+    {
+      "name": "Practice and Training Base for Biopharmaceuticals",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=80",
+      "en": "2026 project 144 · Prof. Jianwei Zhu",
+      "ru": "Проект № 144 за 2026 год · Prof. Jianwei Zhu"
+    },
+    {
+      "name": "Practice and Training of Biotechnology and Antibody Medicine",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=81",
+      "en": "2026 project 145 · Assoc. Prof. Feng Qian",
+      "ru": "Проект № 145 за 2026 год · Assoc. Prof. Feng Qian"
+    },
+    {
+      "name": "Establishment of an Autism Model in Zebrafish and Evaluation of Drug Efficacy",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=81",
+      "en": "2026 project 146 · Assoc. Prof. Lili Jing",
+      "ru": "Проект № 146 за 2026 год · Assoc. Prof. Lili Jing"
+    },
+    {
+      "name": "Study on Screening Active Ingredients of Natural Drugs Using Caenorhabditis elegans",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=82",
+      "en": "2026 project 147 · Dr. Jing Xi",
+      "ru": "Проект № 147 за 2026 год · Dr. Jing Xi"
+    },
+    {
+      "name": "The Effect of Electrical Stimulation on Reward Learning with Nucleus Accumbens Intervention",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=82",
+      "en": "2026 project 148 · Prof. Tifei Yuan",
+      "ru": "Проект № 148 за 2026 год · Prof. Tifei Yuan"
+    },
+    {
+      "name": "Transcriptional and Epigenetic Mechanisms of Drug Addiction in Nucleus Accumbens",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=83",
+      "en": "2026 project 149 · Prof. Tifei Yuan",
+      "ru": "Проект № 149 за 2026 год · Prof. Tifei Yuan"
+    },
+    {
+      "name": "Screening of New Targets of Clinical Metabolites in Autoimmune and Inflammaging & Quality Control Improvement Program of Clinical Laboratory",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=83",
+      "en": "2026 project 150 · Prof. Huiming Sheng",
+      "ru": "Проект № 150 за 2026 год · Prof. Huiming Sheng"
+    },
+    {
+      "name": "Application of IL-38 in Precise Target Therapy of Colorectal Cancer based on Single Cell Analysis and Clinicopathological Study",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=84",
+      "en": "2026 project 151 · Prof. Yongchun Yu",
+      "ru": "Проект № 151 за 2026 год · Prof. Yongchun Yu"
+    },
+    {
+      "name": "Construction of Primary Cell Lineage and Human Transplanted Tumor Model of Tumor Tissue",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=84",
+      "en": "2026 project 152 · Prof. Liming Lu",
+      "ru": "Проект № 152 за 2026 год · Prof. Liming Lu"
+    },
+    {
+      "name": "Mapping New Causal Genes for Glomerulonephritis",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=85",
+      "en": "2026 project 153 · Prof. Jingyuan Xie",
+      "ru": "Проект № 153 за 2026 год · Prof. Jingyuan Xie"
+    },
+    {
+      "name": "Molecular Biology of Lymphoma and Targeted Therapies",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=85",
+      "en": "2026 project 154 · Prof. Weili Zhao",
+      "ru": "Проект № 154 за 2026 год · Prof. Weili Zhao"
+    },
+    {
+      "name": "Neuro-immune Crosstalk in Chronic Inflammatory Skin Diseases",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=86",
+      "en": "2026 project 155 · Prof. Honglin Wang",
+      "ru": "Проект № 155 за 2026 год · Prof. Honglin Wang"
+    },
+    {
+      "name": "Expression Pattern and Functional Study of a Novel Peptide Encoded by Pri-miR-31 on Clinical Sample and Murine Model of Psoriasis Pri-miR-31",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=86",
+      "en": "2026 project 156 · Prof. Honglin Wang",
+      "ru": "Проект № 156 за 2026 год · Prof. Honglin Wang"
+    },
+    {
+      "name": "Discovery and Preclinical Studies of Anti-Psoriasis Small Compounds",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=87",
+      "en": "2026 project 157 · Prof. Honglin Wang",
+      "ru": "Проект № 157 за 2026 год · Prof. Honglin Wang"
+    },
+    {
+      "name": "Developing New Glyco-Biomarkers for Immunotherapy Response in Lung Cancer",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=87",
+      "en": "2026 project 158 · Prof. Yan Zhang; Assoc. Prof. Xia Zou",
+      "ru": "Проект № 158 за 2026 год · Prof. Yan Zhang; Assoc. Prof. Xia Zou"
+    },
+    {
+      "name": "Rational Glycoengineering of Therapeutic Proteins",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=88",
+      "en": "2026 project 159 · Prof. Yan Zhang",
+      "ru": "Проект № 159 за 2026 год · Prof. Yan Zhang"
+    },
+    {
+      "name": "Construction of TCM Knowledge Graph",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=88",
+      "en": "2026 project 160 · Prof. Hui LU",
+      "ru": "Проект № 160 за 2026 год · Prof. Hui LU"
+    },
+    {
+      "name": "Fundamental and Applied Muon Physics",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=89",
+      "en": "2026 project 161 · Assoc. Prof. Kim Siang Khaw",
+      "ru": "Проект № 161 за 2026 год · Assoc. Prof. Kim Siang Khaw"
+    },
+    {
+      "name": "Fabrication and Characterization of Topological Quantum Devices",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=89",
+      "en": "2026 project 162 · Prof. Hong Ding",
+      "ru": "Проект № 162 за 2026 год · Prof. Hong Ding"
+    },
+    {
+      "name": "Detecting Long Period Exoplanets with Transit",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=90",
+      "en": "2026 project 163 · Asso. Prof. Fabo Feng",
+      "ru": "Проект № 163 за 2026 год · Asso. Prof. Fabo Feng"
+    },
+    {
+      "name": "Machine Learning Classification of Variable Stars",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=90",
+      "en": "2026 project 164 · Asso. Prof. Fabo Feng",
+      "ru": "Проект № 164 за 2026 год · Asso. Prof. Fabo Feng"
+    },
+    {
+      "name": "Automated Detection of Solar System Objects Using Machine Learning",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=91",
+      "en": "2026 project 165 · Asso. Prof. Fabo Feng",
+      "ru": "Проект № 165 за 2026 год · Asso. Prof. Fabo Feng"
+    },
+    {
+      "name": "Determination of Krypton Impurity in Xenon by Gas Spectroscopic Technique for PandaX",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=91",
+      "en": "2026 project 166 · Prof. Jianglai Liu",
+      "ru": "Проект № 166 за 2026 год · Prof. Jianglai Liu"
+    },
+    {
+      "name": "Optimization of Non-uniformity in Large Tapered LYSO Crystal Detector",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=92",
+      "en": "2026 project 167 · Prof. Jianglai Liu",
+      "ru": "Проект № 167 за 2026 год · Prof. Jianglai Liu"
+    },
+    {
+      "name": "Illuminating Beyond Standard Model New Phenomena via Higgs portal at LHC-ATLAS Experiment with AI on the Chip",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=92",
+      "en": "2026 project 168 · Prof. Shu Li",
+      "ru": "Проект № 168 за 2026 год · Prof. Shu Li"
+    },
+    {
+      "name": "Climate Adaption in Architecture and Urban Research",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=93",
+      "en": "2026 project 169 · Prof. Wenjun Ma",
+      "ru": "Проект № 169 за 2026 год · Prof. Wenjun Ma"
+    },
+    {
+      "name": "Correlating Local Spatial Variability of Urban Warming and Pollution to 2D/3D Landscape Metrics Research Field: Mesoscale Climate Simulation",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=93",
+      "en": "2026 project 170 · Prof. Shengquan Che",
+      "ru": "Проект № 170 за 2026 год · Prof. Shengquan Che"
+    },
+    {
+      "name": "Application of Energy Saving and Carbon Reduction Technology in Sewage Treatment Process Design and R&D of New Material",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=94",
+      "en": "2026 project 171 · Prof. Shengquan Che",
+      "ru": "Проект № 171 за 2026 год · Prof. Shengquan Che"
+    },
+    {
+      "name": "Nature-Based Solutions to Mitigate Urban Thermal Environment",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=94",
+      "en": "2026 project 172 · Dr. Junxiang LI/Caiyan WU",
+      "ru": "Проект № 172 за 2026 год · Dr. Junxiang LI/Caiyan WU"
+    },
+    {
+      "name": "Elderly Care Robot Development and Deployment",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=95",
+      "en": "2026 project 173 · Prof. Gang Zheng",
+      "ru": "Проект № 173 за 2026 год · Prof. Gang Zheng"
+    },
+    {
+      "name": "Numerical Solution of the Phonon Boltzmann Transport Equation: Algorithm Development and Optimization",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=95",
+      "en": "2026 project 174 · Prof. Bao Hua",
+      "ru": "Проект № 174 за 2026 год · Prof. Bao Hua"
+    },
+    {
+      "name": "Design of an High Voltage Integrated Batter Management Chip",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=96",
+      "en": "2026 project 175 · Asso. Prof. Xuyang Lu",
+      "ru": "Проект № 175 за 2026 год · Asso. Prof. Xuyang Lu"
+    },
+    {
+      "name": "Proactive Human-Robot Collaboration for Smart Manufacturing",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=96",
+      "en": "2026 project 176 · Asso. Prof. Youyi Bi",
+      "ru": "Проект № 176 за 2026 год · Asso. Prof. Youyi Bi"
+    },
+    {
+      "name": "Hardware/Software Codesign for TinyML Chips",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=97",
+      "en": "2026 project 177 · Asso. Prof. Xinfei Guo",
+      "ru": "Проект № 177 за 2026 год · Asso. Prof. Xinfei Guo"
+    },
+    {
+      "name": "Theoretical Algorithm, Simulation, and System Implementation of Terahertz Integrated Sensing and Communication",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=97",
+      "en": "2026 project 178 · Assoc. Prof. Chong Han",
+      "ru": "Проект № 178 за 2026 год · Assoc. Prof. Chong Han"
+    },
+    {
+      "name": "Logic Synthesis for Large-Scale Approximate Circuits and Its Application in Deep Neural Network Accelerators",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=98",
+      "en": "2026 project 179 · Assoc. Prof. Weikang Qian",
+      "ru": "Проект № 179 за 2026 год · Assoc. Prof. Weikang Qian"
+    },
+    {
+      "name": "Research on the Coordinated Control of SOFC/GT Hybrid System Based on Safety Margin",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=98",
+      "en": "2026 project 180 · Assoc. Prof. Xiaojing Lv",
+      "ru": "Проект № 180 за 2026 год · Assoc. Prof. Xiaojing Lv"
+    },
+    {
+      "name": "Preparation of Biodegradable Plastics from Waste Shells",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=99",
+      "en": "2026 project 181 · Assoc. Prof. Xi Chen",
+      "ru": "Проект № 181 за 2026 год · Assoc. Prof. Xi Chen"
+    },
+    {
+      "name": "Plasma-Assisted Catalytic Green Ammonia Production",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=99",
+      "en": "2026 project 182 · Assoc. Prof. Chong Cheng Tung",
+      "ru": "Проект № 182 за 2026 год · Assoc. Prof. Chong Cheng Tung"
+    },
+    {
+      "name": "WASTE TO ENERGY: Biological Systems Towards Energy and Environmental Sustainability",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=100",
+      "en": "2026 project 183 · Assoc. Prof. Jingxin Zhang",
+      "ru": "Проект № 183 за 2026 год · Assoc. Prof. Jingxin Zhang"
+    },
+    {
+      "name": "Implementing a Machine-Learning WSGG Radiation Model for Ammonia Combustion in CFD (OpenFOAM / Fluent)",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=100",
+      "en": "2026 project 184 · Associate Prof. Tao Ren",
+      "ru": "Проект № 184 за 2026 год · Associate Prof. Tao Ren"
+    },
+    {
+      "name": "Developing Key Materials for Redox Flow Batteries",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=101",
+      "en": "2026 project 185 · Prof. Ya Ji",
+      "ru": "Проект № 185 за 2026 год · Prof. Ya Ji"
+    },
+    {
+      "name": "Research on Geological Adsorption of H2 and CO2 using Al",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=101",
+      "en": "2026 project 186 · Prof. Lei Hou",
+      "ru": "Проект № 186 за 2026 год · Prof. Lei Hou"
+    },
+    {
+      "name": "Photocatalytic Water Splitting for Hydrogen Production",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=102",
+      "en": "2026 project 187 · Prof. Lin Yao",
+      "ru": "Проект № 187 за 2026 год · Prof. Lin Yao"
+    },
+    {
+      "name": "Turing Pattern Design for Efficient Evaporative Cooling",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=102",
+      "en": "2026 project 188 · Prof. Yaoxin Zhang",
+      "ru": "Проект № 188 за 2026 год · Prof. Yaoxin Zhang"
+    },
+    {
+      "name": "Building Energy Demand under Extreme Weather",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=103",
+      "en": "2026 project 189 · Dr Kai Wang",
+      "ru": "Проект № 189 за 2026 год · Dr Kai Wang"
+    },
+    {
+      "name": "Fuel Production from Waste Plastic Pyrolysis Assisted by Microwave and Non-Thermal Plasma",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=103",
+      "en": "2026 project 190 · Prof. Yuan Xue",
+      "ru": "Проект № 190 за 2026 год · Prof. Yuan Xue"
+    },
+    {
+      "name": "Development of Smart Wearable Devices",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=104",
+      "en": "2026 project 191 · Prof. Xue Dong",
+      "ru": "Проект № 191 за 2026 год · Prof. Xue Dong"
+    },
+    {
+      "name": "Microscale Simulation for Life Extension of Reactor Pressure Vessels",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=104",
+      "en": "2026 project 192 · Assoc. Prof. Liang Chen",
+      "ru": "Проект № 192 за 2026 год · Assoc. Prof. Liang Chen"
+    },
+    {
+      "name": "Machine Learning-Assisted Physical Field Reconstruction",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=105",
+      "en": "2026 project 193 · Assoc. Prof. Helin Gong",
+      "ru": "Проект № 193 за 2026 год · Assoc. Prof. Helin Gong"
+    },
+    {
+      "name": "Application of Simulated Data Assimilation Techniques in Small-Scale Models",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=105",
+      "en": "2026 project 194 · Assoc. Prof. Helin Gong",
+      "ru": "Проект № 194 за 2026 год · Assoc. Prof. Helin Gong"
+    },
+    {
+      "name": "Application of Digital Twin Technology in Simulated Nuclear Reactor Monitoring",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=106",
+      "en": "2026 project 195 · Assoc. Prof. Helin Gong",
+      "ru": "Проект № 195 за 2026 год · Assoc. Prof. Helin Gong"
+    },
+    {
+      "name": "Hydrogen Evolution of Electrolytic Water Based on Different Phase and Microstructures of MoS2",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=106",
+      "en": "2026 project 196 · Assoc. Prof. Junfang Cheng",
+      "ru": "Проект № 196 за 2026 год · Assoc. Prof. Junfang Cheng"
+    },
+    {
+      "name": "Preliminary Experimental Study on MEA of Proton Exchange Membrane Fuel Cell",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=107",
+      "en": "2026 project 197 · Assoc. Prof. Guanghua Wei",
+      "ru": "Проект № 197 за 2026 год · Assoc. Prof. Guanghua Wei"
+    },
+    {
+      "name": "Experimental Study on Gas Diffusion Layer of Proton Exchange Membrane Fuel Cell",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=107",
+      "en": "2026 project 198 · Assoc. Prof. Guanghua Wei",
+      "ru": "Проект № 198 за 2026 год · Assoc. Prof. Guanghua Wei"
+    },
+    {
+      "name": "Design and Optimization of Microchannel Structure for Heat Dissipation of High Heat Flow IGBT Chips",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=108",
+      "en": "2026 project 199 · Assoc. Prof. Chaoyang Zhang",
+      "ru": "Проект № 199 за 2026 год · Assoc. Prof. Chaoyang Zhang"
+    },
+    {
+      "name": "The development of Ni-based catalysts for Low-temperature Efficient Catalytic Hydrogen Generation from Ammonia Decomposition",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=108",
+      "en": "2026 project 200 · Assoc. Prof. Jia Yang",
+      "ru": "Проект № 200 за 2026 год · Assoc. Prof. Jia Yang"
+    },
+    {
+      "name": "Advanced Energy Catalysis for CO2 Reduction to Fuels and Chemicals",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=109",
+      "en": "2026 project 201 · Prof. Yuehui Li",
+      "ru": "Проект № 201 за 2026 год · Prof. Yuehui Li"
+    },
+    {
+      "name": "Novel Catalytic Systems for Selective Methane (CH4) Oxidation",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=109",
+      "en": "2026 project 202 · Prof. Yuehui Li",
+      "ru": "Проект № 202 за 2026 год · Prof. Yuehui Li"
+    },
+    {
+      "name": "Photo-/Electrocatalytic Carbon Dioxide Reduction",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=110",
+      "en": "2026 project 203 · Prof. Changzeng Yan",
+      "ru": "Проект № 203 за 2026 год · Prof. Changzeng Yan"
+    },
+    {
+      "name": "The Mechanisms of Depression and Memory Process",
+      "url": "https://global.sjtu.edu.cn/summer-program/images/2026%20SJTU%20SUMMER%20RESEARCH%20INTERNSHIP%20PROGRAM.pdf#page=110",
+      "en": "2026 project 204 · Prof. Weidong Li",
+      "ru": "Проект № 204 за 2026 год · Prof. Weidong Li"
     }
   ]
 }

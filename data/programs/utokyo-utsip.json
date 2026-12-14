@@ -150,5 +150,91 @@
   "researchSources": [
     2
   ],
-  "checked": "2026-12-11"
+  "checked": "2026-12-11",
+  "labs": [
+    {
+      "name": "Yuki Nagai Lab",
+      "url": "https://www.k.u-tokyo.ac.jp/materials/en/nagai/",
+      "en": "Faculty · Assoc. Prof. NAGAI Yuki",
+      "ru": "Преподаватели · Assoc. Prof. NAGAI Yuki"
+    },
+    {
+      "name": "Inomoto-Tanabe Laboratory",
+      "url": "https://www.k.u-tokyo.ac.jp/assets/files/UTSIP%202027%20Host%20Laboratory%20List.pdf#page=3",
+      "en": "Faculty · Prof. INOMOTO Michiaki Assoc. Prof. TANABE Hiroshi",
+      "ru": "Преподаватели · Prof. INOMOTO Michiaki Assoc. Prof. TANABE Hiroshi"
+    },
+    {
+      "name": "Sakai Takeharu Laboratory",
+      "url": "https://researchmap.jp/read0132931?lang=en",
+      "en": "Faculty · Prof. SAKAI Takeharu",
+      "ru": "Преподаватели · Prof. SAKAI Takeharu"
+    },
+    {
+      "name": "Ejiri-Tsuji Laboratory",
+      "url": "https://www.k.u-tokyo.ac.jp/assets/files/UTSIP%202027%20Host%20Laboratory%20List.pdf#page=4",
+      "en": "Faculty · Prof. EJIRI Akira",
+      "ru": "Преподаватели · Prof. EJIRI Akira"
+    },
+    {
+      "name": "Laboratory of Signal Transduction",
+      "url": "https://www.ib.k.u-tokyo.ac.jp/english/faculty/signal_transduction/",
+      "en": "Faculty · Prof. SUZUKI Kuninori",
+      "ru": "Преподаватели · Prof. SUZUKI Kuninori"
+    },
+    {
+      "name": "Molecular Recognition Laboratory",
+      "url": "https://www.ib.k.u-tokyo.ac.jp/english/faculty/molecular_recognition/nagata_shinji/",
+      "en": "Faculty · Prof. NAGATA Shinji",
+      "ru": "Преподаватели · Prof. NAGATA Shinji"
+    },
+    {
+      "name": "Frith Laboratory",
+      "url": "https://www.cbms.k.u-tokyo.ac.jp/english/lab/frith.html",
+      "en": "Faculty · Prof. FRITH Martin",
+      "ru": "Преподаватели · Prof. FRITH Martin"
+    },
+    {
+      "name": "Hirabayashi Laboratory",
+      "url": "https://www.orca.k.u-tokyo.ac.jp/HirabayashiLab/en/",
+      "en": "Faculty · Assoc. Prof. HIRABAYASHI Shinichiro",
+      "ru": "Преподаватели · Assoc. Prof. HIRABAYASHI Shinichiro"
+    },
+    {
+      "name": "Akizuki Laboratory",
+      "url": "https://envsys.k.u-tokyo.ac.jp/en/labs/index.html#lab08",
+      "en": "Faculty · Assoc. Prof. AKIZUKI Makoto",
+      "ru": "Преподаватели · Assoc. Prof. AKIZUKI Makoto"
+    },
+    {
+      "name": "Iyoki Laboratory",
+      "url": "https://envsys.k.u-tokyo.ac.jp/en/labs/index.html#lab13",
+      "en": "Faculty · Assoc. Prof. IYOKI Kenta",
+      "ru": "Преподаватели · Assoc. Prof. IYOKI Kenta"
+    },
+    {
+      "name": "Kotani Laboratory",
+      "url": "https://neuron.t.u-tokyo.ac.jp/?lang=en",
+      "en": "Faculty · Prof. KOTANI Kiyoshi",
+      "ru": "Преподаватели · Prof. KOTANI Kiyoshi"
+    },
+    {
+      "name": "Simulation of Complex Systems Laboratory",
+      "url": "https://www.k.u-tokyo.ac.jp/assets/files/UTSIP%202027%20Host%20Laboratory%20List.pdf#page=9",
+      "en": "Faculty · Prof. CHEN Yu",
+      "ru": "Преподаватели · Prof. CHEN Yu"
+    },
+    {
+      "name": "Laboratory for Intelligent Systems Design",
+      "url": "https://is.edu.k.u-tokyo.ac.jp/",
+      "en": "Faculty · Prof. HIEKATA Kazuo Lect. NAKASHIMA Takuya",
+      "ru": "Преподаватели · Prof. HIEKATA Kazuo Lect. NAKASHIMA Takuya"
+    },
+    {
+      "name": "Laboratory of Ecosystem conservation and management",
+      "url": "https://www.nao-takashina.net/",
+      "en": "Faculty · Assoc. Prof. TAKASHINA Nao",
+      "ru": "Преподаватели · Assoc. Prof. TAKASHINA Nao"
+    }
+  ]
 }

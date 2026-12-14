@@ -119,5 +119,139 @@
   ],
   "researchSources": [
     2
+  ],
+  "labs": [
+    {
+      "name": "Yoshiki ARAKAWA",
+      "url": "https://neurosur.kuhp.kyoto-u.ac.jp/en/",
+      "en": "Neurosurgery",
+      "ru": "Нейрохирургия"
+    },
+    {
+      "name": "Yasuyuki FUJITA (Makoto HAYASHI)",
+      "url": "https://mthayashilab.med.kyoto-u.ac.jp/",
+      "en": "Telomeres and tumor development",
+      "ru": "Теломеры и развитие опухолей"
+    },
+    {
+      "name": "Koh ONO",
+      "url": "https://cardio.kuhp.kyoto-u.ac.jp/res-group/gr_metabolic/",
+      "en": "Non-coding RNA and heart failure",
+      "ru": "Некодирующие РНК и сердечная недостаточность"
+    },
+    {
+      "name": "Hiroshi NAKA",
+      "url": "https://www.nakaresearchgroup.com/",
+      "en": "Organic chemistry and catalysis",
+      "ru": "Органическая химия и катализ"
+    },
+    {
+      "name": "Martin ROBERT",
+      "url": "https://sites.google.com/kyoto-u.ac.jp/msb/home",
+      "en": "Bacterial biofilms",
+      "ru": "Бактериальные биоплёнки"
+    },
+    {
+      "name": "Ryu ABE",
+      "url": "https://www.ehcc.kyoto-u.ac.jp/eh41/home/abe/en/",
+      "en": "Artificial photosynthesis",
+      "ru": "Искусственный фотосинтез"
+    },
+    {
+      "name": "Hirofumi SATO",
+      "url": "https://www.riron.moleng.kyoto-u.ac.jp/index_en.html",
+      "en": "Computational chemistry",
+      "ru": "Вычислительная химия"
+    },
+    {
+      "name": "Tomonori TAMURA",
+      "url": "https://bioorgchem-lab.sbchem.kyoto-u.ac.jp/",
+      "en": "Chemical biology",
+      "ru": "Химическая биология"
+    },
+    {
+      "name": "Peter CARLTON",
+      "url": "https://www.carltonlab.org/",
+      "en": "Chromosomes in meiosis",
+      "ru": "Хромосомы в мейозе"
+    },
+    {
+      "name": "Toshie KAI",
+      "url": "https://germline-biology.lif.kyoto-u.ac.jp/en/",
+      "en": "Genome protection and small RNA",
+      "ru": "Защита генома и малые РНК"
+    },
+    {
+      "name": "Takaaki YASUHARA",
+      "url": "https://www.rbc.kyoto-u.ac.jp/genome_stress/en/",
+      "en": "Cellular stress and genomic instability",
+      "ru": "Клеточный стресс и нестабильность генома"
+    },
+    {
+      "name": "Kei SAITO",
+      "url": "https://www1.saitolab.gsais.kyoto-u.ac.jp/",
+      "en": "Green polymer chemistry",
+      "ru": "Экологичная химия полимеров"
+    },
+    {
+      "name": "Eiji NAKATA",
+      "url": "https://boc.iae.kyoto-u.ac.jp/index-EN.html",
+      "en": "Biomolecular organization",
+      "ru": "Организация биомолекул"
+    },
+    {
+      "name": "Cantas ALEV",
+      "url": "https://ashbi.kyoto-u.ac.jp/lab-sites/alev/en/",
+      "en": "Embryonic development in vitro",
+      "ru": "Эмбриональное развитие in vitro"
+    },
+    {
+      "name": "Ken-ichi AMEMORI",
+      "url": "https://ashbi.kyoto-u.ac.jp/lab-sites/amemori/en/",
+      "en": "Neuroscience",
+      "ru": "Нейронауки"
+    },
+    {
+      "name": "Daishi FUJITA",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1428/",
+      "en": "Molecular self-assembly",
+      "ru": "Молекулярная самосборка"
+    },
+    {
+      "name": "Aiko FUKAZAWA",
+      "url": "https://fukazawa.icems.kyoto-u.ac.jp/",
+      "en": "Molecular design",
+      "ru": "Молекулярный дизайн"
+    },
+    {
+      "name": "Shuhei FURUKAWA",
+      "url": "https://furukawa.icems.kyoto-u.ac.jp/",
+      "en": "Porous materials",
+      "ru": "Пористые материалы"
+    },
+    {
+      "name": "Tomoko INOSE",
+      "url": "https://theinosegroup.wordpress.com/",
+      "en": "Photoresponsive nanomaterials",
+      "ru": "Светочувствительные наноматериалы"
+    },
+    {
+      "name": "Ganesh Pandian NAMASIVAYAM",
+      "url": "https://namasivayam.icems.kyoto-u.ac.jp/",
+      "en": "Epigenetics and immunotherapy",
+      "ru": "Эпигенетика и иммунотерапия"
+    },
+    {
+      "name": "Easan SIVANIAH",
+      "url": "https://pureosity.org/en/",
+      "en": "Biomimetic devices",
+      "ru": "Биомиметические устройства"
+    },
+    {
+      "name": "Jun SUZUKI",
+      "url": "https://www.suzuki.icems.kyoto-u.ac.jp/en/",
+      "en": "Cancer cells and cell death",
+      "ru": "Опухолевые клетки и клеточная гибель"
+    }
   ]
 }

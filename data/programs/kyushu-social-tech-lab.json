@@ -67,5 +67,13 @@
       "url": "https://app.socialtech.ait.kyushu-u.ac.jp/opportunities/internship",
       "label": "Официальная страница набора"
     }
+  ],
+  "labs": [
+    {
+      "name": "Social Tech Lab",
+      "url": "https://app.socialtech.ait.kyushu-u.ac.jp/opportunities/internship",
+      "en": "Kyushu University",
+      "ru": "Kyushu University"
+    }
   ]
 }

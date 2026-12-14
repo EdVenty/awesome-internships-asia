@@ -70,5 +70,13 @@
   "deadline": "2026-11-07",
   "time": "23:59",
   "zone": "KST (UTC+9)",
-  "fundingLabel": "Оплата зависит от страны вуза"
+  "fundingLabel": "Оплата зависит от страны вуза",
+  "labs": [
+    {
+      "name": "Visual AI Group",
+      "url": "https://visualai.kaist.ac.kr/internship/",
+      "en": "KAIST",
+      "ru": "KAIST"
+    }
+  ]
 }

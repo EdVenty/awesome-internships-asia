@@ -36,7 +36,7 @@ export function statusOf(program, now) {
   return program.status || (program.deadline ? 'open' : 'pending');
 }
 
-const normalize = value => value.toLowerCase().replaceAll('ё', 'е');
+export const normalize = value => value.toLowerCase().replaceAll('ё', 'е');
 
 export function filterPrograms(programs, filters, favorites, locale, now) {
   const words = normalize(filters.q.trim()).split(/\s+/).filter(Boolean);
@@ -44,6 +44,7 @@ export function filterPrograms(programs, filters, favorites, locale, now) {
     const search = normalize([
       program.title, program.org, program.city, messages[locale].regions[program.region],
       program.description, program.audienceLabel, program.eligibility, program.research,
+      ...(program.labs || []).flatMap(lab => [lab.name, lab.en, lab.ru]),
       ...program.tags, ...program.tags.map(tag => topicName(locale, tag)), ...(program.keywords || []),
     ].join(' '));
     const days = (cutoff(program) - now) / 86400000;

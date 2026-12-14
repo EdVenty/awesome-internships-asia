@@ -146,5 +146,37 @@
   "researchSources": [
     2,
     3
+  ],
+  "labs": [
+    {
+      "name": "Macromolecular Precise Science",
+      "url": "https://www.chem.sci.osaka-u.ac.jp/lab/hashidzume/index_eng.html",
+      "en": "Department of Macromolecular Science",
+      "ru": "Кафедра науки о макромолекулах"
+    },
+    {
+      "name": "Synthetic Polymer Chemistry",
+      "url": "https://www.chem.sci.osaka-u.ac.jp/lab/terashima/e_index.html",
+      "en": "Department of Macromolecular Science",
+      "ru": "Кафедра науки о макромолекулах"
+    },
+    {
+      "name": "Polymer Physical Chemistry",
+      "url": "https://www.chem.sci.osaka-u.ac.jp/lab/matsumiya/index_e.html",
+      "en": "Department of Macromolecular Science",
+      "ru": "Кафедра науки о макромолекулах"
+    },
+    {
+      "name": "Macromolecular Solutions",
+      "url": "https://www.chem.sci.osaka-u.ac.jp/lab/terao/",
+      "en": "Department of Macromolecular Science",
+      "ru": "Кафедра науки о макромолекулах"
+    },
+    {
+      "name": "CryoEM Structural Biology",
+      "url": "https://www.chem.sci.osaka-u.ac.jp/graduate/mms/en/lab/index.html#008",
+      "en": "Department of Macromolecular Science",
+      "ru": "Кафедра науки о макромолекулах"
+    }
   ]
 }

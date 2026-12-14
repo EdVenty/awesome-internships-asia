@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { defaultFilters, deadlineDate, filterPrograms, filtersFrom, formatDate, fundingSummary, checkedSteps, statusOf } from '../lib/catalog.js';
+import { normalize, defaultFilters, deadlineDate, filterPrograms, filtersFrom, formatDate, fundingSummary, checkedSteps, statusOf } from '../lib/catalog.js';
 import { flags, messages, topicName } from '../lib/i18n.js';
 import { editProgramUrl, newProgramUrl } from '../lib/repository.js';
 
@@ -71,6 +71,41 @@ function DetailSection({ title, children }) {
   return <section className="detail-section"><h3>{title}</h3><p>{children}</p></section>;
 }
 
+const labPageSize = 8;
+
+function LabDirectory({ labs, locale, t }) {
+  const [query, setQuery] = useState('');
+  const [limit, setLimit] = useState(labPageSize);
+  const words = normalize(query.trim()).split(/\s+/).filter(Boolean);
+  const matches = labs.filter(lab => {
+    const text = normalize([lab.name, lab.en, lab.ru].join(' '));
+    return words.every(word => text.includes(word));
+  });
+
+  return <>
+    <h4 className="research-links-title">{t.labDirectory} · <span role="status">
+      {query && matches.length + ' / '}{labs.length}
+    </span></h4>
+    {labs.length > labPageSize && <input className="lab-search" type="search"
+      aria-label={t.labSearch} placeholder={t.labSearch} value={query}
+      onChange={event => {
+        setQuery(event.target.value);
+        setLimit(labPageSize);
+      }} />}
+    <ul className="research-cards">
+      {matches.slice(0, limit).map(lab => <li className="research-card" key={lab.name}>
+        <h4>{lab.url
+          ? <a href={lab.url} target="_blank" rel="noopener noreferrer">{lab.name}</a>
+          : lab.name}</h4>
+        <p>{lab[locale]}</p>
+      </li>)}
+    </ul>
+    {!matches.length && <p>{t.noLabs}</p>}
+    {matches.length > limit && <button className="secondary" type="button"
+      onClick={() => setLimit(limit + labPageSize)}>{t.moreLabs}</button>}
+  </>;
+}
+
 function ResearchSection({ program, locale, t }) {
   const { research, labs = [], researchSources = [], sources } = program;
   if (!research && !labs.length && !researchSources.length) return null;
@@ -78,14 +113,7 @@ function ResearchSection({ program, locale, t }) {
   return <section className="detail-section">
     <h3>{t.research}</h3>
     {research && <p>{research}</p>}
-    {labs.length > 0 && <ul className="research-cards">
-      {labs.map(lab => <li className="research-card" key={lab.name}>
-        <h4>{lab.url
-          ? <a href={lab.url} target="_blank" rel="noopener noreferrer">{lab.name}</a>
-          : lab.name}</h4>
-        <p>{lab[locale]}</p>
-      </li>)}
-    </ul>}
+    {labs.length > 0 && <LabDirectory labs={labs} locale={locale} t={t} />}
     {researchSources.length > 0 && <>
       <h4 className="research-links-title">{t.researchLinks}</h4>
       <ul className="research-cards">

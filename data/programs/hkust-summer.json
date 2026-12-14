@@ -134,5 +134,805 @@
   ],
   "researchSources": [
     2
+  ],
+  "labs": [
+    {
+      "name": "Analyzing Strain Propagation in Ab Initio Molecular Dynamics Trajectories",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kelvin-anggara/",
+      "en": "Project supervisor · Prof Kelvin ANGGARA",
+      "ru": "Руководитель проекта · Prof Kelvin ANGGARA"
+    },
+    {
+      "name": "Atomic-Scale Analysis of 2D Material Dynamics",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kelvin-anggara/",
+      "en": "Project supervisor · Prof Kelvin ANGGARA",
+      "ru": "Руководитель проекта · Prof Kelvin ANGGARA"
+    },
+    {
+      "name": "Autonomous Electrochemical Experimentation for Accelerated Materials Discovery",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/weilai-yu/",
+      "en": "Project supervisor · Prof Weilai YU",
+      "ru": "Руководитель проекта · Prof Weilai YU"
+    },
+    {
+      "name": "Design, synthesis, and evaluation of small molecules as JAK inhibitors",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rongbiao-tong/",
+      "en": "Project supervisor · Prof Rongbiao TONG",
+      "ru": "Руководитель проекта · Prof Rongbiao TONG"
+    },
+    {
+      "name": "Programmable Electrochemical Interphases for Next-Generation Rechargeable Batteries",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/weilai-yu/",
+      "en": "Project supervisor · Prof Weilai YU",
+      "ru": "Руководитель проекта · Prof Weilai YU"
+    },
+    {
+      "name": "Solving STM images of single biomolecules on surface",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kelvin-anggara/",
+      "en": "Project supervisor · Prof Kelvin ANGGARA",
+      "ru": "Руководитель проекта · Prof Kelvin ANGGARA"
+    },
+    {
+      "name": "Ultrafast spectroscopic study of aggregation-induced emission (AIE) materials",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tengteng-chen/",
+      "en": "Project supervisor · Prof Tengteng CHEN",
+      "ru": "Руководитель проекта · Prof Tengteng CHEN"
+    },
+    {
+      "name": "Building Magnetic Tweezers",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Cell surface receptor interactome related to forgetting",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yukinori-hirano/",
+      "en": "Project supervisor · Prof Yukinori HIRANO",
+      "ru": "Руководитель проекта · Prof Yukinori HIRANO"
+    },
+    {
+      "name": "Clearing nanoplastic pollutants in lung cells using traditional Chinese medicine",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Cryo-EM Study of Membrane Proteins",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/shangyu-dang/",
+      "en": "Project supervisor · Prof Shangyu DANG",
+      "ru": "Руководитель проекта · Prof Shangyu DANG"
+    },
+    {
+      "name": "Developing AI programs to measure the morphology of cancer cells",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Functions of Mitochondria in Huntington's Disease Mouse Model",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Investigating synaptic transmission in Alzheimer's disease",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Investigating the dynamics of single lipid droplets in living cells",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Investigating the effects of nanoplastics on neurotransmission",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Measuring Ca2+ in mitochondria-associated endoplasmic reticulum membrane (MAM) in brain disorders",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Methodology development of sample preparation for cryo-EM studies",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/shangyu-dang/",
+      "en": "Project supervisor · Prof Shangyu DANG",
+      "ru": "Руководитель проекта · Prof Shangyu DANG"
+    },
+    {
+      "name": "Molecular links between systemic metabolism and tumor growth control",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yan-yan-2/",
+      "en": "Project supervisor · Prof Yan YAN",
+      "ru": "Руководитель проекта · Prof Yan YAN"
+    },
+    {
+      "name": "Real-time imaging of single motor proteins",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/hyo-keun-park/",
+      "en": "Project supervisor · Prof Hyo Keun PARK",
+      "ru": "Руководитель проекта · Prof Hyo Keun PARK"
+    },
+    {
+      "name": "Super-resolution fluorescence microscopy",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhen-liu/",
+      "en": "Project supervisor · Prof Zhen LIU",
+      "ru": "Руководитель проекта · Prof Zhen LIU"
+    },
+    {
+      "name": "Chaotic mixing",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/julian-mak/",
+      "en": "Project supervisor · Prof Julian MAK",
+      "ru": "Руководитель проекта · Prof Julian MAK"
+    },
+    {
+      "name": "Generative Models For Solving Differential Equations and Applications",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yang-xiang/",
+      "en": "Project supervisor · Prof Yang XIANG",
+      "ru": "Руководитель проекта · Prof Yang XIANG"
+    },
+    {
+      "name": "Hamiltonian fluid mechanics",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/julian-mak/",
+      "en": "Project supervisor · Prof Julian MAK",
+      "ru": "Руководитель проекта · Prof Julian MAK"
+    },
+    {
+      "name": "Metaverse and AI in Education - Multidisciplinary approach",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/ka-yee-wong/",
+      "en": "Project supervisor · Prof Ka Yee WONG",
+      "ru": "Руководитель проекта · Prof Ka Yee WONG"
+    },
+    {
+      "name": "PT symmetry in classical and quantum mechanics",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/julian-mak/",
+      "en": "Project supervisor · Prof Julian MAK",
+      "ru": "Руководитель проекта · Prof Julian MAK"
+    },
+    {
+      "name": "High-quality two-dimensional heterostructural device: from materials synthesis to device fabrication",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/shiming-lei/",
+      "en": "Project supervisor · Prof Shiming LEI",
+      "ru": "Руководитель проекта · Prof Shiming LEI"
+    },
+    {
+      "name": "Advanced Catalysts for Water Splitting and Hydrogen Production",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/minhua-shao/",
+      "en": "Project supervisor · Prof Minhua SHAO",
+      "ru": "Руководитель проекта · Prof Minhua SHAO"
+    },
+    {
+      "name": "An Electrically Safe Ultrathin Boron Carbon Nitride Heat Spreading Platform",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhengtang-luo/",
+      "en": "Project supervisor · Prof Zhengtang LUO",
+      "ru": "Руководитель проекта · Prof Zhengtang LUO"
+    },
+    {
+      "name": "Anode materials for lithium ion batteries",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/minhua-shao/",
+      "en": "Project supervisor · Prof Minhua SHAO",
+      "ru": "Руководитель проекта · Prof Minhua SHAO"
+    },
+    {
+      "name": "Converting campus food waste to organic fertilizer",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/marshal-yuanshuai-liu/",
+      "en": "Project supervisor · Prof Marshal Yuanshuai LIU",
+      "ru": "Руководитель проекта · Prof Marshal Yuanshuai LIU"
+    },
+    {
+      "name": "Design and Development of functional food",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/marshal-yuanshuai-liu/",
+      "en": "Project supervisor · Prof Marshal Yuanshuai LIU",
+      "ru": "Руководитель проекта · Prof Marshal Yuanshuai LIU"
+    },
+    {
+      "name": "Design and Synthesis of Novel Cathode Material for Lithium Sulfur Batteries (LSB)",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhengtang-luo/",
+      "en": "Project supervisor · Prof Zhengtang LUO",
+      "ru": "Руководитель проекта · Prof Zhengtang LUO"
+    },
+    {
+      "name": "Develop an AI-assisted image analysis model for food waste composting",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/marshal-yuanshuai-liu/",
+      "en": "Project supervisor · Prof Marshal Yuanshuai LIU",
+      "ru": "Руководитель проекта · Prof Marshal Yuanshuai LIU"
+    },
+    {
+      "name": "Development of food 3D printing with the support of AI",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/marshal-yuanshuai-liu/",
+      "en": "Project supervisor · Prof Marshal Yuanshuai LIU",
+      "ru": "Руководитель проекта · Prof Marshal Yuanshuai LIU"
+    },
+    {
+      "name": "Development of Healthy Snacks from Upcycled Spent Coffee Grounds",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/marshal-yuanshuai-liu/",
+      "en": "Project supervisor · Prof Marshal Yuanshuai LIU",
+      "ru": "Руководитель проекта · Prof Marshal Yuanshuai LIU"
+    },
+    {
+      "name": "Engieerning synthetic mRNA as molecular sensor for living cells",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/becki-yi-kuang/",
+      "en": "Project supervisor · Prof Becki Yi KUANG",
+      "ru": "Руководитель проекта · Prof Becki Yi KUANG"
+    },
+    {
+      "name": "Engineering of next generation mRNA vaccine construct",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/becki-yi-kuang/",
+      "en": "Project supervisor · Prof Becki Yi KUANG",
+      "ru": "Руководитель проекта · Prof Becki Yi KUANG"
+    },
+    {
+      "name": "Making Disposal Cups from Upcycled Spent Coffee Grounds",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/marshal-yuanshuai-liu/",
+      "en": "Project supervisor · Prof Marshal Yuanshuai LIU",
+      "ru": "Руководитель проекта · Prof Marshal Yuanshuai LIU"
+    },
+    {
+      "name": "Organic molecules for hydrogen storage",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/minhua-shao/",
+      "en": "Project supervisor · Prof Minhua SHAO",
+      "ru": "Руководитель проекта · Prof Minhua SHAO"
+    },
+    {
+      "name": "Production Large Area Uniform Single-Crystal Graphene Films",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhengtang-luo/",
+      "en": "Project supervisor · Prof Zhengtang LUO",
+      "ru": "Руководитель проекта · Prof Zhengtang LUO"
+    },
+    {
+      "name": "Spatially controlled p-n doping of MoS2 through direct defect writing",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhengtang-luo/",
+      "en": "Project supervisor · Prof Zhengtang LUO",
+      "ru": "Руководитель проекта · Prof Zhengtang LUO"
+    },
+    {
+      "name": "Synergistic Anti-Glioblastoma Therapy via EGFRvIII-CAR-T Cells Combined with Pembrolizumab and Metformin",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhengtang-luo/",
+      "en": "Project supervisor · Prof Zhengtang LUO",
+      "ru": "Руководитель проекта · Prof Zhengtang LUO"
+    },
+    {
+      "name": "Advanced Quantum Rod LEDs",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/abhishek-kumar-srivastava/",
+      "en": "Project supervisor · Prof Abhishek Kumar SRIVASTAVA",
+      "ru": "Руководитель проекта · Prof Abhishek Kumar SRIVASTAVA"
+    },
+    {
+      "name": "AI-based Drowning Detection Using Surveillance Video Camera",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/weichuan-yu/",
+      "en": "Project supervisor · Prof Weichuan YU",
+      "ru": "Руководитель проекта · Prof Weichuan YU"
+    },
+    {
+      "name": "Antenna Coupling and Nonlinear Distortion in 6G MIMO Transmitters",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/ahmed-ben-ayed/",
+      "en": "Project supervisor · Prof Ahmed BEN AYED",
+      "ru": "Руководитель проекта · Prof Ahmed BEN AYED"
+    },
+    {
+      "name": "Phase modulator using ferroelectric liquid crystals",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/abhishek-kumar-srivastava/",
+      "en": "Project supervisor · Prof Abhishek Kumar SRIVASTAVA",
+      "ru": "Руководитель проекта · Prof Abhishek Kumar SRIVASTAVA"
+    },
+    {
+      "name": "Quantum interference with photon pairs generated from a nonlinear crystal",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/andrew-wing-on-poon/",
+      "en": "Project supervisor · Prof Andrew Wing On POON",
+      "ru": "Руководитель проекта · Prof Andrew Wing On POON"
+    },
+    {
+      "name": "Quantum rod enhancement films for the modern displays",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/abhishek-kumar-srivastava/",
+      "en": "Project supervisor · Prof Abhishek Kumar SRIVASTAVA",
+      "ru": "Руководитель проекта · Prof Abhishek Kumar SRIVASTAVA"
+    },
+    {
+      "name": "Quantum Rod LEDs",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/abhishek-kumar-srivastava/",
+      "en": "Project supervisor · Prof Abhishek Kumar SRIVASTAVA",
+      "ru": "Руководитель проекта · Prof Abhishek Kumar SRIVASTAVA"
+    },
+    {
+      "name": "Silicon photonic switch components on a chip",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/andrew-wing-on-poon/",
+      "en": "Project supervisor · Prof Andrew Wing On POON",
+      "ru": "Руководитель проекта · Prof Andrew Wing On POON"
+    },
+    {
+      "name": "Ultra-low latency network transport for Real-Time Video Streaming",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zili-meng/",
+      "en": "Project supervisor · Prof Zili MENG",
+      "ru": "Руководитель проекта · Prof Zili MENG"
+    },
+    {
+      "name": "Ultra-low-latency computer network transport system for virtual reality",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zili-meng/",
+      "en": "Project supervisor · Prof Zili MENG",
+      "ru": "Руководитель проекта · Prof Zili MENG"
+    },
+    {
+      "name": "AI + Healthcare: Research and Development of Intelligent Systems for Medical Diagnosis and Applications",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/gary-shueng-han-chan/",
+      "en": "Project supervisor · Prof Gary Shueng Han CHAN",
+      "ru": "Руководитель проекта · Prof Gary Shueng Han CHAN"
+    },
+    {
+      "name": "AI meets Big Data: User Analytics and Personalized Recommendation Based on Location Data",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/gary-shueng-han-chan/",
+      "en": "Project supervisor · Prof Gary Shueng Han CHAN",
+      "ru": "Руководитель проекта · Prof Gary Shueng Han CHAN"
+    },
+    {
+      "name": "Assess User Experience to Design Effective Visual Representation and Interaction in Virtual Reality",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/xiaojuan-ma/",
+      "en": "Project supervisor · Prof Xiaojuan MA",
+      "ru": "Руководитель проекта · Prof Xiaojuan MA"
+    },
+    {
+      "name": "Efficient Queries over Database",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/raymond-chi-wing-wong/",
+      "en": "Project supervisor · Prof Raymond Chi Wing WONG",
+      "ru": "Руководитель проекта · Prof Raymond Chi Wing WONG"
+    },
+    {
+      "name": "Evolving Online Communities: Challenges and AI-Driven Collaborative Solutions",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/xiaojuan-ma/",
+      "en": "Project supervisor · Prof Xiaojuan MA",
+      "ru": "Руководитель проекта · Prof Xiaojuan MA"
+    },
+    {
+      "name": "Exploring Synergy Between Humans and Robots via Interaction Design and Implementation",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/xiaojuan-ma/",
+      "en": "Project supervisor · Prof Xiaojuan MA",
+      "ru": "Руководитель проекта · Prof Xiaojuan MA"
+    },
+    {
+      "name": "Flow Matching and Its Applications",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/long-chen/",
+      "en": "Project supervisor · Prof Long CHEN",
+      "ru": "Руководитель проекта · Prof Long CHEN"
+    },
+    {
+      "name": "Indoor Localization and Mobile Computing",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/gary-shueng-han-chan/",
+      "en": "Project supervisor · Prof Gary Shueng Han CHAN",
+      "ru": "Руководитель проекта · Prof Gary Shueng Han CHAN"
+    },
+    {
+      "name": "Interaction Design for Human-AI Collaboration",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/xiaojuan-ma/",
+      "en": "Project supervisor · Prof Xiaojuan MA",
+      "ru": "Руководитель проекта · Prof Xiaojuan MA"
+    },
+    {
+      "name": "Knowledge Discovery over Database",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/raymond-chi-wing-wong/",
+      "en": "Project supervisor · Prof Raymond Chi Wing WONG",
+      "ru": "Руководитель проекта · Prof Raymond Chi Wing WONG"
+    },
+    {
+      "name": "Video Analytics and IoT People/Asset Sensing for Smart City Applications",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/gary-shueng-han-chan/",
+      "en": "Project supervisor · Prof Gary Shueng Han CHAN",
+      "ru": "Руководитель проекта · Prof Gary Shueng Han CHAN"
+    },
+    {
+      "name": "AI-Copilot–Enhanced Design of CMOS-MEMS Thermal Flow Sensors for Smart Energy-efficient Buildings",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yi-kuen-lee/",
+      "en": "Project supervisor · Prof Yi-Kuen LEE",
+      "ru": "Руководитель проекта · Prof Yi-Kuen LEE"
+    },
+    {
+      "name": "Design and Build multifunctional Bioprinter",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yanglong-lu/",
+      "en": "Project supervisor · Prof Yanglong LU",
+      "ru": "Руководитель проекта · Prof Yanglong LU"
+    },
+    {
+      "name": "Design and Fabrication of a Microfluidic CTC Chip for Cancer Diagnostics",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yi-kuen-lee/",
+      "en": "Project supervisor · Prof Yi-Kuen LEE",
+      "ru": "Руководитель проекта · Prof Yi-Kuen LEE"
+    },
+    {
+      "name": "Developing a Machine Learning-Based High-Throughput Adaptive Photothermal Method for Heat Transfer Characterization Using a Digital Micromirror Device or Laser Scanning",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/qiye-zheng/",
+      "en": "Project supervisor · Prof Qiye ZHENG",
+      "ru": "Руководитель проекта · Prof Qiye ZHENG"
+    },
+    {
+      "name": "Development and Optimization of Mechanical Thermal Metadevices for Advanced Energy Applications",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/qiye-zheng/",
+      "en": "Project supervisor · Prof Qiye ZHENG",
+      "ru": "Руководитель проекта · Prof Qiye ZHENG"
+    },
+    {
+      "name": "Development of MEMS Mirrors for low-cost Lidar used for next-generation self-driving cars",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yi-kuen-lee/",
+      "en": "Project supervisor · Prof Yi-Kuen LEE",
+      "ru": "Руководитель проекта · Prof Yi-Kuen LEE"
+    },
+    {
+      "name": "Generative AI in design and manufacturing",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yanglong-lu/",
+      "en": "Project supervisor · Prof Yanglong LU",
+      "ru": "Руководитель проекта · Prof Yanglong LU"
+    },
+    {
+      "name": "Improving Machine Learning-Based Identification of Defects and Thermal Resistance in Microelectronics and Composites",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/qiye-zheng/",
+      "en": "Project supervisor · Prof Qiye ZHENG",
+      "ru": "Руководитель проекта · Prof Qiye ZHENG"
+    },
+    {
+      "name": "Optimizing Electrical Impedance Tomography for Biometric and Battery Health Monitoring",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/qiye-zheng/",
+      "en": "Project supervisor · Prof Qiye ZHENG",
+      "ru": "Руководитель проекта · Prof Qiye ZHENG"
+    },
+    {
+      "name": "Scan-to-Map: Handheld Rebar Finder with Magnetic Sensors + AI Copilot",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yi-kuen-lee/",
+      "en": "Project supervisor · Prof Yi-Kuen LEE",
+      "ru": "Руководитель проекта · Prof Yi-Kuen LEE"
+    },
+    {
+      "name": "Simulation of 3D printing process",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yanglong-lu/",
+      "en": "Project supervisor · Prof Yanglong LU",
+      "ru": "Руководитель проекта · Prof Yanglong LU"
+    },
+    {
+      "name": "Thermal Switches and Memristors Design for Advanced Thermal Management in Batteries and Electronics",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/qiye-zheng/",
+      "en": "Project supervisor · Prof Qiye ZHENG",
+      "ru": "Руководитель проекта · Prof Qiye ZHENG"
+    },
+    {
+      "name": "Topics on Low-altitude Air Mobility Systems",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhenyu-gao/",
+      "en": "Project supervisor · Prof Zhenyu GAO",
+      "ru": "Руководитель проекта · Prof Zhenyu GAO"
+    },
+    {
+      "name": "Topology optimization of medical devices",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yanglong-lu/",
+      "en": "Project supervisor · Prof Yanglong LU",
+      "ru": "Руководитель проекта · Prof Yanglong LU"
+    },
+    {
+      "name": "Wearable Thermal Conductivity and Core Temperature Sensor for Health Monitoring",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/qiye-zheng/",
+      "en": "Project supervisor · Prof Qiye ZHENG",
+      "ru": "Руководитель проекта · Prof Qiye ZHENG"
+    },
+    {
+      "name": "Generative AI and Business",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/allen-huang/",
+      "en": "Project supervisor · Prof Allen HUANG",
+      "ru": "Руководитель проекта · Prof Allen HUANG"
+    },
+    {
+      "name": "Generative AI and Sustainability Governance",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/allen-huang/",
+      "en": "Project supervisor · Prof Allen HUANG",
+      "ru": "Руководитель проекта · Prof Allen HUANG"
+    },
+    {
+      "name": "On-Chain Analysis of Stablecoin Activity",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/allen-huang/",
+      "en": "Project supervisor · Prof Allen HUANG",
+      "ru": "Руководитель проекта · Prof Allen HUANG"
+    },
+    {
+      "name": "Judgment and Decision Making in Organizations",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/david-hagmann/",
+      "en": "Project supervisor · Prof David HAGMANN",
+      "ru": "Руководитель проекта · Prof David HAGMANN"
+    },
+    {
+      "name": "Judgment and Decision Making in Policy",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/david-hagmann/",
+      "en": "Project supervisor · Prof David HAGMANN",
+      "ru": "Руководитель проекта · Prof David HAGMANN"
+    },
+    {
+      "name": "AI, OCR, and Machine Translation for Low-Resource Languages",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yan-hon-michael-chung/",
+      "en": "Project supervisor · Prof Yan Hon Michael CHUNG",
+      "ru": "Руководитель проекта · Prof Yan Hon Michael CHUNG"
+    },
+    {
+      "name": "Finetuning AI for Low-Resource Languages",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yan-hon-michael-chung/",
+      "en": "Project supervisor · Prof Yan Hon Michael CHUNG",
+      "ru": "Руководитель проекта · Prof Yan Hon Michael CHUNG"
+    },
+    {
+      "name": "History and Origins of History and Philosophy of Science",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yafeng-shan/",
+      "en": "Project supervisor · Prof Yafeng SHAN",
+      "ru": "Руководитель проекта · Prof Yafeng SHAN"
+    },
+    {
+      "name": "History of ethology",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yafeng-shan/",
+      "en": "Project supervisor · Prof Yafeng SHAN",
+      "ru": "Руководитель проекта · Prof Yafeng SHAN"
+    },
+    {
+      "name": "The Development of the Periodic Table: Increased Usefulness or Accumulated Knowledge?",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yafeng-shan/",
+      "en": "Project supervisor · Prof Yafeng SHAN",
+      "ru": "Руководитель проекта · Prof Yafeng SHAN"
+    },
+    {
+      "name": "Understanding and Progress in the Social Sciences",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yafeng-shan/",
+      "en": "Project supervisor · Prof Yafeng SHAN",
+      "ru": "Руководитель проекта · Prof Yafeng SHAN"
+    },
+    {
+      "name": "Cognitive Underpinnings of Environmental Behavior over Development",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/chen-cheng/",
+      "en": "Project supervisor · Prof Chen CHENG",
+      "ru": "Руководитель проекта · Prof Chen CHENG"
+    },
+    {
+      "name": "Creating a Comprehensive Assessment Database for Neurodivergent Children",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yat-fan-siu/",
+      "en": "Project supervisor · Prof Yat Fan SIU",
+      "ru": "Руководитель проекта · Prof Yat Fan SIU"
+    },
+    {
+      "name": "Deep Neural Network + Hidden Markov Model",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/janet-hui-wen-hsiao/",
+      "en": "Project supervisor · Prof Janet Hui-wen HSIAO",
+      "ru": "Руководитель проекта · Prof Janet Hui-wen HSIAO"
+    },
+    {
+      "name": "Early arithmetic skills in children",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/chen-cheng/",
+      "en": "Project supervisor · Prof Chen CHENG",
+      "ru": "Руководитель проекта · Prof Chen CHENG"
+    },
+    {
+      "name": "Examine AI and human imagery through simultaneous EEG and eye movement recording",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/janet-hui-wen-hsiao/",
+      "en": "Project supervisor · Prof Janet Hui-wen HSIAO",
+      "ru": "Руководитель проекта · Prof Janet Hui-wen HSIAO"
+    },
+    {
+      "name": "Explainable AI from Cognitive Science perspectives",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/janet-hui-wen-hsiao/",
+      "en": "Project supervisor · Prof Janet Hui-wen HSIAO",
+      "ru": "Руководитель проекта · Prof Janet Hui-wen HSIAO"
+    },
+    {
+      "name": "Eye movements and human cognition",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/janet-hui-wen-hsiao/",
+      "en": "Project supervisor · Prof Janet Hui-wen HSIAO",
+      "ru": "Руководитель проекта · Prof Janet Hui-wen HSIAO"
+    },
+    {
+      "name": "Math Cognition, Computational Thinking, and Education",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/chen-cheng/",
+      "en": "Project supervisor · Prof Chen CHENG",
+      "ru": "Руководитель проекта · Prof Chen CHENG"
+    },
+    {
+      "name": "Public sentiment and user experience regarding robotaxi services",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kevin-kim-pong-tam/",
+      "en": "Project supervisor · Prof Kim-Pong TAM",
+      "ru": "Руководитель проекта · Prof Kim-Pong TAM"
+    },
+    {
+      "name": "Reverse Engineering Object Recognition in the Human Mind",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/chen-cheng/",
+      "en": "Project supervisor · Prof Chen CHENG",
+      "ru": "Руководитель проекта · Prof Chen CHENG"
+    },
+    {
+      "name": "The Development of Information Updating in Working Memory",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/chen-cheng/",
+      "en": "Project supervisor · Prof Chen CHENG",
+      "ru": "Руководитель проекта · Prof Chen CHENG"
+    },
+    {
+      "name": "Understanding how urbanites use and benefit from digital nature",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kevin-kim-pong-tam/",
+      "en": "Project supervisor · Prof Kim-Pong TAM",
+      "ru": "Руководитель проекта · Prof Kim-Pong TAM"
+    },
+    {
+      "name": "Understanding Support Services for Children Without Families and Pregnant Teenagers at Mother's Choice",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/yat-fan-siu/",
+      "en": "Project supervisor · Prof Yat Fan SIU",
+      "ru": "Руководитель проекта · Prof Yat Fan SIU"
+    },
+    {
+      "name": "AI Nowcasting of Precipitation in South China",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/xiaoming-shi/",
+      "en": "Project supervisor · Prof Xiaoming SHI",
+      "ru": "Руководитель проекта · Prof Xiaoming SHI"
+    },
+    {
+      "name": "Building a geospatial inventory of electricity infrastructure exposure to climate risks in the Greater Bay Area",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/laurence-delina/",
+      "en": "Project supervisor · Prof Laurence L. DELINA",
+      "ru": "Руководитель проекта · Prof Laurence L. DELINA"
+    },
+    {
+      "name": "Climate-Ready Transit Stations: International Lessons for the MTR",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/laurence-delina/",
+      "en": "Project supervisor · Prof Laurence L. DELINA",
+      "ru": "Руководитель проекта · Prof Laurence L. DELINA"
+    },
+    {
+      "name": "Climate-Resilient Care Systems in Hong Kong: Foreign Domestic Helpers, Care Continuity, and Household Resilience",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/laurence-delina/",
+      "en": "Project supervisor · Prof Laurence L. DELINA",
+      "ru": "Руководитель проекта · Prof Laurence L. DELINA"
+    },
+    {
+      "name": "ESG and climate resilience metrics in electricity utilities: A data and disclosure review",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/laurence-delina/",
+      "en": "Project supervisor · Prof Laurence L. DELINA",
+      "ru": "Руководитель проекта · Prof Laurence L. DELINA"
+    },
+    {
+      "name": "Financing Climate Adaptation in Asia: Building an Adaptation Investment Pipeline Database",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/laurence-delina/",
+      "en": "Project supervisor · Prof Laurence L. DELINA",
+      "ru": "Руководитель проекта · Prof Laurence L. DELINA"
+    },
+    {
+      "name": "Institutional and governance responses to climate related power disruptions: A structured literature review",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/laurence-delina/",
+      "en": "Project supervisor · Prof Laurence L. DELINA",
+      "ru": "Руководитель проекта · Prof Laurence L. DELINA"
+    },
+    {
+      "name": "Mapping Investment Risks for Renewable Energy Deployment in Southeast Asia",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/shi-chen/",
+      "en": "Project supervisor · Prof Shi CHEN",
+      "ru": "Руководитель проекта · Prof Shi CHEN"
+    },
+    {
+      "name": "Study on the ozone episodes in Hong Kong",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/zhe-wang-2/",
+      "en": "Project supervisor · Prof Zhe WANG",
+      "ru": "Руководитель проекта · Prof Zhe WANG"
+    },
+    {
+      "name": "AI Wearable",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Automated tutorials for mobile applications",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+      "en": "Project supervisor · Prof Tristan Camille BRAUD",
+      "ru": "Руководитель проекта · Prof Tristan Camille BRAUD"
+    },
+    {
+      "name": "Cuttlefish-inspired suction cup with artificial papillae for enhanced tactile sensor sensitivity",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Designing generative narrative experiences",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+      "en": "Project supervisor · Prof Tristan Camille BRAUD",
+      "ru": "Руководитель проекта · Prof Tristan Camille BRAUD"
+    },
+    {
+      "name": "Electronic skin for tactile interactions in human-machine interfaces",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kuanming-yao/",
+      "en": "Project supervisor · Prof Kuanming YAO",
+      "ru": "Руководитель проекта · Prof Kuanming YAO"
+    },
+    {
+      "name": "Fabrication of Origami Actuators",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Gesture control for drone flight",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+      "en": "Project supervisor · Prof Tristan Camille BRAUD",
+      "ru": "Руководитель проекта · Prof Tristan Camille BRAUD"
+    },
+    {
+      "name": "Hydraulic Soft Robot Arm Inspired by the Octopus",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Integration of proprioceptive and tactile sensors in a soft robotic actuator",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Mixed Reality Experiences",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+      "en": "Project supervisor · Prof Tristan Camille BRAUD",
+      "ru": "Руководитель проекта · Prof Tristan Camille BRAUD"
+    },
+    {
+      "name": "Modular soft continuum robot arm for safe human-robot interaction",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Robot fish for non-disturbing seafloor surveying",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Sea, Sense, and Melody - 3D design for generative art",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+      "en": "Project supervisor · Prof Tristan Camille BRAUD",
+      "ru": "Руководитель проекта · Prof Tristan Camille BRAUD"
+    },
+    {
+      "name": "Sea, Sense, and Melody - 3D Generation Algorithms",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+      "en": "Project supervisor · Prof Tristan Camille BRAUD",
+      "ru": "Руководитель проекта · Prof Tristan Camille BRAUD"
+    },
+    {
+      "name": "Sea, Sense, and Melody - IoT sensor development",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+      "en": "Project supervisor · Prof Tristan Camille BRAUD",
+      "ru": "Руководитель проекта · Prof Tristan Camille BRAUD"
+    },
+    {
+      "name": "Unmanned surface vehicle for underwater trash cleaning",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/rob-scharff/",
+      "en": "Project supervisor · Prof Rob SCHARFF",
+      "ru": "Руководитель проекта · Prof Rob SCHARFF"
+    },
+    {
+      "name": "Vision-Language-Action (VLA) Model to Assemble LEGO Using Robots",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/ziqi-wang/",
+      "en": "Project supervisor · Prof Ziqi WANG",
+      "ru": "Руководитель проекта · Prof Ziqi WANG"
+    },
+    {
+      "name": "ART ID Registry (W3C DID:ART) Project",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/daniel-chun/",
+      "en": "Project supervisor · Prof Daniel CHUN",
+      "ru": "Руководитель проекта · Prof Daniel CHUN"
+    },
+    {
+      "name": "Evaluating Video World Models for Embodied AI",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/harry-yang/",
+      "en": "Project supervisor · Prof Harry YANG",
+      "ru": "Руководитель проекта · Prof Harry YANG"
+    },
+    {
+      "name": "Performing the Shape of Sound: Real-Time Phase Portraits for Live Coding and Audiovisual Art",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kosmas-giannoutakis/",
+      "en": "Project supervisor · Prof Kosmas GIANNOUTAKIS",
+      "ru": "Руководитель проекта · Prof Kosmas GIANNOUTAKIS"
+    },
+    {
+      "name": "Visual-Audio World Models",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/fangneng-zhan/",
+      "en": "Project supervisor · Prof Fangneng ZHAN",
+      "ru": "Руководитель проекта · Prof Fangneng ZHAN"
+    }
   ]
 }

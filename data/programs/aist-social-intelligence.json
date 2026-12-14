@@ -101,5 +101,13 @@
       "ru": "Согласуй участие с преподавателем своего вуза",
       "en": "Arrange permission from your academic supervisor"
     }
+  ],
+  "labs": [
+    {
+      "name": "Social Intelligence Research Team",
+      "url": "https://staff.aist.go.jp/onishi-masaki/joinus/intern/index.html",
+      "en": "National Institute of Advanced Industrial Science and Technology (AIST)",
+      "ru": "National Institute of Advanced Industrial Science and Technology (AIST)"
+    }
   ]
 }
