@@ -68,5 +68,13 @@
       "url": "https://urobot.kaist.ac.kr/recruit/?mod=document&pageid=2&uid=664",
       "label": "Официальная страница набора"
     }
+  ],
+  "labs": [
+    {
+      "name": "Urban Robotics Lab",
+      "url": "https://urobot.kaist.ac.kr/recruit/?mod=document&pageid=2&uid=664",
+      "en": "KAIST",
+      "ru": "KAIST"
+    }
   ]
 }

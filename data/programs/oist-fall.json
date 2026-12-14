@@ -19,7 +19,7 @@
   "period": "4–6 месяцев в окне 1 октября 2027 – 31 марта 2028",
   "description": "Работа в исследовательской группе OIST. Содержание стажировки определяется выбранной лабораторией.",
   "eligibility": "Можно податься, если к началу стажировки ты будешь на одном из двух последних курсов бакалавриата. Также принимают магистрантов и выпускников бакалавриата или магистратуры. Действующим студентам нужно согласие своего вуза.",
-  "research": "Примеры подразделений OIST: Biodiversity and Biocomplexity Unit (биоразнообразие и 3D-визуализация) и Analysis and Partial Differential Equations Unit (математический анализ и уравнения в частных производных). Открытые места на осень 2027 года проверяй в таблице доступности OIST.",
+  "research": "В таблице OIST указаны периоды начала стажировки до сентября 2027 года. Список ниже поможет выбрать группу. Места на осень 2027 года пока не подтверждены.",
   "languageType": "no",
   "language": "Заявка и рекомендации на английском. IELTS/TOEFL необязательны. Сертификат можно приложить по желанию.",
   "fundingType": "stipend",
@@ -68,7 +68,7 @@
     "period": "4–6 months between 1 October 2027 and 31 March 2028",
     "description": "Join an OIST research unit and work on a project with its researchers.",
     "eligibility": "You may apply if you will be in the final two years of a bachelor’s degree when the placement starts. Master’s students and bachelor’s or master’s graduates are also eligible. Enrolled students need approval from their home institution.",
-    "research": "Example units include Biodiversity and Biocomplexity (biodiversity and 3D imaging) and Analysis and Partial Differential Equations (mathematical analysis and PDEs). Check OIST’s availability table for Fall 2027 openings.",
+    "research": "The OIST table covers start dates through September 2027. Use these units to explore research interests. Fall 2027 openings are still unconfirmed.",
     "language": "Application materials and recommendations are in English. IELTS and TOEFL scores are optional.",
     "fundingLabel": "¥2,400 per workday, housing and flights",
     "funding": "OIST provides a furnished room, a round-trip ticket, a shuttle pass and administrative visa support.",
@@ -183,5 +183,577 @@
     3,
     4
   ],
-  "checked": "2026-12-11"
+  "checked": "2026-12-11",
+  "labs": [
+    {
+      "name": "Analysis and Partial Differential Equations Unit",
+      "url": "https://www.oist.jp/research/research-units/apde",
+      "en": "Faculty · ABDULLA, Ugur",
+      "ru": "Руководитель · ABDULLA, Ugur"
+    },
+    {
+      "name": "Chiral Representation Theory Unit",
+      "url": "https://www.oist.jp/research/research-units/chiral",
+      "en": "Faculty · ARAKAWA, Tomoyuki",
+      "ru": "Руководитель · ARAKAWA, Tomoyuki"
+    },
+    {
+      "name": "Integrative Community Ecology Unit",
+      "url": "https://www.oist.jp/research/research-units/ice",
+      "en": "Faculty · ARMITAGE, David",
+      "ru": "Руководитель · ARMITAGE, David"
+    },
+    {
+      "name": "Nonlinear and Non-equilibrium Physics Unit",
+      "url": "https://www.oist.jp/research/research-units/nnp",
+      "en": "Faculty · BANDI, Mahesh",
+      "ru": "Руководитель · BANDI, Mahesh"
+    },
+    {
+      "name": "Evolutionary Genomics Unit",
+      "url": "https://www.oist.jp/research/research-units/egu",
+      "en": "Faculty · BOURGUIGNON, Thomas",
+      "ru": "Руководитель · BOURGUIGNON, Thomas"
+    },
+    {
+      "name": "Quantum Systems Unit",
+      "url": "https://www.oist.jp/research/research-units/qsu",
+      "en": "Faculty · BUSCH, Thomas",
+      "ru": "Руководитель · BUSCH, Thomas"
+    },
+    {
+      "name": "Marine Physics and Engineering Unit",
+      "url": "https://www.oist.jp/research/research-units/mpe",
+      "en": "Faculty · CHABCHOUB, Amin",
+      "ru": "Руководитель · CHABCHOUB, Amin"
+    },
+    {
+      "name": "Fluid Mechanics Unit ( Unit Video )",
+      "url": "https://www.oist.jp/research/research-units/fmu",
+      "en": "Faculty · CHAKRABORTY, Pinaki",
+      "ru": "Руководитель · CHAKRABORTY, Pinaki"
+    },
+    {
+      "name": "Applied Cryptography Unit",
+      "url": "https://www.oist.jp/research/research-units/appcrypto",
+      "en": "Faculty · CID, Carlos",
+      "ru": "Руководитель · CID, Carlos"
+    },
+    {
+      "name": "Femtosecond Spectroscopy Unit",
+      "url": "https://www.oist.jp/research/research-units/fsu",
+      "en": "Faculty · DANI, Keshav",
+      "ru": "Руководитель · DANI, Keshav"
+    },
+    {
+      "name": "Droplet and Soft Matter Unit",
+      "url": "https://www.oist.jp/research/research-units/droplet",
+      "en": "Faculty · DANIEL, Dan",
+      "ru": "Руководитель · DANIEL, Dan"
+    },
+    {
+      "name": "Computational Neuroscience Unit",
+      "url": "https://www.oist.jp/research/research-units/cnu",
+      "en": "Faculty · DE SCHUTTER, Erik",
+      "ru": "Руководитель · DE SCHUTTER, Erik"
+    },
+    {
+      "name": "Complexity Science and Evolution Unit",
+      "url": "https://www.oist.jp/research/research-units/cse",
+      "en": "Faculty · DIECKMANN, Ulf",
+      "ru": "Руководитель · DIECKMANN, Ulf"
+    },
+    {
+      "name": "Neural Computation Unit ( Unit Video )",
+      "url": "https://www.oist.jp/research/research-units/ncu",
+      "en": "Faculty · DOYA, Kenji",
+      "ru": "Руководитель · DOYA, Kenji"
+    },
+    {
+      "name": "Biodiversity and Biocomplexity Unit ( Unit Video )",
+      "url": "https://www.oist.jp/research/research-units/bbu",
+      "en": "Faculty · Economo, Evan",
+      "ru": "Руководитель · Economo, Evan"
+    },
+    {
+      "name": "Quantum Information Security Unit",
+      "url": "https://www.oist.jp/research/research-units/qis",
+      "en": "Faculty · EKERT, Artur",
+      "ru": "Руководитель · EKERT, Artur"
+    },
+    {
+      "name": "Networked Quantum Devices Unit",
+      "url": "https://www.oist.jp/research/research-units/netq",
+      "en": "Faculty · ELKOUSS, David",
+      "ru": "Руководитель · ELKOUSS, David"
+    },
+    {
+      "name": "Information Theory, Probability, and Statistics Unit",
+      "url": "https://www.oist.jp/research/research-units/itps",
+      "en": "Faculty · ESPOSITO, Amedeo Roberto",
+      "ru": "Руководитель · ESPOSITO, Amedeo Roberto"
+    },
+    {
+      "name": "Electronic and Quantum Magnetism Unit",
+      "url": "https://www.oist.jp/research/research-units/eqmu",
+      "en": "Faculty · FENG, Yejun",
+      "ru": "Руководитель · FENG, Yejun"
+    },
+    {
+      "name": "Mathematics, Mechanics and Materials Unit",
+      "url": "https://www.oist.jp/research/research-units/mmmu",
+      "en": "Faculty · FRIED, Eliot",
+      "ru": "Руководитель · FRIED, Eliot"
+    },
+    {
+      "name": "Embodied Cognitive Science Unit",
+      "url": "https://www.oist.jp/research/research-units/ecsu",
+      "en": "Faculty · FROESE, Tom",
+      "ru": "Руководитель · FROESE, Tom"
+    },
+    {
+      "name": "Geometric Group Theory Unit",
+      "url": "https://www.oist.jp/research/research-units/ggt",
+      "en": "Faculty · FUJIWARA, Koji",
+      "ru": "Руководитель · FUJIWARA, Koji"
+    },
+    {
+      "name": "Neural Coding and Brain Computing Unit",
+      "url": "https://www.oist.jp/research/research-units/ncbc",
+      "en": "Faculty · FUKAI, Tomoki",
+      "ru": "Руководитель · FUKAI, Tomoki"
+    },
+    {
+      "name": "Sensory and Behavioral Neuroscience Unit",
+      "url": "https://www.oist.jp/research/research-units/sbn",
+      "en": "Faculty · FUKUNAGA, Izumi",
+      "ru": "Руководитель · FUKUNAGA, Izumi"
+    },
+    {
+      "name": "Continuum Physics Unit",
+      "url": "https://www.oist.jp/research/research-units/cpu",
+      "en": "Faculty · GIOIA, Gustavo",
+      "ru": "Руководитель · GIOIA, Gustavo"
+    },
+    {
+      "name": "Synapse Biology Unit",
+      "url": "https://www.oist.jp/research/research-units/sbu",
+      "en": "Faculty · GODA, Yukiko",
+      "ru": "Руководитель · GODA, Yukiko"
+    },
+    {
+      "name": "Quantum and Ultrafast Optoelectronics Unit",
+      "url": "https://live-oist-main.pantheonsite.io/research/research-units/qopto",
+      "en": "Faculty · HANDA, Taketo",
+      "ru": "Руководитель · HANDA, Taketo"
+    },
+    {
+      "name": "Qubits and Spacetime Unit",
+      "url": "https://www.oist.jp/research/research-units/quast",
+      "en": "Faculty · HÖHN, Philipp",
+      "ru": "Руководитель · HÖHN, Philipp"
+    },
+    {
+      "name": "Evolution, Cell Biology, and Symbiosis Unit",
+      "url": "https://www.oist.jp/research/research-units/ecbsu",
+      "en": "Faculty · HUSNIK, Filip",
+      "ru": "Руководитель · HUSNIK, Filip"
+    },
+    {
+      "name": "Organic Optoelectronics Unit",
+      "url": "https://www.oist.jp/research/research-units/oou",
+      "en": "Faculty · KABE, Ryota",
+      "ru": "Руководитель · KABE, Ryota"
+    },
+    {
+      "name": "Coordination Chemistry and Catalysis Unit",
+      "url": "https://www.oist.jp/research/research-units/cccu",
+      "en": "Faculty · KHUSNUTDINOVA, Julia",
+      "ru": "Руководитель · KHUSNUTDINOVA, Julia"
+    },
+    {
+      "name": "Integrated Open Systems Unit",
+      "url": "https://www.oist.jp/research/research-units/obu",
+      "en": "Faculty · KITANO, Hiroaki",
+      "ru": "Руководитель · KITANO, Hiroaki"
+    },
+    {
+      "name": "Cell Division Dynamics Unit",
+      "url": "https://www.oist.jp/research/research-units/cddu",
+      "en": "Faculty · KIYOMITSU, Tomomi",
+      "ru": "Руководитель · KIYOMITSU, Tomomi"
+    },
+    {
+      "name": "Evolutionary and Synthetic Biology Unit",
+      "url": "https://www.oist.jp/research/research-units/esb",
+      "en": "Faculty · KONDRASHOV, Fyodor",
+      "ru": "Руководитель · KONDRASHOV, Fyodor"
+    },
+    {
+      "name": "Membranology Unit",
+      "url": "https://www.oist.jp/research/research-units/memu",
+      "en": "Faculty · KONO, Keiko",
+      "ru": "Руководитель · KONO, Keiko"
+    },
+    {
+      "name": "Quantum Dynamics Unit",
+      "url": "https://www.oist.jp/research/research-units/qdu",
+      "en": "Faculty · KONSTANTINOV, Denis",
+      "ru": "Руководитель · KONSTANTINOV, Denis"
+    },
+    {
+      "name": "Optical Neuroimaging Unit",
+      "url": "https://www.oist.jp/research/research-units/onu",
+      "en": "Faculty · KUHN, Bernd",
+      "ru": "Руководитель · KUHN, Bernd"
+    },
+    {
+      "name": "Membrane Cooperativity Unit",
+      "url": "https://www.oist.jp/research/research-units/mcu",
+      "en": "Faculty · KUSUMI, Akihiro",
+      "ru": "Руководитель · KUSUMI, Akihiro"
+    },
+    {
+      "name": "Marine Eco-Evo-Devo Unit",
+      "url": "https://www.oist.jp/research/research-units/meedu",
+      "en": "Faculty · LAUDET, Vincent",
+      "ru": "Руководитель · LAUDET, Vincent"
+    },
+    {
+      "name": "Protein Engineering and Evolution Unit",
+      "url": "https://www.oist.jp/research/research-units/protein",
+      "en": "Faculty · LAURINO, Paola",
+      "ru": "Руководитель · LAURINO, Paola"
+    },
+    {
+      "name": "Energy Materials and Sustainability Unit",
+      "url": "https://www.oist.jp/research/research-units/ems",
+      "en": "Faculty · LEE, Jinsun",
+      "ru": "Руководитель · LEE, Jinsun"
+    },
+    {
+      "name": "Geometric Partial Differential Equations Unit",
+      "url": "https://www.oist.jp/research/research-units/gpde",
+      "en": "Faculty · LIU, Qing",
+      "ru": "Руководитель · LIU, Qing"
+    },
+    {
+      "name": "pi-Conjugated Polymers Unit",
+      "url": "https://www.oist.jp/research/research-units/picpu",
+      "en": "Faculty · LUSCOMBE, Christine",
+      "ru": "Руководитель · LUSCOMBE, Christine"
+    },
+    {
+      "name": "Genomics and Regulatory Systems Unit",
+      "url": "https://www.oist.jp/research/research-units/grsu",
+      "en": "Faculty · LUSCOMBE, Nicholas",
+      "ru": "Руководитель · LUSCOMBE, Nicholas"
+    },
+    {
+      "name": "Developmental Neurobiology Unit",
+      "url": "https://www.oist.jp/research/research-units/dnu",
+      "en": "Faculty · MASAI, Ichiro",
+      "ru": "Руководитель · MASAI, Ichiro"
+    },
+    {
+      "name": "Cell Proliferation and Gene Editing Unit",
+      "url": "https://www.oist.jp/research/research-units/cellpro",
+      "en": "Faculty · MEITINGER, Franz",
+      "ru": "Руководитель · MEITINGER, Franz"
+    },
+    {
+      "name": "Marine Biophysics Unit",
+      "url": "https://www.oist.jp/research/research-units/mbu",
+      "en": "Faculty · MITARAI, Satoshi",
+      "ru": "Руководитель · MITARAI, Satoshi"
+    },
+    {
+      "name": "Many-Body Open Quantum Systems Unit",
+      "url": "https://live-oist-main.pantheonsite.io/research/research-units/mb-openqs",
+      "en": "Faculty · MIVEHVAR, Farokh",
+      "ru": "Руководитель · MIVEHVAR, Farokh"
+    },
+    {
+      "name": "Solar-Terrestrial Environment and Climate Unit",
+      "url": "https://www.oist.jp/research/research-units/stec",
+      "en": "Faculty · MIYAHARA, Hiroko",
+      "ru": "Руководитель · MIYAHARA, Hiroko"
+    },
+    {
+      "name": "Quantum Engineering & Design Unit",
+      "url": "https://www.oist.jp/research/research-units/qed",
+      "en": "Faculty · MUNRO, William John",
+      "ru": "Руководитель · MUNRO, William John"
+    },
+    {
+      "name": "Algorithms for Eco And Evo Genomics Unit",
+      "url": "https://www.oist.jp/research/research-units/aeeg",
+      "en": "Faculty · MYERS, Gene",
+      "ru": "Руководитель · MYERS, Gene"
+    },
+    {
+      "name": "Biological Design Unit",
+      "url": "https://www.oist.jp/research/research-units/bde",
+      "en": "Faculty · NAKAYAMA, Naomi",
+      "ru": "Руководитель · NAKAYAMA, Naomi"
+    },
+    {
+      "name": "Organic and Carbon Nanomaterials Unit",
+      "url": "https://www.oist.jp/research/research-units/ocnm",
+      "en": "Faculty · NARITA, Akimitsu",
+      "ru": "Руководитель · NARITA, Akimitsu"
+    },
+    {
+      "name": "Quantum Gravity Unit",
+      "url": "https://www.oist.jp/research/research-units/qgu",
+      "en": "Faculty · NEIMAN, Yasha",
+      "ru": "Руководитель · NEIMAN, Yasha"
+    },
+    {
+      "name": "Quantum Information Science and Technology Unit",
+      "url": "https://www.oist.jp/research/research-units/qist",
+      "en": "Faculty · NEMOTO, Kae",
+      "ru": "Руководитель · NEMOTO, Kae"
+    },
+    {
+      "name": "Light-Matter Interactions For Quantum Technologies Unit",
+      "url": "https://www.oist.jp/research/research-units/light",
+      "en": "Faculty · NIC CHORMAIC, Sile",
+      "ru": "Руководитель · NIC CHORMAIC, Sile"
+    },
+    {
+      "name": "Quantum Materials Science Unit",
+      "url": "https://www.oist.jp/research/research-units/yoshi",
+      "en": "Faculty · OKADA, Yoshinori",
+      "ru": "Руководитель · OKADA, Yoshinori"
+    },
+    {
+      "name": "Human Evolutionary Genomics Unit",
+      "url": "https://www.oist.jp/research/research-units/heg",
+      "en": "Faculty · PÄÄBO, Svante",
+      "ru": "Руководитель · PÄÄBO, Svante"
+    },
+    {
+      "name": "Biological Nonlinear Dynamics Data Science Unit",
+      "url": "https://www.oist.jp/research/research-units/bndd",
+      "en": "Faculty · PAO CHAN, Gerald",
+      "ru": "Руководитель · PAO CHAN, Gerald"
+    },
+    {
+      "name": "Algebraic Combinatorics and Fundamental Physics Unit",
+      "url": "https://www.oist.jp/research/research-units/comphy",
+      "en": "Faculty · PARISI, Matteo",
+      "ru": "Руководитель · PARISI, Matteo"
+    },
+    {
+      "name": "Biological Complexity Unit",
+      "url": "https://www.oist.jp/research/research-units/bcu",
+      "en": "Faculty · PIGOLOTTI, Simone",
+      "ru": "Руководитель · PIGOLOTTI, Simone"
+    },
+    {
+      "name": "Geomimicry, Emergence, and Meta Soil Unit",
+      "url": "https://live-oist-main.pantheonsite.io/research/research-units/gems",
+      "en": "Faculty · PRADEEP, Shravan",
+      "ru": "Руководитель · PRADEEP, Shravan"
+    },
+    {
+      "name": "Marine Climate Change Unit",
+      "url": "https://www.oist.jp/research/research-units/macc",
+      "en": "Faculty · RAVASI, Timothy",
+      "ru": "Руководитель · RAVASI, Timothy"
+    },
+    {
+      "name": "Computational Neuroethology Unit",
+      "url": "https://www.oist.jp/research/research-units/cne",
+      "en": "Faculty · REITER, Sam",
+      "ru": "Руководитель · REITER, Sam"
+    },
+    {
+      "name": "Molecular Genetics Unit",
+      "url": "https://www.oist.jp/research/research-units/molgenu",
+      "en": "Faculty · ROKHSAR, Daniel",
+      "ru": "Руководитель · ROKHSAR, Daniel"
+    },
+    {
+      "name": "Complex Fluids and Flows Unit",
+      "url": "https://www.oist.jp/research/research-units/cffu",
+      "en": "Faculty · ROSTI, Marco",
+      "ru": "Руководитель · ROSTI, Marco"
+    },
+    {
+      "name": "Macroevolution Unit",
+      "url": "https://www.oist.jp/research/research-units/mmu",
+      "en": "Faculty · SALLAN, Lauren",
+      "ru": "Руководитель · SALLAN, Lauren"
+    },
+    {
+      "name": "Plant Epigenetics Unit",
+      "url": "https://www.oist.jp/research/research-units/peu",
+      "en": "Faculty · SAZE, Hidetoshi",
+      "ru": "Руководитель · SAZE, Hidetoshi"
+    },
+    {
+      "name": "Theory of Quantum Matter Unit",
+      "url": "https://www.oist.jp/research/research-units/tqm",
+      "en": "Faculty · SHANNON, Nic",
+      "ru": "Руководитель · SHANNON, Nic"
+    },
+    {
+      "name": "Micro/Bio/Nanofluidics Unit ( Unit Video )",
+      "url": "https://www.oist.jp/research/research-units/mbnu",
+      "en": "Faculty · SHEN, Amy",
+      "ru": "Руководитель · SHEN, Amy"
+    },
+    {
+      "name": "Quantum Wave Microscopy Unit",
+      "url": "https://www.oist.jp/research/research-units/qwmu",
+      "en": "Faculty · SHINTAKE, Tsumoru",
+      "ru": "Руководитель · SHINTAKE, Tsumoru"
+    },
+    {
+      "name": "Marine Structural Biology Unit",
+      "url": "https://www.oist.jp/research/research-units/msbu",
+      "en": "Faculty · SITSEL, Oleg",
+      "ru": "Руководитель · SITSEL, Oleg"
+    },
+    {
+      "name": "Representation Theory and Algebraic Combinatorics Unit",
+      "url": "https://www.oist.jp/research/research-units/representations",
+      "en": "Faculty · SPEYER, Liron",
+      "ru": "Руководитель · SPEYER, Liron"
+    },
+    {
+      "name": "Biological Physics Theory Unit",
+      "url": "https://www.oist.jp/research/research-units/bptu",
+      "en": "Faculty · STEPHENS, Greg",
+      "ru": "Руководитель · STEPHENS, Greg"
+    },
+    {
+      "name": "Model-Based Evolutionary Genomics Unit",
+      "url": "https://www.oist.jp/research/research-units/modevolgenom",
+      "en": "Faculty · SZOLLOSI, Gergely",
+      "ru": "Руководитель · SZOLLOSI, Gergely"
+    },
+    {
+      "name": "Experimental Quantum Information Physics Unit",
+      "url": "https://www.oist.jp/research/research-unitsp/equip",
+      "en": "Faculty · TAKAHASHI, Hiroki",
+      "ru": "Руководитель · TAKAHASHI, Hiroki"
+    },
+    {
+      "name": "Chemistry and Chemical Bioengineering Unit",
+      "url": "https://www.oist.jp/research/research-units/ccbe",
+      "en": "Faculty · TANAKA, Fujie",
+      "ru": "Руководитель · TANAKA, Fujie"
+    },
+    {
+      "name": "Memory Research Unit",
+      "url": "https://www.oist.jp/research/research-units/mru",
+      "en": "Faculty · TANAKA, Kazumasa",
+      "ru": "Руководитель · TANAKA, Kazumasa"
+    },
+    {
+      "name": "Cognitive Neurorobotics Unit",
+      "url": "https://www.oist.jp/research/research-units/cnru",
+      "en": "Faculty · TANI, Jun",
+      "ru": "Руководитель · TANI, Jun"
+    },
+    {
+      "name": "Microbial and Ecosystem Ecology Unit",
+      "url": "https://www.oist.jp/research/research-units/mee",
+      "en": "Faculty · TATSUMI, Chikae",
+      "ru": "Руководитель · TATSUMI, Chikae"
+    },
+    {
+      "name": "Molecular Neuroscience Unit",
+      "url": "https://www.oist.jp/research/research-units/mnu",
+      "en": "Faculty · TERENZIO, Marco",
+      "ru": "Руководитель · TERENZIO, Marco"
+    },
+    {
+      "name": "Gravity, Quantum Geometry and Field Theory Unit",
+      "url": "https://www.oist.jp/research/research-units/qgqft",
+      "en": "Faculty · TORIUMI, Reiko",
+      "ru": "Руководитель · TORIUMI, Reiko"
+    },
+    {
+      "name": "Human Developmental Neurobiology Unit",
+      "url": "https://www.oist.jp/research/research-units/hdnu",
+      "en": "Faculty · TRIPP, Gail",
+      "ru": "Руководитель · TRIPP, Gail"
+    },
+    {
+      "name": "Quantum Machines Unit",
+      "url": "https://www.oist.jp/research/research-units/qmech",
+      "en": "Faculty · TWAMLEY, Jason",
+      "ru": "Руководитель · TWAMLEY, Jason"
+    },
+    {
+      "name": "Nano-mechanics, Kinetics, and Sustainable Manufacturing Unit",
+      "url": "https://www.oist.jp/research/research-units/nanomks",
+      "en": "Faculty · WANG, Yifan",
+      "ru": "Руководитель · WANG, Yifan"
+    },
+    {
+      "name": "Evolutionary Neurobiology Unit",
+      "url": "https://www.oist.jp/research/research-units/enbu",
+      "en": "Faculty · WATANABE, Hiroshi",
+      "ru": "Руководитель · WATANABE, Hiroshi"
+    },
+    {
+      "name": "Neurobiology Research Unit",
+      "url": "https://www.oist.jp/research/research-units/nru",
+      "en": "Faculty · WICKENS, Jeff",
+      "ru": "Руководитель · WICKENS, Jeff"
+    },
+    {
+      "name": "Molecular Cryo-Electron Microscopy Unit",
+      "url": "https://www.oist.jp/research/research-units/mcemu",
+      "en": "Faculty · WOLF, Matthias",
+      "ru": "Руководитель · WOLF, Matthias"
+    },
+    {
+      "name": "Machine Learning and Data Science (MLDS) Unit",
+      "url": "https://www.oist.jp/research/research-units/mlds",
+      "en": "Faculty · YAMADA, Makoto",
+      "ru": "Руководитель · YAMADA, Makoto"
+    },
+    {
+      "name": "Cell Signalling Unit",
+      "url": "https://www.oist.jp/research/research-units/csu",
+      "en": "Faculty · YAMAMOTO, Tadashi",
+      "ru": "Руководитель · YAMAMOTO, Tadashi"
+    },
+    {
+      "name": "Neuronal Mechanisms for the Critical Period Unit",
+      "url": "https://www.oist.jp/research/research-units/nmcpu",
+      "en": "Faculty · YAZAKI-SUGIYAMA, Yoko",
+      "ru": "Руководитель · YAZAKI-SUGIYAMA, Yoko"
+    },
+    {
+      "name": "Nucleic Acid Chemistry and Engineering Unit",
+      "url": "https://www.oist.jp/research/research-units/naceu",
+      "en": "Faculty · YOKOBAYASHI, Yohei",
+      "ru": "Руководитель · YOKOBAYASHI, Yohei"
+    },
+    {
+      "name": "Neural Circuit Unit",
+      "url": "https://www.oist.jp/research/research-units/circuit",
+      "en": "Faculty · YOSHIDA, Yutaka",
+      "ru": "Руководитель · YOSHIDA, Yutaka"
+    },
+    {
+      "name": "Collective Dynamics and Quantum Transport Unit",
+      "url": "https://www.oist.jp/research/research-units/cdqt",
+      "en": "Faculty · ZHANG, Shu",
+      "ru": "Руководитель · ZHANG, Shu"
+    },
+    {
+      "name": "Analysis on Metric Spaces Unit",
+      "url": "https://www.oist.jp/research/research-units/aoms",
+      "en": "Faculty · ZHOU, Xiaodan",
+      "ru": "Руководитель · ZHOU, Xiaodan"
+    }
+  ]
 }

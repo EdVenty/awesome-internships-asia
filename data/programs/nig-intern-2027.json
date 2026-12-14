@@ -21,11 +21,16 @@
     {
       "url": "https://www.nig.ac.jp/en/students/nig-intern/",
       "label": "Официальная страница программы"
+    },
+    {
+      "label": "NIG · Принимающие лаборатории",
+      "url": "https://www.nig.ac.jp/en/students/host-investigator/"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "Official program page",
+      "NIG · Host investigators"
     ],
     "city": "Mishima",
     "period": "14 June–23 July 2027",
@@ -74,5 +79,112 @@
   "deadline": "2027-01-04",
   "time": "12:00",
   "zone": "JST (UTC+9)",
-  "fundingLabel": "Частичное покрытие"
+  "fundingLabel": "Частичное покрытие",
+  "researchSources": [
+    1
+  ],
+  "labs": [
+    {
+      "name": "Plant Evolution Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/fukushima/",
+      "en": "FUKUSHIMA, Kenji · Unraveling evolutionary marvels in plants and beyond",
+      "ru": "Руководитель · FUKUSHIMA, Kenji"
+    },
+    {
+      "name": "Human Population Genomics Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/kawai/",
+      "en": "KAWAI, Yosuke · Understanding human diversity through large-scale genomic analysis",
+      "ru": "Руководитель · KAWAI, Yosuke"
+    },
+    {
+      "name": "Neurobiology and Pathology Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/asakawa/",
+      "en": "ASAKAWA, Kazuhide · Mechanisms of neural circuits underlying motor control across development, homeostasis, aging, and disease",
+      "ru": "Руководитель · ASAKAWA, Kazuhide"
+    },
+    {
+      "name": "Ecological Genetics Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/Kitano/",
+      "en": "KITANO, Jun · Genetics of adaptive radiation",
+      "ru": "Руководитель · KITANO, Jun"
+    },
+    {
+      "name": "Biological Networks Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/arita/",
+      "en": "ARITA, Masanori · Biological Systems as a Network",
+      "ru": "Руководитель · ARITA, Masanori"
+    },
+    {
+      "name": "Invertebrate Genetics Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/saito/",
+      "en": "SAITO, Kuniaki · Molecular mechanisms and physiological functions of epitranscriptome",
+      "ru": "Руководитель · SAITO, Kuniaki"
+    },
+    {
+      "name": "Molecular Life History Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/Kuraku/",
+      "en": "KURAKU, Shigehiro · Decoding evolution through the mechanism of genomic readout",
+      "ru": "Руководитель · KURAKU, Shigehiro"
+    },
+    {
+      "name": "Genome Dynamics Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/maeshima/",
+      "en": "MAESHIMA, Kazuhiro · 3D-organization and dynamics of human genome",
+      "ru": "Руководитель · MAESHIMA, Kazuhiro"
+    },
+    {
+      "name": "Theoretical Ecology and Evolution Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/yamamichi/",
+      "en": "YAMAMICHI, Masato · Eco-evolutionary dynamics: interactions of rapid evolution and ecological processes",
+      "ru": "Руководитель · YAMAMICHI, Masato"
+    },
+    {
+      "name": "Genome Diversity Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/Mori/",
+      "en": "MORI, Hiroshi · Genome biology to understand the organismal diversity in environments",
+      "ru": "Руководитель · MORI, Hiroshi"
+    },
+    {
+      "name": "Gene Quantity Biology Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/sasaki/",
+      "en": "SASAKI, Mariko · Molecular mechanisms of genome alterations involving changes in DNA content and their impact on cancer and disease",
+      "ru": "Руководитель · SASAKI, Mariko"
+    },
+    {
+      "name": "Gene Regulatory Evolution Unit",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/matsushima/",
+      "en": "MATSUSHIMA, Wayo · Unravelling the evolution of gene regulatory programmes driven by transposable elements",
+      "ru": "Руководитель · MATSUSHIMA, Wayo"
+    },
+    {
+      "name": "Individual Biology Unit",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/torii/",
+      "en": "TORII, Kotaro · Decoding Individuality in a Single Life Course with Live-cell Transcriptomics",
+      "ru": "Руководитель · TORII, Kotaro"
+    },
+    {
+      "name": "Physics and Cell Biology Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/shimamoto/",
+      "en": "SHIMAMOTO, Yuta · Molecular and cellular biophysics dissecting chromosome dynamics regulation",
+      "ru": "Руководитель · SHIMAMOTO, Yuta"
+    },
+    {
+      "name": "Evolutionary Genetics Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/Akashi/",
+      "en": "AKASHI, Hiroshi · Population genetics and genome evolution",
+      "ru": "Руководитель · AKASHI, Hiroshi"
+    },
+    {
+      "name": "DNA Data Analysis Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/ikeo/",
+      "en": "IKEO, Kazuho · Study for molecular evolution using genome sequence and gene expression",
+      "ru": "Руководитель · IKEO, Kazuho"
+    },
+    {
+      "name": "Chromosome Biochemistry Laboratory",
+      "url": "https://www.nig.ac.jp/en/researchers/laboratories/Murayama/",
+      "en": "MURAYAMA, Yasuto · Uncovering the molecular mechanisms underlying chromosome function through biochemical reconstitution",
+      "ru": "Руководитель · MURAYAMA, Yasuto"
+    }
+  ]
 }

@@ -212,3 +212,15 @@ body:has(#detail[open]) { overflow: hidden; }
 .detail-bar-actions { display: flex; align-items: center; gap: 8px; }
 @media (max-width: 700px) { .catalog-nav { display: none; } }
 @media (max-width: 465px) { .brand > span:last-child { display: none; } }
+
+.lab-search {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px 12px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: .9rem;
+}
+.research-card:focus-within { border-color: var(--purple); }
+.research-card h4 a::after { content: ' ↗'; }

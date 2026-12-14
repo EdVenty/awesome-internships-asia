@@ -69,5 +69,235 @@
   ],
   "researchSources": [
     1
+  ],
+  "labs": [
+    {
+      "name": "Imperfect Information Learning Team",
+      "url": "https://aip.riken.jp/labs/math_intel/imperfect_inf_learn/",
+      "en": "Team lead · Masashi Sugiyama (Ph.D.)",
+      "ru": "Руководитель · Masashi Sugiyama (Ph.D.)"
+    },
+    {
+      "name": "Dynamical Systems Learning Team",
+      "url": "https://aip.riken.jp/labs/math_intel/struct_learn/",
+      "en": "Team lead · Yoshinobu Kawahara (Ph.D.)",
+      "ru": "Руководитель · Yoshinobu Kawahara (Ph.D.)"
+    },
+    {
+      "name": "Tensor Learning Team",
+      "url": "https://aip.riken.jp/labs/math_intel/tensor_learn/",
+      "en": "Team lead · Qibin Zhao (Ph.D.)",
+      "ru": "Руководитель · Qibin Zhao (Ph.D.)"
+    },
+    {
+      "name": "Succinct Information Processing Team",
+      "url": "https://aip.riken.jp/labs/math_intel/succinct_inf_process/",
+      "en": "Team lead · Yasuo Tabei (Ph.D.)",
+      "ru": "Руководитель · Yasuo Tabei (Ph.D.)"
+    },
+    {
+      "name": "Deep Learning Theory Team",
+      "url": "https://aip.riken.jp/labs/math_intel/deep_learn_theory/",
+      "en": "Team lead · Taiji Suzuki (Ph.D.)",
+      "ru": "Руководитель · Taiji Suzuki (Ph.D.)"
+    },
+    {
+      "name": "Computational Learning Theory Team",
+      "url": "https://aip.riken.jp/labs/math_intel/comput_learn_theory/",
+      "en": "Team lead · Kohei Hatano (Ph.D.)",
+      "ru": "Руководитель · Kohei Hatano (Ph.D.)"
+    },
+    {
+      "name": "Causal Inference Team",
+      "url": "https://aip.riken.jp/labs/math_intel/cause_infer/",
+      "en": "Team lead · Shohei Shimizu (Ph.D.)",
+      "ru": "Руководитель · Shohei Shimizu (Ph.D.)"
+    },
+    {
+      "name": "Adaptive Bayesian Intelligence Team",
+      "url": "https://aip.riken.jp/labs/math_intel/approx_bayes_infer/",
+      "en": "Team lead · Mohammad Emtiyaz Khan (Ph.D.)",
+      "ru": "Руководитель · Mohammad Emtiyaz Khan (Ph.D.)"
+    },
+    {
+      "name": "Continuous Optimization Team",
+      "url": "https://aip.riken.jp/labs/math_intel/continuous_optimize/",
+      "en": "Team lead · Akiko Takeda (Ph.D.)",
+      "ru": "Руководитель · Akiko Takeda (Ph.D.)"
+    },
+    {
+      "name": "Mathematical Science Team",
+      "url": "https://aip.riken.jp/labs/math_intel/math_sci/",
+      "en": "Team lead · Kenichi Bannai (D.Math.Sci.)",
+      "ru": "Руководитель · Kenichi Bannai (D.Math.Sci.)"
+    },
+    {
+      "name": "Business and Economic Information Fusion Analysis Team",
+      "url": "https://aip.riken.jp/labs/math_intel/bus_econ_inf_fusion_anl/",
+      "en": "Team lead · Takahiro Hoshino (Ph.D.)",
+      "ru": "Руководитель · Takahiro Hoshino (Ph.D.)"
+    },
+    {
+      "name": "AI Safety and Reliability Unit",
+      "url": "https://aip.riken.jp/labs/math_intel/ai_saf_rely/",
+      "en": "Team lead · Hiromi Arai (Ph.D.)",
+      "ru": "Руководитель · Hiromi Arai (Ph.D.)"
+    },
+    {
+      "name": "High-Dimensional Structure Theory Team",
+      "url": "https://aip.riken.jp/labs/math_intel/highdim_cause_anl/",
+      "en": "Team lead · Masaaki Imaizumi (Ph.D.)",
+      "ru": "Руководитель · Masaaki Imaizumi (Ph.D.)"
+    },
+    {
+      "name": "Sequential Decision Making Team",
+      "url": "https://aip.riken.jp/labs/math_intel/seq_decision_making/",
+      "en": "Team lead · Shinji Ito (Ph.D.)",
+      "ru": "Руководитель · Shinji Ito (Ph.D.)"
+    },
+    {
+      "name": "Uncertainty Quantification Team",
+      "url": "https://aip.riken.jp/labs/math_intel/uncertainty_quantification/",
+      "en": "Team lead · Futoshi Futami (Ph.D.)",
+      "ru": "Руководитель · Futoshi Futami (Ph.D.)"
+    },
+    {
+      "name": "Information Statistical Mechanics and Dynamics Team",
+      "url": "https://aip.riken.jp/labs/math_intel/information_statistical_mechanics_dynamics/",
+      "en": "Team lead · Ayaka Sakata (Ph.D.)",
+      "ru": "Руководитель · Ayaka Sakata (Ph.D.)"
+    },
+    {
+      "name": "Computational Social Choice Team",
+      "url": "https://aip.riken.jp/labs/math_intel/computational_social_choice/",
+      "en": "Team lead · Ayumi Igarashi (Ph.D.)",
+      "ru": "Руководитель · Ayumi Igarashi (Ph.D.)"
+    },
+    {
+      "name": "AI Medical Engineering Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/cancer_transl/",
+      "en": "Team lead · Ryuji Hamamoto (Ph.D.)",
+      "ru": "Руководитель · Ryuji Hamamoto (Ph.D.)"
+    },
+    {
+      "name": "Molecular Informatics Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/mol_inf/",
+      "en": "Team lead · Koji Tsuda (Ph.D.)",
+      "ru": "Руководитель · Koji Tsuda (Ph.D.)"
+    },
+    {
+      "name": "Cognitive Behavioral Assistive Technology Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/cogn_behav_assist_tech/",
+      "en": "Team lead · Mihoko Otake (Ph.D.)",
+      "ru": "Руководитель · Mihoko Otake (Ph.D.)"
+    },
+    {
+      "name": "Disaster Resilience Science Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/disaster_resilience/",
+      "en": "Team lead · Naonori Ueda (Ph.D.)",
+      "ru": "Руководитель · Naonori Ueda (Ph.D.)"
+    },
+    {
+      "name": "Multimodal Visual Intelligence Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/robo_infrastruct_mange/",
+      "en": "Team lead · Takayuki Okatani (Ph.D.)",
+      "ru": "Руководитель · Takayuki Okatani (Ph.D.)"
+    },
+    {
+      "name": "Data-Driven Experimental Design Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/datadrive_biomed/",
+      "en": "Team lead · Ichiro Takeuchi (Ph.D.)",
+      "ru": "Руководитель · Ichiro Takeuchi (Ph.D.)"
+    },
+    {
+      "name": "Statistical Genetics Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/stat_genet/",
+      "en": "Team lead · Gen Tamiya (Ph.D.)",
+      "ru": "Руководитель · Gen Tamiya (Ph.D.)"
+    },
+    {
+      "name": "Biomedical Spatial Science Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/pathol_inf/",
+      "en": "Team lead · Yoichiro Yamamoto (M.D., Ph.D.)",
+      "ru": "Руководитель · Yoichiro Yamamoto (M.D., Ph.D.)"
+    },
+    {
+      "name": "Natural Language Understanding Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/nat_lang_understand/",
+      "en": "Team lead · Kentaro Inui (Ph.D.)",
+      "ru": "Руководитель · Kentaro Inui (Ph.D.)"
+    },
+    {
+      "name": "Geoinformatics Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/geoinf/",
+      "en": "Team lead · Naoto Yokoya (Ph.D.)",
+      "ru": "Руководитель · Naoto Yokoya (Ph.D.)"
+    },
+    {
+      "name": "Music Information Intelligence Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/music_inf_intell/",
+      "en": "Team lead · Masatoshi Hamanaka (Ph.D.)",
+      "ru": "Руководитель · Masatoshi Hamanaka (Ph.D.)"
+    },
+    {
+      "name": "Computational Physics Machine Learning Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/computational_physics_machine_learning/",
+      "en": "Team lead · Takaharu Yaguchi (Ph.D.)",
+      "ru": "Руководитель · Takaharu Yaguchi (Ph.D.)"
+    },
+    {
+      "name": "Statistical Astrophysics Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/statistical_astrophysics/",
+      "en": "Team lead · Naoki Yoshida (Ph.D.)",
+      "ru": "Руководитель · Naoki Yoshida (Ph.D.)"
+    },
+    {
+      "name": "Chemical Reaction Informatics Team",
+      "url": "https://aip.riken.jp/labs/domain_intel/chemical_reaction_informatics/",
+      "en": "Team lead · Ichigaku Takigawa (D.Eng.)",
+      "ru": "Руководитель · Ichigaku Takigawa (D.Eng.)"
+    },
+    {
+      "name": "Real-World Intelligence Team",
+      "url": "https://aip.riken.jp/labs/phys_intel/real_world_intel/",
+      "en": "Team lead · Tatsuya Harada (Ph.D.)",
+      "ru": "Руководитель · Tatsuya Harada (Ph.D.)"
+    },
+    {
+      "name": "AI Security and Privacy Team",
+      "url": "https://aip.riken.jp/labs/phys_intel/ai_sec_privacy/",
+      "en": "Team lead · Jun Sakuma (Ph.D.)",
+      "ru": "Руководитель · Jun Sakuma (Ph.D.)"
+    },
+    {
+      "name": "Robot Learning Team",
+      "url": "https://aip.riken.jp/labs/phys_intel/robot_learning/",
+      "en": "Team lead · Takayuki Osa (Ph.D.)",
+      "ru": "Руководитель · Takayuki Osa (Ph.D.)"
+    },
+    {
+      "name": "Robot System Team",
+      "url": "https://aip.riken.jp/labs/phys_intel/robot_system/",
+      "en": "Team lead · Kei Okada (D.Eng.)",
+      "ru": "Руководитель · Kei Okada (D.Eng.)"
+    },
+    {
+      "name": "AI Computing Team",
+      "url": "https://aip.riken.jp/labs/phys_intel/ai_computing/",
+      "en": "Team lead · Shinya Takamaeda (D.Eng.)",
+      "ru": "Руководитель · Shinya Takamaeda (D.Eng.)"
+    },
+    {
+      "name": "3D Environmental Information Understanding Team",
+      "url": "https://aip.riken.jp/labs/phys_intel/3d_environmental_information_understanding/",
+      "en": "Team lead · Asako Kanezaki (Ph.D.)",
+      "ru": "Руководитель · Asako Kanezaki (Ph.D.)"
+    },
+    {
+      "name": "Explainable AI Team",
+      "url": "https://aip.riken.jp/labs/phys_intel/explainable_ai/",
+      "en": "Team lead · Hitomi Yanaka (D.Eng.)",
+      "ru": "Руководитель · Hitomi Yanaka (D.Eng.)"
+    }
   ]
 }

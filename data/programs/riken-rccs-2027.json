@@ -113,16 +113,238 @@
   ],
   "labs": [
     {
-      "name": "Complex Phenomena Unified Simulation Research Team",
-      "url": "https://www.r-ccs.riken.jp/en/research/labs/cpusrt/index.html",
-      "ru": "Команда Макото Цубокуры: моделирование сложных течений и аэродинамики транспорта со сложной геометрией. Допуск бакалавра уточни у R-CCS.",
-      "en": "Makoto Tsubokura’s team works on complex flows and vehicle aerodynamics with complex geometries. Confirm undergraduate eligibility with R-CCS."
+      "name": "Processor Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Kentaro Sano · No. 1",
+      "ru": "Руководитель · Kentaro Sano · № 1"
+    },
+    {
+      "name": "Large-scale Parallel Numerical Computing Technology Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Toshiyuki Imamura · No. 2",
+      "ru": "Руководитель · Toshiyuki Imamura · № 2"
+    },
+    {
+      "name": "Next Generation High Performance Architecture Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Masaaki Kondo · No. 3",
+      "ru": "Руководитель · Masaaki Kondo · № 3"
     },
     {
       "name": "High Performance Big Data Research Team",
       "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
       "ru": "Команда Кэнто Сато: производительность крупных симуляций, обработка данных и глубокое обучение. В списке не указана минимальная степень.",
       "en": "Kento Sato’s team studies performance of large-scale simulations, data processing and deep learning. The roster does not specify a minimum degree."
+    },
+    {
+      "name": "High Performance Artificial Intelligence Systems Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Mohamed Wahib · No. 5",
+      "ru": "Руководитель · Mohamed Wahib · № 5"
+    },
+    {
+      "name": "Supercomputing Performance Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Jens Domke · No. 6",
+      "ru": "Руководитель · Jens Domke · № 6"
+    },
+    {
+      "name": "Large-Scale Digital Twin Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Hirozumi Yamaguchi · No. 7",
+      "ru": "Руководитель · Hirozumi Yamaguchi · № 7"
+    },
+    {
+      "name": "High Performance Cloud Systems and Secure Software Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Atsuko Takefusa · No. 8",
+      "ru": "Руководитель · Atsuko Takefusa · № 8"
+    },
+    {
+      "name": "Field Theory Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Yasumichi Aoki · No. 9",
+      "ru": "Руководитель · Yasumichi Aoki · № 9"
+    },
+    {
+      "name": "Discrete Event Simulation Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Nobuyasu Ito · No. 10",
+      "ru": "Руководитель · Nobuyasu Ito · № 10"
+    },
+    {
+      "name": "Computational Molecular Science Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Takahito Nakajima · No. 11",
+      "ru": "Руководитель · Takahito Nakajima · № 11"
+    },
+    {
+      "name": "Computational Materials Science Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Seiji Yunoki · No. 12",
+      "ru": "Руководитель · Seiji Yunoki · № 12"
+    },
+    {
+      "name": "Computational Biophysics Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Yuji Sugita · No. 13",
+      "ru": "Руководитель · Yuji Sugita · № 13"
+    },
+    {
+      "name": "Computational Climate Science Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
+      "en": "Lead · Hirofumi Tomita · No. 14",
+      "ru": "Руководитель · Hirofumi Tomita · № 14"
+    },
+    {
+      "name": "Complex Phenomena Unified Simulation Research Team",
+      "url": "https://www.r-ccs.riken.jp/en/research/labs/cpusrt/index.html",
+      "ru": "Команда Макото Цубокуры: моделирование сложных течений и аэродинамики транспорта со сложной геометрией. Допуск бакалавра уточни у R-CCS.",
+      "en": "Makoto Tsubokura’s team works on complex flows and vehicle aerodynamics with complex geometries. Confirm undergraduate eligibility with R-CCS."
+    },
+    {
+      "name": "Data Assimilation Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Takemasa Miyoshi · No. 16",
+      "ru": "Руководитель · Takemasa Miyoshi · № 16"
+    },
+    {
+      "name": "Computational Structural Biology Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Florence Tama · No. 17",
+      "ru": "Руководитель · Florence Tama · № 17"
+    },
+    {
+      "name": "Computational Disaster Mitigation and Reduction Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Hirofumi Tomita · No. 18",
+      "ru": "Руководитель · Hirofumi Tomita · № 18"
+    },
+    {
+      "name": "Digital Materials Science Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Shinji Tsuneyuki · No. 19",
+      "ru": "Руководитель · Shinji Tsuneyuki · № 19"
+    },
+    {
+      "name": "Facility Operations and Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Shin'ichi Miura · No. 20",
+      "ru": "Руководитель · Shin'ichi Miura · № 20"
+    },
+    {
+      "name": "System Operations and Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Yuji Iguchi · No. 21",
+      "ru": "Руководитель · Yuji Iguchi · № 21"
+    },
+    {
+      "name": "Software Development Technology Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Hitoshi Murai · No. 22",
+      "ru": "Руководитель · Hitoshi Murai · № 22"
+    },
+    {
+      "name": "Data Integration Technology Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Toshihiko Kai · No. 23",
+      "ru": "Руководитель · Toshihiko Kai · № 23"
+    },
+    {
+      "name": "Advanced Operation Technologies Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Keiji Yamamoto · No. 24",
+      "ru": "Руководитель · Keiji Yamamoto · № 24"
+    },
+    {
+      "name": "HPC- and AI-driven Drug Development Platform Division",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Yasushi Okuno · No. 25",
+      "ru": "Руководитель · Yasushi Okuno · № 25"
+    },
+    {
+      "name": "Quantum-HPC Hybrid Software Environment Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Miwako Tsuji · No. 26",
+      "ru": "Руководитель · Miwako Tsuji · № 26"
+    },
+    {
+      "name": "Quantum Computing Simulation Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Nobuyasu Ito · No. 27",
+      "ru": "Руководитель · Nobuyasu Ito · № 27"
+    },
+    {
+      "name": "Quantum-HPC Hybrid Platform Operations Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=2",
+      "en": "Lead · Shin'ichi Miura · No. 28",
+      "ru": "Руководитель · Shin'ichi Miura · № 28"
+    },
+    {
+      "name": "AI for Science Foundation Model Research Team",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Rio Yokota · No. 29",
+      "ru": "Руководитель · Rio Yokota · № 29"
+    },
+    {
+      "name": "Learning Optimization Platform Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Mohamed Wahib · No. 30",
+      "ru": "Руководитель · Mohamed Wahib · № 30"
+    },
+    {
+      "name": "Data Management Platform Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Kento Sato · No. 31",
+      "ru": "Руководитель · Kento Sato · № 31"
+    },
+    {
+      "name": "Advanced AI Device Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Kentaro Sano · No. 32",
+      "ru": "Руководитель · Kentaro Sano · № 32"
+    },
+    {
+      "name": "AI Development Computing Environment Operation Technologies Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Shin'ichi Miura · No. 33",
+      "ru": "Руководитель · Shin'ichi Miura · № 33"
+    },
+    {
+      "name": "Life and Medical Science Application Interface Platform Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Yasuhiro Matsunaga · No. 34",
+      "ru": "Руководитель · Yasuhiro Matsunaga · № 34"
+    },
+    {
+      "name": "Materials Science Application Interface Platform Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · William Dawson · No. 35",
+      "ru": "Руководитель · William Dawson · № 35"
+    },
+    {
+      "name": "Next-Generation HPC Infrastructure System Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Kentaro Sano · No. 36",
+      "ru": "Руководитель · Kentaro Sano · № 36"
+    },
+    {
+      "name": "Next-Generation HPC Application Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Yasumichi Aoki · No. 37",
+      "ru": "Руководитель · Yasumichi Aoki · № 37"
+    },
+    {
+      "name": "Next-Generation HPC Operation Technologies Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Keiji Yamamoto · No. 38",
+      "ru": "Руководитель · Keiji Yamamoto · № 38"
+    },
+    {
+      "name": "Advanced HPC Technologies Development Unit",
+      "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+      "en": "Lead · Kento Sato · No. 39",
+      "ru": "Руководитель · Kento Sato · № 39"
     }
   ]
 }

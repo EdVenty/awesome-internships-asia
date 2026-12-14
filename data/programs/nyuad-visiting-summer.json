@@ -71,5 +71,163 @@
   "deadline": "2027-02-15",
   "time": "17:00",
   "zone": "GST (UTC+4)",
-  "fundingLabel": "USD 150 в неделю и жильё по условиям"
+  "fundingLabel": "USD 150 в неделю и жильё по условиям",
+  "labs": [
+    {
+      "name": "al Mawrid Arab Center for the Study of Art",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/arts-and-humanities/faculty/salwa-mikdadi.html",
+      "en": "Salwa Mikdadi · History of Modern Art of the Arab World",
+      "ru": "Salwa Mikdadi · Проекты: History of Modern Art of the Arab World"
+    },
+    {
+      "name": "Open Gulf",
+      "url": "https://opengulf.github.io/",
+      "en": "David Wrisley · Historical Geographical and Environmental Data About the Arabian Gulf • Transcribing and Correcting Machine-generated Transcriptions",
+      "ru": "David Wrisley · Проекты: Historical Geographical and Environmental Data About the Arabian Gulf • Transcribing and Correcting Machine-generated Transcriptions"
+    },
+    {
+      "name": "CITIES",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/center-for-interacting-urban-networks.html",
+      "en": "Jose Balsa-Barreiro, Muhammad Shafique · Cartographic Modeling in Cities Using Spatial Syntax Techniques • Machine Learning Security",
+      "ru": "Jose Balsa-Barreiro, Muhammad Shafique · Проекты: Cartographic Modeling in Cities Using Spatial Syntax Techniques • Machine Learning Security"
+    },
+    {
+      "name": "Applied Interactive Multimedia",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/aim.html",
+      "en": "Mohamad Eid · Cognitive Brain-Computer Interaction • Supernumerary Robotic Limbs (SRLs)",
+      "ru": "Mohamad Eid · Проекты: Cognitive Brain-Computer Interaction • Supernumerary Robotic Limbs (SRLs)"
+    },
+    {
+      "name": "Communications Theory Lab",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/qurrat-ul-ain-nadeem.html",
+      "en": "Qurrat-Ul-Ain Nadeem · 6G and Beyond Terrestrial Networks",
+      "ru": "Qurrat-Ul-Ain Nadeem · Проекты: 6G and Beyond Terrestrial Networks"
+    },
+    {
+      "name": "The Advanced Microfluidics and Microdevices Laboratory",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/advanced-microfluidics-and-microdevices-laboratory.html",
+      "en": "Mohammad Qasaimeh · Microfluidics for Biology and Life Sciences",
+      "ru": "Mohammad Qasaimeh · Проекты: Microfluidics for Biology and Life Sciences"
+    },
+    {
+      "name": "Ramadi Lab for Advanced Neuroengineering and Translational Medicine",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/laboratory-for-advanced-neuroengineering-and-translational-medic.html",
+      "en": "Khalil Ramadi · Development of New Technologies for Neuromodulation",
+      "ru": "Khalil Ramadi · Проекты: Development of New Technologies for Neuromodulation"
+    },
+    {
+      "name": "The Vijay Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/the-vijay-lab.html",
+      "en": "Vijayavenkataraman Sanjairaj · 3D Printing and Bioprinting",
+      "ru": "Vijayavenkataraman Sanjairaj · Проекты: 3D Printing and Bioprinting"
+    },
+    {
+      "name": "eBrain Lab",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/muhammad-shafique.html",
+      "en": "Muhammad Shafique · Designing an Edge AI-based Advanced Driver Assistance System Using Smart Mobile Phones • Developing Tiny Machine Learning Algorithms for Wearable Healthcare • Implementing Tiny Machine Learning Algorithms for Autonomous Mobile Robots",
+      "ru": "Muhammad Shafique · Проекты: Designing an Edge AI-based Advanced Driver Assistance System Using Smart Mobile Phones • Developing Tiny Machine Learning Algorithms for Wearable Healthcare • Implementing Tiny Machine Learning Algorithms for Autonomous Mobile Robots"
+    },
+    {
+      "name": "Micro- and Nanoscale Bioengineering Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/micro-and-nanoscale-bioengineering-lab.html",
+      "en": "Rafael Song · A Biomimetic Design of Marine Iguana's Salt Gland",
+      "ru": "Rafael Song · Проекты: A Biomimetic Design of Marine Iguana's Salt Gland"
+    },
+    {
+      "name": "Khalil Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/khalil-lab.html",
+      "en": "Safiya Khalil · Porous Materials for Remediation • Synthesis and Characterization of Porous Materials • Comparative Analysis of Machine Learning Architectures for Chemical Data Modeling",
+      "ru": "Safiya Khalil · Проекты: Porous Materials for Remediation • Synthesis and Characterization of Porous Materials • Comparative Analysis of Machine Learning Architectures for Chemical Data Modeling"
+    },
+    {
+      "name": "Amatov Lab",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/tynchtyk-amatov.html",
+      "en": "Tynchtyk Amatov · Organic Synthesis and Catalysis Using Persistent Nitrogen-centered Radicals",
+      "ru": "Tynchtyk Amatov · Проекты: Organic Synthesis and Catalysis Using Persistent Nitrogen-centered Radicals"
+    },
+    {
+      "name": "Center for Astrophysics and Space Science , Space Exploration Laboratory",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/center-for-astrophysics-and-space-science.html",
+      "en": "Dimitra Atri · Center for Astrophysics and Space Science",
+      "ru": "Dimitra Atri · Проекты: Center for Astrophysics and Space Science"
+    },
+    {
+      "name": "Marine Biology Lab",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/john-burt.html",
+      "en": "John Burt · Research Assistantship on Sustainable Coastal Urbanization and Environmental Change",
+      "ru": "John Burt · Проекты: Research Assistantship on Sustainable Coastal Urbanization and Environmental Change"
+    },
+    {
+      "name": "Kirmizialtin Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/kirmizialtin-lab.html",
+      "en": "Serdal Kirmizialtin · Computational Modeling of RNA",
+      "ru": "Serdal Kirmizialtin · Проекты: Computational Modeling of RNA"
+    },
+    {
+      "name": "Smart Materials Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/smart-materials-lab-sml.html",
+      "en": "Panče Naumov · Advanced Sensing and Analysis Systems for Petroleomics (Oil and Gas) Applications • Smart Materials",
+      "ru": "Panče Naumov · Проекты: Advanced Sensing and Analysis Systems for Petroleomics (Oil and Gas) Applications • Smart Materials"
+    },
+    {
+      "name": "Center for Brain and Health",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/bas-rokers.html",
+      "en": "Bas Rokers · Data Collection and Data Analysis in Cognition and Perception Projects",
+      "ru": "Bas Rokers · Проекты: Data Collection and Data Analysis in Cognition and Perception Projects"
+    },
+    {
+      "name": "Center of AI and Robotics (CAIR) and Social Machines and RoboTics (SMART) Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/center-for-artificial-intelligence-and-robotics.html",
+      "en": "Hanan Salam · Advancing Social Artificial Intelligence with LLMs and VLMs",
+      "ru": "Hanan Salam · Проекты: Advancing Social Artificial Intelligence with LLMs and VLMs"
+    },
+    {
+      "name": "Center for Quantum and Topological Systems",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/cqts.html",
+      "en": "Hisham Sati · Controlling electronic properties and quantum entanglement in topological insulators",
+      "ru": "Hisham Sati · Проекты: Controlling electronic properties and quantum entanglement in topological insulators"
+    },
+    {
+      "name": "Sreenivasan Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/sreenivasan-lab.html",
+      "en": "Kartik Sreenivasan · Working Memory and Uncertainty",
+      "ru": "Kartik Sreenivasan · Проекты: Working Memory and Uncertainty"
+    },
+    {
+      "name": "Teaching, Learning, and Development Lab",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/teaching-learning-and-development-lab.html",
+      "en": "Antje von Suchodoletz · Situated Learning Ecosystems • Investigating the Impact of a Reading Intervention on Parental and Early Childhood Outcomes on Syrian Refugee Families",
+      "ru": "Antje von Suchodoletz · Проекты: Situated Learning Ecosystems • Investigating the Impact of a Reading Intervention on Parental and Early Childhood Outcomes on Syrian Refugee Families"
+    },
+    {
+      "name": "Materials NMR Lab",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/brijith-thomas.html",
+      "en": "Brijith Thomas · PEI-Impregnated Silica Model System to Study the Mechanism of CO2 Adsorption Using Solid-state NMR",
+      "ru": "Brijith Thomas · Проекты: PEI-Impregnated Silica Model System to Study the Mechanism of CO2 Adsorption Using Solid-state NMR"
+    },
+    {
+      "name": "Trabolsi Research Group",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/trabolsi-research-group.html",
+      "en": "Ali Trabolsi · Adsorptive Removal of Emerging Contaminants from Water Using Functionalized Covalent Organic Frameworks (COFs)",
+      "ru": "Ali Trabolsi · Проекты: Adsorptive Removal of Emerging Contaminants from Water Using Functionalized Covalent Organic Frameworks (COFs)"
+    },
+    {
+      "name": "Public Health Research Center",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/public-health-research-center.html",
+      "en": "Amar Ahmad · Statistical Machine Learning, UAE Healthy Future Study • UAE Healthy Future Study • Computational Public Health (Open-Source R Packages)",
+      "ru": "Amar Ahmad · Проекты: Statistical Machine Learning, UAE Healthy Future Study • UAE Healthy Future Study • Computational Public Health (Open-Source R Packages)"
+    },
+    {
+      "name": "Political Science",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/social-science/faculty/omer-faruk-orsun.html",
+      "en": "Professor Omer Faruk Orsun · Political Science",
+      "ru": "Professor Omer Faruk Orsun · Проекты: Political Science"
+    },
+    {
+      "name": "Equbal Research Lab",
+      "url": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/asif-equbal.html",
+      "en": "Asif Equbal · Molecular Synthesis, Characterization, and Quantum Sensing Applications • Quantum-Inspired Machine Learning for Spin-Based Quantum Processors • Engineering Materials for Future Quantum Technology •  Quantum Sensing Using Nitrogen-Vacancy (NV) Centers in Diamond",
+      "ru": "Asif Equbal · Проекты: Molecular Synthesis, Characterization, and Quantum Sensing Applications • Quantum-Inspired Machine Learning for Spin-Based Quantum Processors • Engineering Materials for Future Quantum Technology •  Quantum Sensing Using Nitrogen-Vacancy (NV) Centers in Diamond"
+    }
+  ]
 }

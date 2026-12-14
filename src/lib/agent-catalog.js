@@ -94,6 +94,14 @@ export function agentCatalog(site, locale) {
       if (value) lines.push('', `### ${label}`, '', value);
     }
 
+    if (program.labs?.length) {
+      lines.push('', `### ${t.labDirectory}`, '');
+      for (const lab of program.labs) {
+        const name = lab.url ? `[${lab.name}](${lab.url})` : lab.name;
+        lines.push(`- ${name} — ${lab[locale]}`);
+      }
+    }
+
     lines.push('', `### ${t.checklist}`, '');
     for (const step of program.checklist) {
       lines.push(`- ${step[locale]}`);

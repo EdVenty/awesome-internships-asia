@@ -21,11 +21,16 @@
     {
       "url": "https://www.icems.kyoto-u.ac.jp/en/join/internship/",
       "label": "Официальная страница программы"
+    },
+    {
+      "label": "iCeMS · Руководители групп",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/#people-pi"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "Official program page",
+      "iCeMS · Principal investigators"
     ],
     "city": "Kyoto",
     "period": "Next intake dates are pending.",
@@ -59,6 +64,101 @@
       "id": "submit",
       "ru": "Подай по инструкции внешнего маршрута",
       "en": "Apply through the external route"
+    }
+  ],
+  "researchSources": [
+    1
+  ],
+  "labs": [
+    {
+      "name": "Daishi Fujita",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1428/",
+      "en": "Supramolecular Chemistry, Chemical Biology",
+      "ru": "Направление · Supramolecular Chemistry, Chemical Biology"
+    },
+    {
+      "name": "Aiko Fukazawa",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1427/",
+      "en": "Physical Organic Chemistry, Organic Synthesis",
+      "ru": "Направление · Physical Organic Chemistry, Organic Synthesis"
+    },
+    {
+      "name": "Shuhei Furukawa",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1426/",
+      "en": "Chemistry of Molecular Assemblies",
+      "ru": "Направление · Chemistry of Molecular Assemblies"
+    },
+    {
+      "name": "Yusuke Himeoka",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/11734/",
+      "en": "Theoretical Biology",
+      "ru": "Направление · Theoretical Biology"
+    },
+    {
+      "name": "Tomoko Inose",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/11272/",
+      "en": "Photo Chemistry, Nano Photonics",
+      "ru": "Направление · Photo Chemistry, Nano Photonics"
+    },
+    {
+      "name": "Mineko Kengaku",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1423/",
+      "en": "Developmental Biology of Nervous System",
+      "ru": "Направление · Developmental Biology of Nervous System"
+    },
+    {
+      "name": "Susumu Kitagawa",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1422/",
+      "en": "Inorganic Chemistry, Chemistry of Coordination Space",
+      "ru": "Направление · Inorganic Chemistry, Chemistry of Coordination Space"
+    },
+    {
+      "name": "Ganesh Pandian Namasivayam",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1419/",
+      "en": "Bio-inspired Therapeutics, Epigenetics",
+      "ru": "Направление · Bio-inspired Therapeutics, Epigenetics"
+    },
+    {
+      "name": "Daniel K Nomura",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/11328/",
+      "en": "Chemical biology, drug discovery",
+      "ru": "Направление · Chemical biology, drug discovery"
+    },
+    {
+      "name": "Ken-ichi Otake",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/11898/",
+      "en": "Solid-state chemistry, Porous materials",
+      "ru": "Направление · Solid-state chemistry, Porous materials"
+    },
+    {
+      "name": "Daniel Packwood",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1418/",
+      "en": "Applied Mathematics, Theoretical Chemistry",
+      "ru": "Направление · Applied Mathematics, Theoretical Chemistry"
+    },
+    {
+      "name": "Easan Sivaniah",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1417/",
+      "en": "Clean Technology",
+      "ru": "Направление · Clean Technology"
+    },
+    {
+      "name": "Jun Suzuki",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1415/",
+      "en": "Medical Biochemistry, Cell Membrane Biology",
+      "ru": "Направление · Medical Biochemistry, Cell Membrane Biology"
+    },
+    {
+      "name": "Fuyuhiko Tamanoi",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1413/",
+      "en": "Nanoparticles and Cancer Therapy",
+      "ru": "Направление · Nanoparticles and Cancer Therapy"
+    },
+    {
+      "name": "Motonari Uesugi",
+      "url": "https://www.icems.kyoto-u.ac.jp/en/people/1430/",
+      "en": "Chemical Biology",
+      "ru": "Направление · Chemical Biology"
     }
   ]
 }

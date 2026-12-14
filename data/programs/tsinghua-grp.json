@@ -11,6 +11,14 @@
   ],
   "audienceLabel": "После 1 года бакалавриата, студенты старших ступеней",
   "tags": [
+    "Энергетика",
+    "Биология",
+    "Инженерия",
+    "Информатика",
+    "Материаловедение",
+    "Химия",
+    "Физика",
+    "Экология",
     "3D-графика",
     "Симуляция",
     "Робототехника",
@@ -19,7 +27,7 @@
   "period": "От 6 недель с 1 июня по 30 сентября 2027",
   "description": "Исследовательская работа в лаборатории Цинхуа под руководством преподавателя.",
   "eligibility": "Очное обучение за пределами материкового Китая. Как минимум один год бакалавриата к началу стажировки, GPA от 3,0/4,0 или эквивалент. На странице также указано ограничение по гражданству / постоянному резидентству материкового Китая.",
-  "research": "В перечне GRP есть группы по фотоэнергетике и хранению энергии (Solar Energy Conversion and Storage Laboratory), теории информации (Laboratory for Information Theory and Its Applications) и медицинскому ИИ (AIMS Laboratory). Группа Тао Ду занимается графикой, машинным обучением и робототехникой. Доступность сверяй с перечнем GRP и руководителем.",
+  "research": "В GRP участвуют 48 лабораторий из 25 подразделений. На странице каждой группы указаны темы исследований и контакты. Согласуй проект с руководителем до подачи заявки.",
   "languageType": "proof",
   "language": "Английский. В качестве подтверждения указаны, например, TOEFL от 78, IELTS от 6.0 или справка об обучении на английском. Китайский не требуется.",
   "costType": "free",
@@ -64,7 +72,7 @@
     "period": "At least 6 weeks between 1 June and 30 September 2027",
     "description": "A faculty-supervised research placement in a Tsinghua laboratory.",
     "eligibility": "Full-time enrolment outside mainland China, at least one undergraduate year completed by the start, and a GPA of 3.0/4.0 or equivalent. Review the mainland Chinese citizenship and permanent residency rules.",
-    "research": "The GRP roster includes the Solar Energy Conversion and Storage Laboratory, the Laboratory for Information Theory and Its Applications, and the AIMS Laboratory for medical AI. Tao Du’s IIIS group works on graphics, machine learning and robotics. Confirm availability against the GRP roster and with the supervisor.",
+    "research": "GRP lists 48 laboratories across 25 schools and departments. Open a group’s profile for research topics and contacts. Agree on a project with the supervisor before applying.",
     "language": "English is required. The program lists TOEFL 78, IELTS 6.0 or a medium-of-instruction certificate as examples. Chinese is optional.",
     "fundingLabel": "No tuition or application fee",
     "funding": "Tsinghua waives tuition and application fees. Participants cover other expenses.",
@@ -151,16 +159,296 @@
     }
   ],
   "researchSources": [
-    3,
-    2,
-    1
+    2
   ],
   "labs": [
     {
-      "name": "Tao Du · Institute for Interdisciplinary Information Sciences",
+      "name": "Rural Revitalization Center, Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2721.htm",
+      "en": "Rural architecture and low-carbon buildings · ZHANG Hong",
+      "ru": "Сельская архитектура и низкоуглеродное строительство · ZHANG Hong"
+    },
+    {
+      "name": "4S Cross-Disciplinary Research Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2719.htm",
+      "en": "Fiber-optic sensing and digital twins · GU Chen",
+      "ru": "Волоконно-оптические датчики и цифровые двойники · GU Chen"
+    },
+    {
+      "name": "Mobility Science (MoS) Lab at Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2892.htm",
+      "en": "Urban mobility and transport optimization · MO Baichuan",
+      "ru": "Городская мобильность и оптимизация транспорта · MO Baichuan"
+    },
+    {
+      "name": "Aerosol Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2709.htm",
+      "en": "Air pollution and climate change · JIANG Jingkun",
+      "ru": "Загрязнение воздуха и изменение климата · JIANG Jingkun"
+    },
+    {
+      "name": "Solid Waste Management and Resource Recovery Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2722.htm",
+      "en": "Battery and solar panel recycling · LI Jinhui",
+      "ru": "Переработка аккумуляторов и солнечных панелей · LI Jinhui"
+    },
+    {
+      "name": "Additive Manufacturing Futures Group",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2708.htm",
+      "en": "Metal 3D printing and X-ray imaging · ZHAO Cang",
+      "ru": "3D-печать металлами и рентгеновская визуализация · ZHAO Cang"
+    },
+    {
+      "name": "The ShuGuang Lab (SGLab)",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2699.htm",
+      "en": "Soft and collective robotics · LI Shuguang",
+      "ru": "Мягкая и коллективная робототехника · LI Shuguang"
+    },
+    {
+      "name": "Heat transfer and thermal system group",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2806.htm",
+      "en": "Heat transfer and thermal systems · JIANG Peixue",
+      "ru": "Теплообмен и тепловые системы · JIANG Peixue"
+    },
+    {
+      "name": "Tsinghua-BP Clean Energy Research and Education Centre",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2815.htm",
+      "en": "Clean energy systems · MA Linwei",
+      "ru": "Экологически чистая энергетика · MA Linwei"
+    },
+    {
+      "name": "The Emerging Transportation Solutions Laboratory of the School of Vehicle and Mobility",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2732.htm",
+      "en": "Transportation systems · QU Xiaobo",
+      "ru": "Транспортные системы · QU Xiaobo"
+    },
+    {
+      "name": "DC Research Center of Energy Internet Research Institute",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2723.htm",
+      "en": "DC power transmission · YU Zhanqing",
+      "ru": "Передача энергии постоянным током · YU Zhanqing"
+    },
+    {
+      "name": "Laboratory of AI and New Energy Power Equipment & Multi-Energy Microgrids",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2885.htm",
+      "en": "AI for energy equipment and microgrids · SUN Kai",
+      "ru": "ИИ для энергооборудования и микросетей · SUN Kai"
+    },
+    {
+      "name": "Solar Energy Conversion and Storage Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2886.htm",
+      "en": "High-efficiency solar cells · YI Chenyi",
+      "ru": "Высокоэффективные солнечные элементы · YI Chenyi"
+    },
+    {
+      "name": "Nanoscale Integrated Circuits and Systems Lab (NICS)",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2717.htm",
+      "en": "Nanoscale chip design · LI Xueqing",
+      "ru": "Проектирование наноэлектронных схем · LI Xueqing"
+    },
+    {
+      "name": "Laboratory for Information Theory and Its Applications",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2804.htm",
+      "en": "Information theory and applications · CHEN Wei",
+      "ru": "Прикладная теория информации · CHEN Wei"
+    },
+    {
+      "name": "The Power X Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2883.htm",
+      "en": "Power converters and analog circuits · LU Yan",
+      "ru": "Преобразователи энергии и аналоговые схемы · LU Yan"
+    },
+    {
+      "name": "Lab of Advanced BioPhotonic Devices",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2884.htm",
+      "en": "Biophotonic devices · SHENG Xing",
+      "ru": "Биофотонные устройства · SHENG Xing"
+    },
+    {
+      "name": "Theory and Blockchain Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2752.htm",
+      "en": "Theoretical computer science and blockchain · CHEN Jing",
+      "ru": "Теоретическая информатика и блокчейн · CHEN Jing"
+    },
+    {
+      "name": "Information Retrieval Lab at Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2781.htm",
+      "en": "Intelligent information retrieval · ZHANG Min",
+      "ru": "Интеллектуальный поиск информации · ZHANG Min"
+    },
+    {
+      "name": "Conversational AI, CoAI",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2814.htm",
+      "en": "Natural language processing and language models · HUANG Minlie",
+      "ru": "Обработка естественного языка и языковые модели · HUANG Minlie"
+    },
+    {
+      "name": "The laboratory of imaging and intelligent technology",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2703.htm",
+      "en": "Computational optics and bioimaging · DAI Qionghai",
+      "ru": "Вычислительная оптика и биовизуализация · DAI Qionghai"
+    },
+    {
+      "name": "Joint Laboratory on Unmanned Systems and Intelligent Equipment",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2893.htm",
+      "en": "Cooperative sensing and unmanned systems · FENG Shuo",
+      "ru": "Совместное восприятие среды и беспилотные системы · FENG Shuo"
+    },
+    {
+      "name": "Multiscale Interfacial Transport Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2779.htm",
+      "en": "Microfluidics and heat transfer · WANG Moran",
+      "ru": "Микрофлюидика и теплообмен · WANG Moran"
+    },
+    {
+      "name": "The Learning & Neural Systems Group",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2698.htm",
+      "en": "Machine learning, neural engineering and robotics · SUI Yanan",
+      "ru": "Машинное обучение, нейроинженерия и робототехника · SUI Yanan"
+    },
+    {
+      "name": "Laboratory of Photon-Phonon Co-driven Catalysis",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2714.htm",
+      "en": "Photon-phonon catalysis · TANG Junwang",
+      "ru": "Фотон-фононный катализ · TANG Junwang"
+    },
+    {
+      "name": "Design and Applications of Functional Porous Materials Towards Carbon Neutrality",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2715.htm",
+      "en": "Porous materials and microreactors · LIU Zhendong",
+      "ru": "Пористые материалы и микрореакторы · LIU Zhendong"
+    },
+    {
+      "name": "Ordos Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2731.htm",
+      "en": "Energy and fuel chemistry · WANG Xiaonan",
+      "ru": "Энергетика и химия топлива · WANG Xiaonan"
+    },
+    {
+      "name": "Condensed Matter Theory Group at Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2720.htm",
+      "en": "Quantum states and materials design · XU Yong",
+      "ru": "Квантовые состояния и разработка материалов · XU Yong"
+    },
+    {
+      "name": "Electrochemical Energy Storage & Ionic Device Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2724.htm",
+      "en": "Energy storage and ionic devices · ZHANG Yuegang",
+      "ru": "Накопление энергии и ионные устройства · ZHANG Yuegang"
+    },
+    {
+      "name": "Functional Organic Supramolecular Chemistry Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2823.htm",
+      "en": "Molecular carbons and supramolecular chemistry · GUO Qinghui",
+      "ru": "Молекулярные формы углерода и супрамолекулярная химия · GUO Qinghui"
+    },
+    {
+      "name": "Organometallic Chemistry and Synthesis Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2824.htm",
+      "en": "Organometallic chemistry and organic synthesis · ZHANG Shaoguang",
+      "ru": "Металлоорганическая химия и органический синтез · ZHANG Shaoguang"
+    },
+    {
+      "name": "YL Group",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2825.htm",
+      "en": "Molecular electronics · LI Yuan",
+      "ru": "Молекулярная электроника · LI Yuan"
+    },
+    {
+      "name": "Laboratory of Cell Biology and Biophysics",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2712.htm",
+      "en": "Cell and developmental biology · LIANG Xin",
+      "ru": "Клеточная биология и биология развития · LIANG Xin"
+    },
+    {
+      "name": "Global Change Hydrology Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2710.htm",
+      "en": "Hydrological extremes and water hazards · TANG Qiuhong",
+      "ru": "Экстремальные гидрологические явления и водные риски · TANG Qiuhong"
+    },
+    {
+      "name": "Lab of Plant Interaction: Climates, Ecosystems and Atmosphere",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2711.htm",
+      "en": "Plants, ecosystems and climate · WANG Han",
+      "ru": "Растения, экосистемы и климат · WANG Han"
+    },
+    {
+      "name": "Dr. Tao Du's group at Tsinghua IIIS",
       "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2706.htm",
-      "ru": "Группа по компьютерной графике, ИИ и робототехнике указана в списке GRP. Наличие места не подтверждено; перед подачей нужно согласие руководителя.",
-      "en": "The GRP roster lists this group for computer graphics, AI and robotics. A placement is not guaranteed; supervisor agreement is required before applying."
+      "en": "Computer graphics, machine learning and robotics · DU Tao",
+      "ru": "Компьютерная графика, машинное обучение и робототехника · DU Tao"
+    },
+    {
+      "name": "Computer Systems Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2791.htm",
+      "en": "AI safety, frameworks and agents · XU Wei",
+      "ru": "Безопасность ИИ, фреймворки и агенты · XU Wei"
+    },
+    {
+      "name": "Center for Data Governance",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2782.htm",
+      "en": "Data governance · ZHANG Kaiping",
+      "ru": "Управление данными · ZHANG Kaiping"
+    },
+    {
+      "name": "Global Health Intelligence & Innovation Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2801.htm",
+      "en": "AI for global health · TANG Kun",
+      "ru": "ИИ в глобальном здравоохранении · TANG Kun"
+    },
+    {
+      "name": "\"Education and Sustainable Development\" Research Group, School of Education, Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2718.htm",
+      "en": "Education and sustainable development · ZHONG Zhou",
+      "ru": "Образование и устойчивое развитие · ZHONG Zhou"
+    },
+    {
+      "name": "Chen Ligong Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2716.htm",
+      "en": "Solute carriers as drug targets · CHEN Ligong",
+      "ru": "Белки-переносчики как мишени лекарств · CHEN Ligong"
+    },
+    {
+      "name": "Laboratory of chemical biology",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2805.htm",
+      "en": "Live-cell imaging and drug discovery · CHU Ling",
+      "ru": "Визуализация живых клеток и поиск лекарств · CHU Ling"
+    },
+    {
+      "name": "Intelligent Media and Cognition Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2713.htm",
+      "en": "Computer vision and hypergraphs · GAO Yue",
+      "ru": "Компьютерное зрение и гиперграфы · GAO Yue"
+    },
+    {
+      "name": "Lab for Living Bioelectronics-Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2700.htm",
+      "en": "Living bioelectronics · DAI Xiaochuan",
+      "ru": "Биоэлектроника живых систем · DAI Xiaochuan"
+    },
+    {
+      "name": "Tsinghua AI for Medicine at Scale (AIMS) Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2702.htm",
+      "en": "Patient-centered medical AI · ZHOU Hongyu",
+      "ru": "Медицинский ИИ с фокусом на пациента · ZHOU Hongyu"
+    },
+    {
+      "name": "TREES-fuTuRE EcoSystems Lab",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2701.htm",
+      "en": "Ecosystem dynamics and ecohydrology · Matteo Convertino",
+      "ru": "Динамика экосистем и экогидрология · Matteo Convertino"
+    },
+    {
+      "name": "Smart Communication and Computing (SCC) Laboratory",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2707.htm",
+      "en": "Wireless networks and machine learning · DONG Yuhan",
+      "ru": "Беспроводные сети и машинное обучение · DONG Yuhan"
+    },
+    {
+      "name": "The Innovation Lab for Digital & Intelligent Offshore Floating Systems",
+      "url": "https://www.tsinghua.edu.cn/gjhz/info/1203/2733.htm",
+      "en": "Floating systems for marine renewables · LI Binbin",
+      "ru": "Плавучие системы морской возобновляемой энергетики · LI Binbin"
     }
   ],
   "checked": "2026-12-11"

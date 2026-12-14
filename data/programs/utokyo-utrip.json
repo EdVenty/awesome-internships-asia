@@ -138,5 +138,115 @@
   "researchSources": [
     4
   ],
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "labs": [
+    {
+      "name": "Naoki YOSHIDA",
+      "url": "https://www-utap.phys.s.u-tokyo.ac.jp/naoki.yoshida/",
+      "en": "Physics",
+      "ru": "Физика"
+    },
+    {
+      "name": "Yasushi OKADA",
+      "url": "https://www.okada-lab.phys.s.u-tokyo.ac.jp/en/",
+      "en": "Physics",
+      "ru": "Физика"
+    },
+    {
+      "name": "Synge TODO",
+      "url": "https://exa.phys.s.u-tokyo.ac.jp/en",
+      "en": "Physics",
+      "ru": "Физика"
+    },
+    {
+      "name": "Haozhao LIANG",
+      "url": "https://tnp.phys.s.u-tokyo.ac.jp/en/index.html",
+      "en": "Physics",
+      "ru": "Физика"
+    },
+    {
+      "name": "Kuniaki KONISHI",
+      "url": "https://www.kkns.ipst.s.u-tokyo.ac.jp/en/home",
+      "en": "Physics",
+      "ru": "Физика"
+    },
+    {
+      "name": "Itsuki SAKON",
+      "url": "https://www.ioa.s.u-tokyo.ac.jp/~isakon/index.html",
+      "en": "Astronomy · Joint project with Patricio SANHUEZA",
+      "ru": "Астрономия · Совместный проект с Patricio SANHUEZA"
+    },
+    {
+      "name": "Patricio SANHUEZA",
+      "url": "https://groups.astron.s.u-tokyo.ac.jp/psanhueza/index.html",
+      "en": "Astronomy · Joint project with Itsuki SAKON",
+      "ru": "Астрономия · Совместный проект с Itsuki SAKON"
+    },
+    {
+      "name": "Satoshi IDE",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/program/pdf/eps-members2027.pdf",
+      "en": "Earth and planetary science",
+      "ru": "Науки о Земле и планетах"
+    },
+    {
+      "name": "Katsuro KATSUMATA",
+      "url": "https://www-aos.eps.s.u-tokyo.ac.jp/~katsumata/index-e.html",
+      "en": "Earth and planetary science",
+      "ru": "Науки о Земле и планетах"
+    },
+    {
+      "name": "Yasuyuki KANO",
+      "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001860_00001.html",
+      "en": "Earth and planetary science",
+      "ru": "Науки о Земле и планетах"
+    },
+    {
+      "name": "Shin-ichi OHKOSHI",
+      "url": "https://www.chem.s.u-tokyo.ac.jp/~ssphys/english/",
+      "en": "Chemistry",
+      "ru": "Химия"
+    },
+    {
+      "name": "Takeaki OZAWA",
+      "url": "https://analyt.chem.s.u-tokyo.ac.jp/en/",
+      "en": "Chemistry",
+      "ru": "Химия"
+    },
+    {
+      "name": "Keisuke GODA",
+      "url": "https://goda.chem.s.u-tokyo.ac.jp/index.html",
+      "en": "Chemistry",
+      "ru": "Химия"
+    },
+    {
+      "name": "Hiroki OGURI",
+      "url": "https://natural.chem.s.u-tokyo.ac.jp/",
+      "en": "Chemistry",
+      "ru": "Химия"
+    },
+    {
+      "name": "Taro HITOSUGI",
+      "url": "https://solid-state-chemistry.jp/english/index.html",
+      "en": "Chemistry",
+      "ru": "Химия"
+    },
+    {
+      "name": "Sotaro UEMURA",
+      "url": "https://uemuralab.jp/en/",
+      "en": "Biological sciences",
+      "ru": "Биология"
+    },
+    {
+      "name": "Misato OHTANI",
+      "url": "https://plantfunkashiwa-en.jimdofree.com/",
+      "en": "Biological sciences",
+      "ru": "Биология"
+    },
+    {
+      "name": "Masatoshi HARA",
+      "url": "https://sites.google.com/view/haragroup/home",
+      "en": "Biological sciences",
+      "ru": "Биология"
+    }
+  ]
 }

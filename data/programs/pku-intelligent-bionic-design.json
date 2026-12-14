@@ -71,5 +71,13 @@
       "url": "https://ibdl.pku.edu.cn/join_us/visiting_join/index.htm",
       "label": "Официальная страница набора"
     }
+  ],
+  "labs": [
+    {
+      "name": "Intelligent Bionic Design Lab",
+      "url": "https://ibdl.pku.edu.cn/join_us/visiting_join/index.htm",
+      "en": "Peking University",
+      "ru": "Peking University"
+    }
   ]
 }

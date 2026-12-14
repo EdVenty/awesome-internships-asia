@@ -23,11 +23,16 @@
     {
       "url": "https://fusep.ustc.edu.cn/fusep/",
       "label": "Официальная страница программы"
+    },
+    {
+      "label": "FuSEP · Проекты и руководители (2026)",
+      "url": "https://fusep.ustc.edu.cn/projects-supervisors/"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "Official program page",
+      "FuSEP · Projects and supervisors (2026)"
     ],
     "city": "Hefei",
     "period": "Next intake dates are pending.",
@@ -68,6 +73,683 @@
       "id": "submit",
       "ru": "Сверь новый срок подачи",
       "en": "Check the new submission deadline"
+    }
+  ],
+  "researchSources": [
+    1
+  ],
+  "labs": [
+    {
+      "name": "Lin-Fan Zhu",
+      "url": "https://fusep.ustc.edu.cn/2026/01/21/lin-fan-zhu/",
+      "en": "2026 supervisor · Atomic and Molecular Physics",
+      "ru": "Руководитель набора 2026 · Atomic and Molecular Physics"
+    },
+    {
+      "name": "Caoxiang Zhu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/caoxiang-zhu/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Chao Zhou",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/chao-zhou/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Jun Li",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/jun-li/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Qing Zang",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/qing-zang/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Tianyang Xia",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/tianyang-xia/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Xiang Jian",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/xiang-jian/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Yahong Xie",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/yahong-xie/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Yidong Yang",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/yidong-yang/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Yin Shi",
+      "url": "https://fusep.ustc.edu.cn/2026/02/21/yin-shi/",
+      "en": "2026 supervisor · Plasma Physics and Fusion Engineering",
+      "ru": "Руководитель набора 2026 · Plasma Physics and Fusion Engineering"
+    },
+    {
+      "name": "Chiung Hwang",
+      "url": "https://fusep.ustc.edu.cn/2026/03/06/chiung-hwang/",
+      "en": "2026 supervisor · Particle and Nuclear Physics",
+      "ru": "Руководитель набора 2026 · Particle and Nuclear Physics"
+    },
+    {
+      "name": "Hongtao Yang",
+      "url": "https://fusep.ustc.edu.cn/2024/04/28/hongtao-yang/",
+      "en": "2026 supervisor · Particle and Nuclear Physics",
+      "ru": "Руководитель набора 2026 · Particle and Nuclear Physics"
+    },
+    {
+      "name": "Jingyu Tang",
+      "url": "https://fusep.ustc.edu.cn/2025/02/05/jingyu-tang/",
+      "en": "2026 supervisor · Particle and Nuclear Physics",
+      "ru": "Руководитель набора 2026 · Particle and Nuclear Physics"
+    },
+    {
+      "name": "Lailin Xu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/lailin-xu/",
+      "en": "2026 supervisor · Particle and Nuclear Physics",
+      "ru": "Руководитель набора 2026 · Particle and Nuclear Physics"
+    },
+    {
+      "name": "Nan Lu",
+      "url": "https://fusep.ustc.edu.cn/2026/10/08/nan-lu/",
+      "en": "2026 supervisor · Particle and Nuclear Physics",
+      "ru": "Руководитель набора 2026 · Particle and Nuclear Physics"
+    },
+    {
+      "name": "Shi Pu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/shi-pu/",
+      "en": "2026 supervisor · Particle and Nuclear Physics",
+      "ru": "Руководитель набора 2026 · Particle and Nuclear Physics"
+    },
+    {
+      "name": "Wangmei Zha",
+      "url": "https://fusep.ustc.edu.cn/2026/03/01/wangmei-zha/",
+      "en": "2026 supervisor · Particle and Nuclear Physics",
+      "ru": "Руководитель набора 2026 · Particle and Nuclear Physics"
+    },
+    {
+      "name": "Guoyong Xiang",
+      "url": "https://fusep.ustc.edu.cn/2024/02/18/guoyong-xiang/",
+      "en": "2026 supervisor · Quantum Science",
+      "ru": "Руководитель набора 2026 · Quantum Science"
+    },
+    {
+      "name": "Jin-Shi Xu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/jin-shi-xu/",
+      "en": "2026 supervisor · Quantum Science",
+      "ru": "Руководитель набора 2026 · Quantum Science"
+    },
+    {
+      "name": "Jinsong Xu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/jinsong-xu/",
+      "en": "2026 supervisor · Quantum Science",
+      "ru": "Руководитель набора 2026 · Quantum Science"
+    },
+    {
+      "name": "Xing-Can Yao",
+      "url": "https://fusep.ustc.edu.cn/2024/02/02/xing-can-yao/",
+      "en": "2026 supervisor · Quantum Science",
+      "ru": "Руководитель набора 2026 · Quantum Science"
+    },
+    {
+      "name": "Xinhua Peng",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/xinhua-peng-professor/",
+      "en": "2026 supervisor · Quantum Science",
+      "ru": "Руководитель набора 2026 · Quantum Science"
+    },
+    {
+      "name": "Yiheng Lin",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/yiheng-lin/",
+      "en": "2026 supervisor · Quantum Science",
+      "ru": "Руководитель набора 2026 · Quantum Science"
+    },
+    {
+      "name": "Shuai Wu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/shuai-wu/",
+      "en": "2026 supervisor · Optics and Optical Engineering",
+      "ru": "Руководитель набора 2026 · Optics and Optical Engineering"
+    },
+    {
+      "name": "Xiao-Ye Xu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/xiao-ye-xu/",
+      "en": "2026 supervisor · Optics and Optical Engineering",
+      "ru": "Руководитель набора 2026 · Optics and Optical Engineering"
+    },
+    {
+      "name": "Changgan Zeng",
+      "url": "https://fusep.ustc.edu.cn/2024/01/15/changgan-zeng/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Chenhui Peng",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/chenhui-peng/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Gang Meng",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/gang-meng/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Guanglei Cheng",
+      "url": "https://fusep.ustc.edu.cn/2024/02/02/guanglei-cheng/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Li Song",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/li-song/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Wenxiang Chen",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/wenxiang-chen/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Xiaosong Liu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/xiaosong-liu/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Xusheng Zheng",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/xusheng-zheng/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Yizhou Liu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/yizhou-liu/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Zhaoliang Liao",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/zhaoliang-liao/",
+      "en": "2026 supervisor · Condensed Matter Physics",
+      "ru": "Руководитель набора 2026 · Condensed Matter Physics"
+    },
+    {
+      "name": "Chang Feng",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/chang-feng/",
+      "en": "2026 supervisor · Astronomy",
+      "ru": "Руководитель набора 2026 · Astronomy"
+    },
+    {
+      "name": "Fei Yan",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/fei-yan/",
+      "en": "2026 supervisor · Astronomy",
+      "ru": "Руководитель набора 2026 · Astronomy"
+    },
+    {
+      "name": "Jian Li",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/jian-li/",
+      "en": "2026 supervisor · Astronomy",
+      "ru": "Руководитель набора 2026 · Astronomy"
+    },
+    {
+      "name": "Yi-Fu Cai",
+      "url": "https://fusep.ustc.edu.cn/2024/02/02/yi-fu-cai/",
+      "en": "2026 supervisor · Astronomy",
+      "ru": "Руководитель набора 2026 · Astronomy"
+    },
+    {
+      "name": "Junjie Ge",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/junjie-ge/",
+      "en": "2026 supervisor · Applied Chemistry",
+      "ru": "Руководитель набора 2026 · Applied Chemistry"
+    },
+    {
+      "name": "Wei Chen",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/wei-chen/",
+      "en": "2026 supervisor · Applied Chemistry • Energy Chemistry",
+      "ru": "Руководитель набора 2026 · Applied Chemistry • Energy Chemistry"
+    },
+    {
+      "name": "Yuen Wu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/yuen-wu/",
+      "en": "2026 supervisor · Applied Chemistry",
+      "ru": "Руководитель набора 2026 · Applied Chemistry"
+    },
+    {
+      "name": "Zhengjin YANG",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/zhengjin-yang/",
+      "en": "2026 supervisor · Applied Chemistry",
+      "ru": "Руководитель набора 2026 · Applied Chemistry"
+    },
+    {
+      "name": "Hai-Long JIANG",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/hai-long-jiang/",
+      "en": "2026 supervisor · Inorganic Chemistry",
+      "ru": "Руководитель набора 2026 · Inorganic Chemistry"
+    },
+    {
+      "name": "Taotao Zhuang",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/taotao-zhuang/",
+      "en": "2026 supervisor · Inorganic Chemistry",
+      "ru": "Руководитель набора 2026 · Inorganic Chemistry"
+    },
+    {
+      "name": "CHEN Changlun",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/chen-changlun/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Haishan Zhou",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/haishan-zhou/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Liangbin Li",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/liangbin-li/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Shangfeng Yang",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/shangfeng-yang/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Xiaodi Ren",
+      "url": "https://fusep.ustc.edu.cn/2026/01/23/xiaodi-ren/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Xiaojun Wu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/xiaojun-wu/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Yude Su",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/yude-su/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Zhigao Sheng",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/zhigao-sheng/",
+      "en": "2026 supervisor · Materials Science and Engineering",
+      "ru": "Руководитель набора 2026 · Materials Science and Engineering"
+    },
+    {
+      "name": "Mingming Ma",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/mingming-ma/",
+      "en": "2026 supervisor · Organic Chemistry",
+      "ru": "Руководитель набора 2026 · Organic Chemistry"
+    },
+    {
+      "name": "Qingwei Zhang",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/qingwei-zhang/",
+      "en": "2026 supervisor · Organic Chemistry",
+      "ru": "Руководитель набора 2026 · Organic Chemistry"
+    },
+    {
+      "name": "Zhenhua Gu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/zhenhua-gu/",
+      "en": "2026 supervisor · Organic Chemistry",
+      "ru": "Руководитель набора 2026 · Organic Chemistry"
+    },
+    {
+      "name": "Long Yuan",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/long-yuan/",
+      "en": "2026 supervisor · Chemical Physics",
+      "ru": "Руководитель набора 2026 · Chemical Physics"
+    },
+    {
+      "name": "Yanxia Chen",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/yanxiao-chen/",
+      "en": "2026 supervisor · Chemical Physics",
+      "ru": "Руководитель набора 2026 · Chemical Physics"
+    },
+    {
+      "name": "Zhenyu Li",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/zhenyu-li/",
+      "en": "2026 supervisor · Chemical Physics",
+      "ru": "Руководитель набора 2026 · Chemical Physics"
+    },
+    {
+      "name": "Hengxing Ji",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/hengxing-ji/",
+      "en": "2026 supervisor · Energy Chemistry",
+      "ru": "Руководитель набора 2026 · Energy Chemistry"
+    },
+    {
+      "name": "Fang Huang",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/fang-huang/",
+      "en": "2026 supervisor · Geochemistry",
+      "ru": "Руководитель набора 2026 · Geochemistry"
+    },
+    {
+      "name": "Lei Geng",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/lei-geng/",
+      "en": "2026 supervisor · Geochemistry",
+      "ru": "Руководитель набора 2026 · Geochemistry"
+    },
+    {
+      "name": "Yamei LI",
+      "url": "https://fusep.ustc.edu.cn/2026/01/21/yamei-li/",
+      "en": "2026 supervisor · Geochemistry",
+      "ru": "Руководитель набора 2026 · Geochemistry"
+    },
+    {
+      "name": "Zhongwen Bao",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/zhongwen-bao/",
+      "en": "2026 supervisor · Geochemistry",
+      "ru": "Руководитель набора 2026 · Geochemistry"
+    },
+    {
+      "name": "Lu Pan",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/lu-pan/",
+      "en": "2026 supervisor · Geophysics",
+      "ru": "Руководитель набора 2026 · Geophysics"
+    },
+    {
+      "name": "Rajkumar Hajra",
+      "url": "https://fusep.ustc.edu.cn/2026/01/21/rajkumar-hajra/",
+      "en": "2026 supervisor · Geophysics",
+      "ru": "Руководитель набора 2026 · Geophysics"
+    },
+    {
+      "name": "Xiaodong Ma",
+      "url": "https://fusep.ustc.edu.cn/2026/02/26/xiaodong-ma/",
+      "en": "2026 supervisor · Geophysics",
+      "ru": "Руководитель набора 2026 · Geophysics"
+    },
+    {
+      "name": "Gaopeng Lu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/gaopeng-lu/",
+      "en": "2026 supervisor · Atmospheric Science",
+      "ru": "Руководитель набора 2026 · Atmospheric Science"
+    },
+    {
+      "name": "Xing Meng",
+      "url": "https://fusep.ustc.edu.cn/2026/01/23/xing-meng/",
+      "en": "2026 supervisor · Atmospheric Science",
+      "ru": "Руководитель набора 2026 · Atmospheric Science"
+    },
+    {
+      "name": "Yujie Wang",
+      "url": "https://fusep.ustc.edu.cn/2026/02/26/yujie-wang/",
+      "en": "2026 supervisor · Atmospheric Science",
+      "ru": "Руководитель набора 2026 · Atmospheric Science"
+    },
+    {
+      "name": "Kun Qu",
+      "url": "https://fusep.ustc.edu.cn/2024/03/26/kun-qu/",
+      "en": "2026 supervisor · Bioinformatics",
+      "ru": "Руководитель набора 2026 · Bioinformatics"
+    },
+    {
+      "name": "Shutang Tan",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/shutang-tan/",
+      "en": "2026 supervisor · Plant Cell Biology",
+      "ru": "Руководитель набора 2026 · Plant Cell Biology"
+    },
+    {
+      "name": "Yong Ding",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/yong-ding/",
+      "en": "2026 supervisor · Plant Cell Biology",
+      "ru": "Руководитель набора 2026 · Plant Cell Biology"
+    },
+    {
+      "name": "Ai-Hui Tang",
+      "url": "https://fusep.ustc.edu.cn/2026/01/23/ai-hui-tang/",
+      "en": "2026 supervisor · Neuroscience",
+      "ru": "Руководитель набора 2026 · Neuroscience"
+    },
+    {
+      "name": "SHI JIONG",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/shi-jiong/",
+      "en": "2026 supervisor · Neuroscience",
+      "ru": "Руководитель набора 2026 · Neuroscience"
+    },
+    {
+      "name": "Xiaochu Zhang",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/xiaochu-zhang/",
+      "en": "2026 supervisor · Neuroscience",
+      "ru": "Руководитель набора 2026 · Neuroscience"
+    },
+    {
+      "name": "Daxing Gao",
+      "url": "https://fusep.ustc.edu.cn/2026/01/23/daxing-gao/",
+      "en": "2026 supervisor · Immunology",
+      "ru": "Руководитель набора 2026 · Immunology"
+    },
+    {
+      "name": "Hai Li",
+      "url": "https://fusep.ustc.edu.cn/2026/01/23/hai-li/",
+      "en": "2026 supervisor · Immunology",
+      "ru": "Руководитель набора 2026 · Immunology"
+    },
+    {
+      "name": "Shu Zhu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/shu-zhu/",
+      "en": "2026 supervisor · Immunology",
+      "ru": "Руководитель набора 2026 · Immunology"
+    },
+    {
+      "name": "Tengchuan Jin",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/tengchuan-jin/",
+      "en": "2026 supervisor · Immunology",
+      "ru": "Руководитель набора 2026 · Immunology"
+    },
+    {
+      "name": "Fanglin Liu",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/fanglin-liu/",
+      "en": "2026 supervisor · Ecoinfomatics",
+      "ru": "Руководитель набора 2026 · Ecoinfomatics"
+    },
+    {
+      "name": "Fang Fang",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/fang-fang/",
+      "en": "2026 supervisor · Biochemistry and Molecular Biology",
+      "ru": "Руководитель набора 2026 · Biochemistry and Molecular Biology"
+    },
+    {
+      "name": "Yajun Duan",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/yajun-duan/",
+      "en": "2026 supervisor · Biochemistry and Molecular Biology",
+      "ru": "Руководитель набора 2026 · Biochemistry and Molecular Biology"
+    },
+    {
+      "name": "Jingrun Chen",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/jingrun-chen/",
+      "en": "2026 supervisor · Scientific Computing and Artificial Intelligence",
+      "ru": "Руководитель набора 2026 · Scientific Computing and Artificial Intelligence"
+    },
+    {
+      "name": "Shiping Liu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/shiping-liu/",
+      "en": "2026 supervisor · Discrete Geometric Analysis",
+      "ru": "Руководитель набора 2026 · Discrete Geometric Analysis"
+    },
+    {
+      "name": "Juyong Zhang",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/juyong-zhang/",
+      "en": "2026 supervisor · Computer Graphics",
+      "ru": "Руководитель набора 2026 · Computer Graphics"
+    },
+    {
+      "name": "Renjie Chen",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/renjie-chen/",
+      "en": "2026 supervisor · Computer Graphics",
+      "ru": "Руководитель набора 2026 · Computer Graphics"
+    },
+    {
+      "name": "Xiao-Ming Fu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/xiao-ming-fu/",
+      "en": "2026 supervisor · Computer Graphics",
+      "ru": "Руководитель набора 2026 · Computer Graphics"
+    },
+    {
+      "name": "Yan Jiang",
+      "url": "https://fusep.ustc.edu.cn/2026/03/05/yan-jiang/",
+      "en": "2026 supervisor · Computer Graphics",
+      "ru": "Руководитель набора 2026 · Computer Graphics"
+    },
+    {
+      "name": "Jiahui Hou",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/jiahui-hou/",
+      "en": "2026 supervisor · Intelligent IoT and Security Optimization",
+      "ru": "Руководитель набора 2026 · Intelligent IoT and Security Optimization"
+    },
+    {
+      "name": "Xiangyang Li",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/xiangyang-li/",
+      "en": "2026 supervisor · Intelligent IoT and Security Optimization",
+      "ru": "Руководитель набора 2026 · Intelligent IoT and Security Optimization"
+    },
+    {
+      "name": "Xiaohua Xu",
+      "url": "https://fusep.ustc.edu.cn/2024/01/25/xiaohua-xu/",
+      "en": "2026 supervisor · Intelligent IoT and Security Optimization",
+      "ru": "Руководитель набора 2026 · Intelligent IoT and Security Optimization"
+    },
+    {
+      "name": "Hongqiang Wang",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/hongqiang-wang/",
+      "en": "2026 supervisor · Computer Applied Technology",
+      "ru": "Руководитель набора 2026 · Computer Applied Technology"
+    },
+    {
+      "name": "Pan Peng",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/pan-peng/",
+      "en": "2026 supervisor · Graph Algorithm",
+      "ru": "Руководитель набора 2026 · Graph Algorithm"
+    },
+    {
+      "name": "Qi Song",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/qi-song/",
+      "en": "2026 supervisor · Machine Learning",
+      "ru": "Руководитель набора 2026 · Machine Learning"
+    },
+    {
+      "name": "Xue Chen",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/xue-chen/",
+      "en": "2026 supervisor · Machine Learning • Theoretical Computer Science",
+      "ru": "Руководитель набора 2026 · Machine Learning • Theoretical Computer Science"
+    },
+    {
+      "name": "Shuai Shao",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/shuai-shao/",
+      "en": "2026 supervisor · Theoretical Computer Science",
+      "ru": "Руководитель набора 2026 · Theoretical Computer Science"
+    },
+    {
+      "name": "Guo LIU",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/guo-liu/",
+      "en": "2026 supervisor · Mechanics",
+      "ru": "Руководитель набора 2026 · Mechanics"
+    },
+    {
+      "name": "Guorui Wang",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/guorui-wang/",
+      "en": "2026 supervisor · Mechanics",
+      "ru": "Руководитель набора 2026 · Mechanics"
+    },
+    {
+      "name": "Hanxun Yao",
+      "url": "https://fusep.ustc.edu.cn/2026/01/21/hanxun-yao/",
+      "en": "2026 supervisor · Mechanics",
+      "ru": "Руководитель набора 2026 · Mechanics"
+    },
+    {
+      "name": "Kaijin Wu",
+      "url": "https://fusep.ustc.edu.cn/2026/01/23/kaijin-wu/",
+      "en": "2026 supervisor · Mechanics",
+      "ru": "Руководитель набора 2026 · Mechanics"
+    },
+    {
+      "name": "Rui Yan",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/rui-yan/",
+      "en": "2026 supervisor · Mechanics",
+      "ru": "Руководитель набора 2026 · Mechanics"
+    },
+    {
+      "name": "Wei Feng",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/wei-feng/",
+      "en": "2026 supervisor · Mechanics",
+      "ru": "Руководитель набора 2026 · Mechanics"
+    },
+    {
+      "name": "Ze Gong",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/ze-gong/",
+      "en": "2026 supervisor · Mechanics",
+      "ru": "Руководитель набора 2026 · Mechanics"
+    },
+    {
+      "name": "Hongbo Wang",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/hongbo-wang/",
+      "en": "2026 supervisor · Robots and Intellegent System",
+      "ru": "Руководитель набора 2026 · Robots and Intellegent System"
+    },
+    {
+      "name": "Liu Wang",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/liu-wang/",
+      "en": "2026 supervisor · Robots and Intellegent System",
+      "ru": "Руководитель набора 2026 · Robots and Intellegent System"
+    },
+    {
+      "name": "Shuaishuai Sun",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/shuaishuai-sun/",
+      "en": "2026 supervisor · Robots and Intellegent System",
+      "ru": "Руководитель набора 2026 · Robots and Intellegent System"
+    },
+    {
+      "name": "Hao Ma",
+      "url": "https://fusep.ustc.edu.cn/2024/01/26/h-ma/",
+      "en": "2026 supervisor · Thermal Science and Engineering",
+      "ru": "Руководитель набора 2026 · Thermal Science and Engineering"
+    },
+    {
+      "name": "Liqun He",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/liqun-he/",
+      "en": "2026 supervisor · Thermal Science and Engineering",
+      "ru": "Руководитель набора 2026 · Thermal Science and Engineering"
+    },
+    {
+      "name": "Xiaoyuan Zhang",
+      "url": "https://fusep.ustc.edu.cn/2025/01/06/xiaoyuan-zhang/",
+      "en": "2026 supervisor · Thermal Science and Engineering",
+      "ru": "Руководитель набора 2026 · Thermal Science and Engineering"
+    },
+    {
+      "name": "Xiao Ma",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/xiao-ma/",
+      "en": "2026 supervisor · History of Science and Scientific Archaeology",
+      "ru": "Руководитель набора 2026 · History of Science and Scientific Archaeology"
+    },
+    {
+      "name": "Jiahong Yuan",
+      "url": "https://fusep.ustc.edu.cn/2025/01/15/jiahong-yuan/",
+      "en": "2026 supervisor · Linguistic Sciences",
+      "ru": "Руководитель набора 2026 · Linguistic Sciences"
     }
   ]
 }
