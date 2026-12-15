@@ -1,0 +1,71 @@
+{
+  "id": "hku-cds-research-internship",
+  "title": "HKU CDS Research Internship Programme",
+  "org": "The University of Hong Kong · School of Computing and Data Science",
+  "region": "HK",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Информатика",
+    "ИИ и ML"
+  ],
+  "status": "pending",
+  "offset": "+08:00",
+  "languageType": "varies",
+  "costType": "unknown",
+  "fundingType": "unknown",
+  "priority": 20,
+  "checked": "2026-12-15",
+  "city": "Гонконг",
+  "audienceLabel": "Бакалавриат, 2–3-й курс",
+  "period": "Даты набора 2027 пока не объявлены.",
+  "description": "Очная по занятости исследовательская работа с руководителем и итоговая презентация.",
+  "eligibility": "Студенты 2–3-го курсов информатики, ИИ, наук о данных или смежных специальностей. Можно учиться в зарубежном вузе.",
+  "research": "Проект подбирают по научным интересам руководителя; предложения о стажировке оформляются по номинации руководителя.",
+  "funding": "Условия финансирования на 2027 год не опубликованы.",
+  "route": "Следи за объявлением 2027 года и найди потенциального руководителя по списку факультета.",
+  "notes": "Если нужна виза, заранее уточни комплект документов и возможность получить заверенное письмо поддержки домашнего вуза.",
+  "sources": [
+    {
+      "url": "https://www.cs.hku.hk/research/research-internship/",
+      "label": "HKU CDS · условия программы"
+    },
+    {
+      "url": "https://www.cs.hku.hk/people/academic-staff",
+      "label": "Преподаватели и исследователи HKU"
+    }
+  ],
+  "en": {
+    "city": "Hong Kong",
+    "audienceLabel": "Undergraduates in Years 2–3",
+    "period": "The 2027 recruitment schedule has not been announced.",
+    "description": "Full-time research with a faculty supervisor and a final presentation.",
+    "eligibility": "Year 2–3 undergraduates in CS, AI, data science or a related field, including students at overseas universities.",
+    "research": "Students are matched with faculty by research interests; supervisors nominate candidates for offers.",
+    "funding": "Funding for 2027 is not published.",
+    "route": "Watch for the 2027 call and identify potential supervisors from the faculty directory.",
+    "notes": "If you require a visa, confirm the required documents and whether your university can issue a stamped letter of support.",
+    "sourceLabels": [
+      "HKU CDS program information",
+      "HKU faculty directory"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "watch",
+      "ru": "Проверь публикацию набора 2027 года",
+      "en": "Check for the 2027 call"
+    },
+    {
+      "id": "host",
+      "ru": "Подбери потенциальных руководителей",
+      "en": "Identify potential supervisors"
+    },
+    {
+      "id": "visa",
+      "ru": "Уточни документы для визы и письмо поддержки",
+      "en": "Check visa documentation and the university support letter"
+    }
+  ]
+}

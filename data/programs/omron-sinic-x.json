@@ -1,0 +1,87 @@
+{
+  "id": "omron-sinic-x",
+  "title": "OMRON SINIC X Research Internship",
+  "org": "OMRON SINIC X",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "ИИ и ML"
+  ],
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "costType": "unknown",
+  "fundingType": "stipend",
+  "priority": 12,
+  "researchSources": [
+    1
+  ],
+  "labs": [
+    {
+      "name": "Tatsunori Taniai · 3D Vision and Geometry",
+      "url": "https://taniai.space/",
+      "en": "An undated call for a geometry project in 3D vision or physics-informed machine learning with a publication objective. Confirm availability.",
+      "ru": "Недатированное объявление о проекте по геометрии для 3D-зрения или физически обоснованного ML с целью публикации. Наличие места нужно уточнить."
+    }
+  ],
+  "checked": "2026-12-15",
+  "city": "Токио",
+  "audienceLabel": "Студенты; ограничения по ступени не опубликованы",
+  "period": "Круглый год; обычно от трёх месяцев для тех, кому нужна виза.",
+  "description": "Исследовательская стажировка по робототехнике, машинному обучению, компьютерному зрению и HCI.",
+  "eligibility": "Можно подаваться из-за рубежа. Работа из-за рубежа удалённо не предусмотрена; участники приезжают в офис в Токио. Минимальный курс и ступень компания не уточняет.",
+  "language": "Можно работать только на английском; японский не обязателен.",
+  "fundingLabel": "Зарплата",
+  "funding": "¥240 000–480 000 в месяц при полной занятости. Компания покрывает проезд для участников из-за рубежа; покрытие проживания зависит от условий.",
+  "route": "Заполни форму компании и приложи ссылку на доступное для просмотра CV.",
+  "notes": "Если требуется виза, между решением о найме и стартом нужно заложить не менее пяти месяцев.",
+  "sources": [
+    {
+      "url": "https://www.omron.com/sinicx/en/internship/",
+      "label": "OMRON · условия и подача"
+    },
+    {
+      "url": "https://taniai.space/",
+      "label": "Tatsunori Taniai · объявление и проекты"
+    }
+  ],
+  "en": {
+    "city": "Tokyo",
+    "audienceLabel": "Students; degree-level restrictions not published",
+    "period": "Year-round; generally at least three months for applicants who require a visa.",
+    "description": "Research internships in robotics, machine learning, computer vision and HCI.",
+    "eligibility": "Overseas applicants can apply; they work on-site in Tokyo, not remotely from abroad. The company does not specify a minimum degree level or study year.",
+    "language": "English-only communication is accepted; Japanese is not required.",
+    "fundingLabel": "Salary",
+    "funding": "JPY 240,000–480,000 per month full-time. The company covers overseas participants’ travel; accommodation coverage depends on the work arrangement.",
+    "route": "Use the company application form and provide a viewable CV link.",
+    "notes": "If you require a visa, allow at least five months between the hiring decision and the start date.",
+    "sourceLabels": [
+      "OMRON application and terms",
+      "Tatsunori Taniai’s call and projects"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "theme",
+      "ru": "Выбери тему и подтверди доступность проекта",
+      "en": "Choose a topic and confirm project availability"
+    },
+    {
+      "id": "timing",
+      "ru": "Проверь требования к участникам и запас времени на визу",
+      "en": "Confirm eligibility and allow time for visa arrangements"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай форму и укажи ссылку на CV",
+      "en": "Submit the form with a link to your CV"
+    }
+  ]
+}
