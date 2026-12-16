@@ -1,6 +1,6 @@
 {
   "id": "kaist-research-visit",
-  "title": "KAIST Visiting Research Student",
+  "title": "KAIST Visiting Student Researcher (VSR)",
   "org": "KAIST",
   "region": "KR",
   "audience": [
@@ -15,36 +15,45 @@
   ],
   "languageType": "varies",
   "fundingType": "unknown",
-  "checked": "2026-12-11",
+  "checked": "2026-12-16",
   "priority": 30,
-  "status": "rolling",
+  "status": "scheduled",
   "offset": "+09:00",
   "sources": [
     {
-      "url": "https://io.kaist.ac.kr/menu/io.do?mguid=8ECD2D0A-21E5-E511-940C-2C44FD7DF8B9",
-      "label": "Официальная страница программы"
+      "url": "https://io.kaist.ac.kr/menu/io.do?mguid=D4CD2D0A-21E5-E511-940C-2C44FD7DF8B9",
+      "label": "KAIST International Office: правила VSR"
+    },
+    {
+      "url": "https://pure.kaist.ac.kr/",
+      "label": "Каталог лабораторий и исследователей KAIST"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "KAIST International Office: VSR guidance",
+      "KAIST research directory"
     ],
     "city": "Daejeon",
-    "period": "Dates are arranged with the host.",
-    "description": "Individual research visit to a KAIST group.",
-    "eligibility": "For overseas students with a host lab. Confirm status rules with the international office.",
-    "research": "Agree the project and dates with the prospective supervisor.",
-    "route": "Use the Visiting Research procedure once the host agrees.",
-    "funding": "Confirm funding terms in the current call.",
-    "audienceLabel": "Undergraduate, Master’s, PhD"
+    "period": "1 month to 1 year. Start dates: January 1, April 1, July 1 or October 1.",
+    "description": "Research in a KAIST laboratory for students from universities outside South Korea. Non-degree and non-credit.",
+    "eligibility": "Maintain enrollment at a university outside South Korea through the visit. Normally requires at least one full-time undergraduate year or one full-time graduate semester and GPA 3.0/4.3 or equivalent. The host professor may waive academic criteria.",
+    "research": "Agree on the research topic with the host lab professor. The research directory does not indicate available placements.",
+    "route": "Obtain official approval from a KAIST professor, prepare the documents with the lab, then submit through the International Office system. The fee is paid after the application is approved.",
+    "funding": "No program-wide stipend is advertised. The lab may request visitor accommodation subject to availability; regular student dorms are not assigned.",
+    "audienceLabel": "Undergraduate, Master’s, PhD",
+    "deadlineNote": "Annual deadlines: October 20 of the prior year for January; January 20 for April; April 20 for July; July 20 for October. No cutoff hour is published.",
+    "language": "TOEIC 720, TOEFL 83, IELTS 6.0 or CEFR B2. The host professor may waive the requirement; native English speakers may provide a copy of their passport instead of a test score.",
+    "fee": "USD 350 non-refundable registration fee.",
+    "notes": "Additional review or financial restrictions may apply depending on country; see Important Notices on the official page."
   },
   "city": "Тэджон",
-  "period": "Срок по согласованию с принимающей стороной.",
-  "description": "Индивидуальный визит в исследовательскую группу.",
-  "eligibility": "Для студентов зарубежных вузов с принимающей группой. Проверь ограничения своего статуса у International Office.",
-  "research": "Тему и сроки согласуют с научным руководителем.",
-  "route": "После согласия группы используй процедуру Visiting Research.",
-  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "period": "От 1 месяца до 1 года. Старт 1 января, 1 апреля, 1 июля или 1 октября.",
+  "description": "Исследовательская работа в лаборатории KAIST для студентов зарубежных вузов. Без присуждения степени и учебных кредитов.",
+  "eligibility": "Статус студента зарубежного вуза до конца визита. Обычно нужен минимум год очного бакалавриата или семестр очной магистратуры или аспирантуры, а также GPA от 3,0 из 4,3 или эквивалент. Принимающий преподаватель может согласовать исключение из академических требований.",
+  "research": "Тему исследовательской работы согласуют с преподавателем принимающей лаборатории. Каталог исследователей не подтверждает наличие свободных мест.",
+  "route": "Сначала получи официальное согласие преподавателя KAIST, затем подготовь документы с лабораторией и подай заявку через систему International Office. Взнос оплачивается после одобрения заявки.",
+  "funding": "Общая стипендия не заявлена. Лаборатория может запросить гостевое жильё при наличии мест; обычное студенческое общежитие не предоставляется.",
   "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
   "checklist": [
     {
@@ -57,5 +66,13 @@
       "ru": "Сверь сроки оформления и визовые документы",
       "en": "Check the processing timetable and visa documents"
     }
-  ]
+  ],
+  "costType": "fee",
+  "researchSources": [
+    1
+  ],
+  "deadlineNote": "Ежегодно: 20 октября предыдущего года на январь; 20 января на апрель; 20 апреля на июль; 20 июля на октябрь. Час закрытия не указан.",
+  "language": "TOEIC 720, TOEFL 83, IELTS 6.0 или CEFR B2. Принимающий преподаватель может согласовать освобождение от требования; носители английского могут подать копию паспорта вместо результата теста.",
+  "fee": "350 USD, невозвратный регистрационный взнос.",
+  "notes": "В зависимости от страны возможны дополнительные проверки или финансовые ограничения; см. Important Notices на официальной странице."
 }
