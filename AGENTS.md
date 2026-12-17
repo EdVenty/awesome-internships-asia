@@ -53,6 +53,7 @@ Keep shared values at the top level. Put Russian display text in top-level text 
 | `route`, `notes` | Where and how to apply, including supervisor consent or nomination where required, plus any additional timing or conditions. |
 | `sources`, `en.sourceLabels` | Official HTTPS URLs with Russian labels and English labels in the same order. Put the official program page first because the detail view uses it as the primary link. |
 | `checklist` | A bilingual application checklist ordered as the applicant would complete it. Use stable, unique step IDs. |
+| `discoveredAt` | Optional date when a moderator first found the program or intake, as `YYYY-MM-DD` (UTC). Keep it when updating an entry, and omit it when the date is unknown. The New badge lasts seven days from this date. |
 | `checked` | Optional verification date as `YYYY-MM-DD`. Set it to the date you checked the sources. |
 
 Verify each material claim against the official page, intake announcement or linked document. Keep intake years explicit and record pending information as such. For example, a previous intake's stipend or laboratory roster can provide context if its year is stated.

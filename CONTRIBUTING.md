@@ -29,6 +29,7 @@ You can copy this into the PR description:
 
 - **New program.** Copy a similar file from [`data/programs/`](data/programs/). Give it a unique lowercase, hyphenated filename and set `id` to the filename without `.json`.
 - **Existing program.** Edit its JSON file in place. Keep its `id` so existing program links continue to work.
+- **Discovery date.** Set `discoveredAt` to the date a moderator first found the program or intake, in `YYYY-MM-DD` (UTC). Keep the original value on updates. Omit the field if the date is unknown.
 - **Program details.** Include eligibility, dates and deadline, fees, funding, labs or research topics, and how to apply. Use official sources and mark details that the organizer has yet to confirm. Put the official program page first in `sources`.
 - **Languages.** Put Russian text in the top-level fields and English text under `en`. Keep `en.sourceLabels` in the same order as `sources`. Include both languages in each checklist step.
 
