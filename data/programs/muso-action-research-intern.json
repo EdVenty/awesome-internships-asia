@@ -1,0 +1,72 @@
+{
+  "id": "muso-action-research-intern",
+  "title": "Muso Action Research Intern",
+  "org": "Muso Action",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "ИИ и ML"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-17",
+  "priority": 35,
+  "status": "open",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://muso-action.com/en/careers/research-intern",
+      "label": "Официальная вакансия и форма заявки"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "portfolio",
+      "ru": "Подготовь резюме и ссылки на проекты по робототехнике, Python или C++",
+      "en": "Prepare a résumé and links to robotics, Python, or C++ projects"
+    },
+    {
+      "id": "terms",
+      "ru": "Уточни рабочий язык, право на работу и возможность визовой поддержки",
+      "en": "Confirm working language, work authorization, and visa support"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай заявку через форму компании",
+      "en": "Apply through the company’s form"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official role and application form"
+    ],
+    "city": "Tokyo",
+    "audienceLabel": "No degree level specified",
+    "period": "At least one month. Normally at least two days per week and four hours per day; full-time possible.",
+    "description": "Paid research internship in robot learning and simulation. On-site work in Tokyo is preferred; remote work is negotiable.",
+    "eligibility": "Hands-on Python or C++ experience; coursework and personal projects count. Robotics competition experience is welcome. Eligibility for applicants based overseas is not confirmed.",
+    "language": "Working language and test requirements are not stated.",
+    "research": "Example topics include robot learning from egocentric data, data collection with AR devices, and sim-to-real reinforcement learning. Publication is open to discussion.",
+    "route": "Apply directly via the company’s form with a résumé. The initial conversation can be online.",
+    "fundingLabel": "From ¥2,000/hour",
+    "funding": "Hourly pay starts at ¥2,000, plus a commuting allowance. Visa support and international travel coverage are not stated.",
+    "deadlineNote": "Application form is available; no closing date is published."
+  },
+  "city": "Токио",
+  "audienceLabel": "Учебный уровень не указан",
+  "period": "От одного месяца. Обычно от двух дней в неделю и четырёх часов в день; возможен полный день.",
+  "description": "Оплачиваемая исследовательская стажировка по обучению и симуляции роботов. Предпочтителен офис в Токио; удалённый формат обсуждается.",
+  "eligibility": "Нужен практический опыт с Python или C++; подходят учебные и личные проекты. Опыт соревнований по робототехнике приветствуется. Приём кандидатов из-за рубежа не подтверждён.",
+  "language": "Рабочий язык и требования к сертификатам не указаны.",
+  "research": "Среди возможных тем: обучение роботов на данных от первого лица, сбор данных через AR-устройства и перенос навыков из симуляции на реальные роботы. Публикацию результатов можно обсудить.",
+  "route": "Прямая заявка через форму компании с резюме. Первый разговор можно провести онлайн.",
+  "fundingLabel": "От ¥2 000/ч",
+  "funding": "Почасовая оплата от ¥2 000 и компенсация проезда до офиса. Визовая поддержка и покрытие международных расходов не указаны.",
+  "deadlineNote": "Форма доступна; дедлайн не указан."
+}
