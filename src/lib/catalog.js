@@ -5,6 +5,13 @@ export const defaultFilters = {
   status: '', topic: '', sort: 'priority', view: '',
 };
 
+export const discoveryBadgeDuration = 7 * 24 * 60 * 60 * 1000;
+
+export function isNewlyDiscovered(program, now) {
+  const age = now - Date.parse(program.discoveredAt);
+  return age >= 0 && age < discoveryBadgeDuration;
+}
+
 export function checkedSteps(checklist, progress) {
   const saved = new Set(Array.isArray(progress) ? progress : []);
   return checklist.filter(item => saved.has(item.id) || saved.has(item.previousId)).map(item => item.id);
@@ -63,6 +70,9 @@ export function filterPrograms(programs, filters, favorites, locale, now) {
   });
   return visible.sort((a, b) => {
     if (filters.sort === 'title') return a.title.localeCompare(b.title, locale);
+    if (filters.sort === 'discovered') {
+      return (b.discoveredAt || '').localeCompare(a.discoveredAt || '') || a.priority - b.priority;
+    }
     if (filters.sort === 'deadline') {
       const group = program => program.deadline ? Number(cutoff(program) < now) : 2;
       return group(a) - group(b) ||

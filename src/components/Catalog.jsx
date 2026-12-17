@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import { normalize, defaultFilters, deadlineDate, filterPrograms, filtersFrom, formatDate, fundingSummary, checkedSteps, statusOf } from '../lib/catalog.js';
+import {
+  checkedSteps, deadlineDate, defaultFilters, discoveryBadgeDuration, filterPrograms, filtersFrom,
+  formatDate, fundingSummary, isNewlyDiscovered, normalize, statusOf,
+} from '../lib/catalog.js';
 import { flags, messages, topicName } from '../lib/i18n.js';
 import { editProgramUrl, newProgramUrl, repositoryUrl } from '../lib/repository.js';
 
@@ -46,7 +49,7 @@ function Funding({ program, t, compact = false }) {
   </div>;
 }
 
-function Card({ program, locale, t, saved, onOpen, onFavorite, status }) {
+function Card({ program, locale, t, saved, onOpen, onFavorite, status, isNew }) {
   return <article className="card">
     <button type="button" className="card-open" aria-haspopup="dialog" onClick={onOpen}>
       <RegionIcon region={program.region} />
@@ -54,7 +57,10 @@ function Card({ program, locale, t, saved, onOpen, onFavorite, status }) {
         <span className="card-meta">{program.org} · {program.city} · {t.regions[program.region]}</span>
         <span className="card-title">{program.title}</span>
         <span className="card-audience">{program.audienceLabel}</span>
-        <span className="tags">{program.tags.map(tag => <span className="tag" key={tag}>{topicName(locale, tag)}</span>)}</span>
+        <span className="tags">
+          {isNew && <span className="tag new-badge">{t.newBadge}</span>}
+          {program.tags.map(tag => <span className="tag" key={tag}>{topicName(locale, tag)}</span>)}
+        </span>
       </span>
       <span className="card-side">
         <Status status={status} t={t} />
@@ -162,7 +168,7 @@ function UpdateCredit({ attribution, t }) {
   </span>;
 }
 
-function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, toggleStep }) {
+function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, toggleStep, isNew }) {
   const [copyStatus, setCopyStatus] = useState('copy');
   const deadline = program.deadline
     ? deadlineDate(program, locale) + (program.time ? ', ' + program.time : '') + (program.zone ? ' ' + program.zone : '')
@@ -190,6 +196,7 @@ function ProgramDetail({ program, locale, t, status, saved, onFavorite, steps, t
       </div>
       <p className="detail-desc">{program.description}</p>
       <div className="tags"><Status status={status} t={t} />
+        {isNew && <span className="tag new-badge">{t.newBadge}</span>}
         {program.tags.map(tag => <span className="tag" key={tag}>{topicName(locale, tag)}</span>)}
       </div>
     </div>
@@ -239,9 +246,22 @@ export default function Catalog({ locale, apiUrl }) {
   const [selectedId, setSelectedId] = useState(null);
   const [favorites, setFavorites] = useState([]);
   const [progress, setProgress] = useState({});
+  const [, refreshClock] = useState(0);
   const dialog = useRef(null);
   const lastCard = useRef(null);
-  const fetchNow = Date.now();
+  const now = Date.now();
+
+  useEffect(() => {
+    if (!programs) return;
+    const nextChange = programs.reduce((next, program) => {
+      const discoveredAt = Date.parse(program.discoveredAt);
+      const changeAt = discoveredAt > now ? discoveredAt : discoveredAt + discoveryBadgeDuration;
+      return changeAt > now ? Math.min(next, changeAt) : next;
+    }, Infinity);
+    if (!Number.isFinite(nextChange)) return;
+    const timer = setTimeout(() => refreshClock(tick => tick + 1), Math.min(nextChange - Date.now(), 2_147_483_647));
+    return () => clearTimeout(timer);
+  }, [programs, now]);
 
   useEffect(() => {
     function syncUrl() {
@@ -336,7 +356,7 @@ export default function Catalog({ locale, apiUrl }) {
     setProgress(next);
   }
 
-  const visible = programs ? filterPrograms(programs, filters, favorites, locale, fetchNow) : [];
+  const visible = programs ? filterPrograms(programs, filters, favorites, locale, now) : [];
   const regions = Object.fromEntries([...new Set(programs?.map(program => program.region) || [])]
     .map(region => [region, t.regions[region]]).sort((a, b) => a[1].localeCompare(b[1], locale)));
   const topics = [...new Set(programs?.flatMap(program => program.tags) || [])]
@@ -380,6 +400,7 @@ export default function Catalog({ locale, apiUrl }) {
           <select value={filters.sort} aria-label={t.sorting} onChange={event => setFilter('sort', event.target.value)}>
             <option value="priority">{t.priority}</option><option value="deadline">{t.byDeadline}</option>
             <option value="title">{t.byTitle}</option>
+            <option value="discovered">{t.byDiscovery}</option>
           </select>
         </div>
         <div className="tabs status-tabs" aria-label={t.statusFilter}>
@@ -393,7 +414,7 @@ export default function Catalog({ locale, apiUrl }) {
             : !programs ? <p className="empty">{t.loading}</p>
             : !visible.length ? <p className="empty">{filters.view === 'saved' && !favorites.length ? t.emptySaved : t.empty}</p>
             : visible.map(program => <Card key={program.id} program={program} locale={locale} t={t}
-              status={statusOf(program, fetchNow)} saved={favorites.includes(program.id)}
+              status={statusOf(program, now)} isNew={isNewlyDiscovered(program, now)} saved={favorites.includes(program.id)}
               onOpen={event => openProgram(program.id, event)} onFavorite={() => toggleFavorite(program.id)} />)}
         </div>
       </div>
@@ -409,7 +430,8 @@ export default function Catalog({ locale, apiUrl }) {
           </div>
         </div>
         {selected && <ProgramDetail key={selected.id} program={selected} locale={locale} t={t}
-          status={statusOf(selected, fetchNow)} saved={favorites.includes(selected.id)} onFavorite={() => toggleFavorite(selected.id)}
+          status={statusOf(selected, now)} isNew={isNewlyDiscovered(selected, now)}
+          saved={favorites.includes(selected.id)} onFavorite={() => toggleFavorite(selected.id)}
           steps={checkedSteps(selected.checklist, progress[selected.id])}
           toggleStep={toggleStep} />}
       </div>

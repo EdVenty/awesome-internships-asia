@@ -1,12 +1,15 @@
 export function readCatalogContent(entries) {
   return Object.entries(entries).sort(([a], [b]) => a.localeCompare(b)).map(([path, program]) => {
     const file = path.split('/').at(-1);
-    const { id, en, checklist } = program;
+    const { id, en, checklist, discoveredAt } = program;
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id) || file !== id + '.json' ||
         !program.title || !program.region || !program.audience?.length || !program.tags?.length ||
         !program.sources?.length || program.sources.some(source => new URL(source.url).protocol !== 'https:') ||
         (program.costType !== undefined && !['free', 'fee', 'unknown'].includes(program.costType)) ||
         (program.deadline && !/^\d{4}-\d{2}-\d{2}$/.test(program.deadline)) ||
+        (discoveredAt !== undefined && (typeof discoveredAt !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(discoveredAt) ||
+          new Date(discoveredAt).toJSON()?.slice(0, 10) !== discoveredAt)) ||
+        en?.discoveredAt !== undefined ||
         !checklist?.length || en?.sourceLabels?.length !== program.sources.length ||
         ['city', 'audienceLabel', 'period', 'description', 'eligibility', 'research', 'language', 'fundingLabel',
           'funding', 'route', 'notes', 'zone', 'opensLabel', 'deadlineNote', 'fee']

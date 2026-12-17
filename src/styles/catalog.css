@@ -68,6 +68,7 @@ select {
 .topic-field legend { margin-bottom: 8px; padding: 0; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag { display: inline-flex; align-items: center; padding: 4px 9px; border-radius: 7px; line-height: 1.25; font-size: .815rem; color: #4c3678; background: #eeebfc; border: 1px solid transparent; }
+.new-badge { background: #e2ff8b; color: var(--navy); font-weight: 760; }
 button.tag:hover { border-color: #b9a6eb; }
 button.tag[aria-pressed="true"] { background: var(--purple); color: white; }
 .search { position: relative; display: block; }
