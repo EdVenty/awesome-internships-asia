@@ -16,7 +16,7 @@
   "fundingType": "stipend",
   "checked": "2026-12-18",
   "priority": 30,
-  "status": "upcoming",
+  "status": "open",
   "offset": "+08:00",
   "sources": [
     {
@@ -39,7 +39,7 @@
       "HKU Scholars Hub"
     ],
     "city": "Hong Kong",
-    "period": "31 May – 6 August 2027 (main schedule). The first two weeks may be online; in-person attendance starts June 14. A note lists August 7 as the end date; confirm before booking.",
+    "period": "31 May – 6 August 2027 (main schedule). The first two weeks may be online; in-person attendance starts June 14. If final exams prevent arrival by June 14, the Graduate School may approve online participation until the exams end. A note lists August 7 as the end date; confirm before booking.",
     "description": "Ten-week research programme with an HKU faculty mentor, run by the Graduate School.",
     "eligibility": "Main target: Year 3–4 undergraduates with CGPA ≥3.6 or equivalent; master’s students with a first-class honours bachelor’s degree or equivalent. The FAQ welcomes strong Year 2 applicants with excellent academic results or substantial research experience; senior undergraduates have priority.",
     "research": "Select a faculty, unit, research area and preferred mentor(s); contacting prospective mentors before applying is encouraged. Placement and mentor assignment depend on selection.",
@@ -53,7 +53,7 @@
     "fundingLabel": "HK$10,000 + reimbursements"
   },
   "city": "Гонконг",
-  "period": "31 мая – 6 августа 2027 (по основной таблице). Первые две недели могут быть онлайн; с 14 июня требуется очное участие. В примечании конец указан 7 августа — уточни перед бронированием.",
+  "period": "31 мая – 6 августа 2027 (по основной таблице). Первые две недели могут быть онлайн; с 14 июня требуется очное участие. Если выпускные или семестровые экзамены мешают приехать к 14 июня, Graduate School может заранее одобрить участие онлайн до их окончания. В примечании конец указан 7 августа — уточни перед бронированием.",
   "description": "Десятинедельная исследовательская программа Graduate School под руководством преподавателя HKU.",
   "eligibility": "Основная аудитория: бакалавры 3–4 курса с CGPA ≥3,6 или эквивалентом; магистранты с дипломом бакалавра уровня First Class Honours или эквивалентом. FAQ допускает заявки сильных студентов 2 курса с отличной успеваемостью или значительным исследовательским опытом; старшие курсы имеют преимущество.",
   "research": "Выбери факультет, подразделение, тему и предполагаемого наставника; контакт с наставником до заявки рекомендуется. Конкретное место и руководитель определяются по результатам отбора.",
