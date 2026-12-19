@@ -1,6 +1,6 @@
 {
   "id": "hku-srp",
-  "title": "HKU Summer Research Programme",
+  "title": "HKU Summer Research Programme 2027",
   "org": "The University of Hong Kong",
   "region": "HK",
   "audience": [
@@ -13,50 +13,112 @@
     "Информатика"
   ],
   "languageType": "varies",
-  "fundingType": "unknown",
-  "checked": "2026-12-11",
+  "fundingType": "stipend",
+  "checked": "2026-12-18",
   "priority": 30,
-  "status": "pending",
+  "status": "open",
   "offset": "+08:00",
   "sources": [
     {
-      "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026",
-      "label": "Официальная страница программы"
+      "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2027",
+      "label": "HKU · объявление и FAQ 2027"
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/research_areas",
+      "label": "Научные направления HKU"
+    },
+    {
+      "url": "https://hub.hku.hk/",
+      "label": "Каталог преподавателей HKU"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official program page"
+      "HKU · 2027 call and FAQ",
+      "HKU research areas",
+      "HKU Scholars Hub"
     ],
     "city": "Hong Kong",
-    "period": "Next intake dates are pending.",
-    "description": "A mentored summer research programme run by HKU Graduate School.",
-    "eligibility": "Check eligible study years, enrolment and academic requirements in the next call.",
-    "research": "Potential mentors are listed by faculty.",
-    "route": "Use the SRP portal once the new call is published.",
-    "notes": "The official announcement covers the completed 2026 intake.",
-    "funding": "Confirm funding terms in the current call.",
-    "audienceLabel": "Undergraduate, Master’s"
+    "period": "31 May – 6 August 2027 (main schedule). The first two weeks may be online; in-person attendance starts June 14. If final exams prevent arrival by June 14, the Graduate School may approve online participation until the exams end. A note lists August 7 as the end date; confirm before booking.",
+    "description": "Ten-week research programme with an HKU faculty mentor, run by the Graduate School.",
+    "eligibility": "Main target: Year 3–4 undergraduates with CGPA ≥3.6 or equivalent; master’s students with a first-class honours bachelor’s degree or equivalent. The FAQ welcomes strong Year 2 applicants with excellent academic results or substantial research experience; senior undergraduates have priority.",
+    "research": "Select a faculty, unit, research area and preferred mentor(s); contacting prospective mentors before applying is encouraged. Placement and mentor assignment depend on selection.",
+    "route": "Apply directly online. Prepare a CV, transcript, photo, 300–500-word personal statement and 100–200-word research interests. If instruction is not in English, include a test result where available. The latest available transcript is accepted at application.",
+    "notes": "Non-local students without right of abode or right to land require a student visa; apply immediately after acceptance. Confirm placement arrangements after selection.",
+    "funding": "HK$10,000 upon successful completion; reimbursement of airfare up to HK$5,000 and university accommodation up to HK$5,000. Hong Kong residents or students only receive accommodation support. Amounts subject to budget approval.",
+    "audienceLabel": "Undergraduate, Master’s",
+    "zone": "HKT (UTC+8)",
+    "language": "High English proficiency is a selection criterion. Applicants outside Hong Kong whose instruction and exams are not entirely in English are asked for a test result. The FAQ permits applications before taking a test; this remains a selection consideration.",
+    "fee": "HK$300 non-refundable application fee.",
+    "fundingLabel": "HK$10,000 + reimbursements"
   },
   "city": "Гонконг",
-  "period": "Даты следующего набора уточняются.",
-  "description": "Летняя исследовательская программа Graduate School с наставником.",
-  "eligibility": "Проверь допустимые курсы, формат обучения и академические требования в следующем наборе.",
-  "research": "Публикуются списки потенциальных руководителей по факультетам.",
-  "route": "Используй портал SRP после публикации текущего конкурса.",
-  "notes": "Официальная страница относится к завершённому набору 2026.",
-  "funding": "Условия финансирования уточни по текущему объявлению.",
+  "period": "31 мая – 6 августа 2027 (по основной таблице). Первые две недели могут быть онлайн; с 14 июня требуется очное участие. Если выпускные или семестровые экзамены мешают приехать к 14 июня, Graduate School может заранее одобрить участие онлайн до их окончания. В примечании конец указан 7 августа — уточни перед бронированием.",
+  "description": "Десятинедельная исследовательская программа Graduate School под руководством преподавателя HKU.",
+  "eligibility": "Основная аудитория: бакалавры 3–4 курса с CGPA ≥3,6 или эквивалентом; магистранты с дипломом бакалавра уровня First Class Honours или эквивалентом. FAQ допускает заявки сильных студентов 2 курса с отличной успеваемостью или значительным исследовательским опытом; старшие курсы имеют преимущество.",
+  "research": "Выбери факультет, подразделение, тему и предполагаемого наставника; контакт с наставником до заявки рекомендуется. Конкретное место и руководитель определяются по результатам отбора.",
+  "route": "Самостоятельная онлайн-заявка. Подготовь CV и выписку, фото, мотивационное заявление 300–500 слов и описание исследовательских интересов 100–200 слов. Для неанглоязычного обучения приложи тест, если имеется. FAQ разрешает последнюю доступную выписку.",
+  "notes": "Для участников без права проживания в Гонконге требуется студенческая виза; после зачисления подавай сразу. Даты и условия мест уточняй после отбора.",
+  "funding": "HK$10 000 после успешного завершения; компенсация авиабилетов до HK$5 000 и университетского жилья до HK$5 000. Студентам, проживающим или учащимся в Гонконге, только компенсация жилья. Суммы зависят от утверждения бюджета.",
   "audienceLabel": "Бакалавриат, Магистратура",
   "checklist": [
     {
       "id": "mentor",
-      "ru": "Выбери темы по списку наставников",
-      "en": "Choose topics from the mentor lists"
+      "ru": "Выбери научное направление и предполагаемых руководителей",
+      "en": "Select research areas and prospective mentors",
+      "guide": {
+        "source": 1,
+        "ru": "Изучи научные направления и предложи одного или нескольких наставников; связь до подачи рекомендуется.",
+        "en": "Explore research areas and propose one or more mentors; early contact is encouraged."
+      }
+    },
+    {
+      "id": "transcript",
+      "ru": "Подготовь последнюю доступную выписку и данные об образовании",
+      "en": "Prepare the latest available transcript and academic details"
+    },
+    {
+      "id": "cv",
+      "ru": "Подготовь резюме с исследовательским опытом и достижениями",
+      "en": "Prepare a CV with research experience and achievements"
+    },
+    {
+      "id": "statement",
+      "ru": "Напиши personal statement (300–500 слов)",
+      "en": "Write a 300–500-word personal statement"
+    },
+    {
+      "id": "research",
+      "ru": "Опиши исследовательские интересы (100–200 слов)",
+      "en": "Write 100–200 words on research interests"
+    },
+    {
+      "id": "english",
+      "ru": "Подготовь подтверждение английского, если имеется",
+      "en": "Prepare English proficiency evidence, if available"
+    },
+    {
+      "id": "photo",
+      "ru": "Подготовь фотографию паспортного формата",
+      "en": "Prepare a passport-sized photo"
     },
     {
       "id": "submit",
-      "ru": "Подготовь пакет по требованиям актуального набора",
-      "en": "Prepare the package for the current intake"
+      "ru": "Заполни заявку и оплати невозвратный взнос HK$300",
+      "en": "Complete the application and pay the HK$300 non-refundable fee"
     }
-  ]
+  ],
+  "opens": "2027-01-04",
+  "openTime": "10:00",
+  "deadline": "2027-02-03",
+  "time": "17:00",
+  "costType": "fee",
+  "researchSources": [
+    1,
+    2
+  ],
+  "zone": "HKT (UTC+8)",
+  "language": "Высокий уровень английского оценивается при отборе. Результат теста запрашивается у студентов вузов за пределами Гонконга с не полностью англоязычным обучением и экзаменами. FAQ разрешает подать заявку, даже если тест ещё не сдан; это учитывается при отборе.",
+  "fee": "HK$300, невозвратный взнос за подачу.",
+  "fundingLabel": "HK$10 000 + компенсации"
 }
