@@ -15,7 +15,7 @@
   ],
   "languageType": "varies",
   "fundingType": "stipend",
-  "checked": "2026-12-11",
+  "checked": "2026-12-20",
   "priority": 30,
   "status": "open",
   "offset": "+08:00",
@@ -27,17 +27,22 @@
     {
       "label": "Официальный список проектов IRIS 2027 (PDF)",
       "url": "https://nusgs.nus.edu.sg/wp-content/uploads/2026/12/IRIS_project_list_May_Aug_2027.pdf#page=1"
+    },
+    {
+      "url": "https://nusgs.nus.edu.sg/page/IRISNUSFAQ/",
+      "label": "Официальные ответы на вопросы о допуске"
     }
   ],
   "en": {
     "sourceLabels": [
       "Official program page",
-      "Official IRIS 2027 project list (PDF)"
+      "Official IRIS 2027 project list (PDF)",
+      "Official eligibility FAQ"
     ],
     "city": "Singapore",
     "period": "24 May–23 July, 2 August–1 October or 2 August–29 October 2027",
     "description": "A supervised research attachment run by NUS Graduate School, with exposure to its graduate programmes.",
-    "eligibility": "Minimum overall or major GPA of 3.5/4.0. Undergraduates must complete two years by the start. Current NUS students are ineligible. Full-time enrolment must continue throughout the internship.",
+    "eligibility": "Minimum overall or major GPA of 3.5/4.0 or equivalent. NUS assesses equivalency using the institution’s grading scale and overall academic performance. Undergraduates must complete two years by the start. Current NUS students are ineligible. Full-time enrolment must continue throughout the internship.",
     "research": "Check available dates and the projects and supervisors linked from the programme page. The May intake has more places.",
     "route": "Apply through the portal and verify that both references arrive by 15 January.",
     "notes": "Results are expected the week of 5 April.",
@@ -50,7 +55,7 @@
   "city": "Сингапур",
   "period": "24 мая – 23 июля, 2 августа – 1 октября или 2 августа – 29 октября 2027",
   "description": "Исследовательская стажировка NUS Graduate School с наставником и возможностью познакомиться с магистратурой и аспирантурой NUS.",
-  "eligibility": "Общий GPA или GPA по специальности от 3,5/4,0. Бакалаврам нужно завершить два года обучения к старту. Действующие студенты NUS не допускаются. Нужно учиться очно и сохранять статус студента весь срок стажировки.",
+  "eligibility": "Общий GPA или GPA по специальности от 3,5/4,0 или эквивалент. NUS оценивает эквивалентность по шкале вуза и общей успеваемости. Бакалаврам нужно завершить два года обучения к старту. Действующие студенты NUS не допускаются. Нужно учиться очно и сохранять статус студента весь срок стажировки.",
   "research": "Выбери доступные сроки и изучи проекты и руководителей на странице программы. Мест в майском потоке больше.",
   "route": "Подай заявку через портал и проверь поступление двух рекомендаций к 15 января.",
   "notes": "Результаты ожидаются на неделе 5 апреля.",
