@@ -30,7 +30,7 @@
       "ru": "Недатированное объявление о проекте по геометрии для 3D-зрения или физически обоснованного ML с целью публикации. Наличие места нужно уточнить."
     }
   ],
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "city": "Токио",
   "audienceLabel": "Студенты; ограничения по ступени не опубликованы",
   "period": "Круглый год; обычно от трёх месяцев для тех, кому нужна виза.",
@@ -65,7 +65,8 @@
     "sourceLabels": [
       "OMRON application and terms",
       "Tatsunori Taniai’s call and projects"
-    ]
+    ],
+    "research": "An advertised Tokyo topic is Body Integration Learning: robot skill learning through human–robot interaction. This topic requires Python or C++ and R&D experience in robotics or HCI/VR. ROS, paper-submission and robot competition experience are preferred, not required. The project aims for a paper submission; publication is not guaranteed."
   },
   "checklist": [
     {
@@ -83,5 +84,6 @@
       "ru": "Подай форму и укажи ссылку на CV",
       "en": "Submit the form with a link to your CV"
     }
-  ]
+  ],
+  "research": "Среди объявленных тем в Токио — Body Integration Learning: обучение навыкам через взаимодействие человека и робота. Для этой темы нужны Python или C++ и опыт разработки в робототехнике либо HCI/VR. ROS, опыт подачи статей и соревнований желательны, но не обязательны. Проект нацелен на подачу статьи; публикация не гарантирована."
 }
