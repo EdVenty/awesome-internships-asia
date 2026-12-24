@@ -7,7 +7,7 @@
   "audience": [
     "bachelor"
   ],
-  "audienceLabel": "Бакалавриат после 2 лет обучения",
+  "audienceLabel": "Бакалавриат: обычно после 2 лет обучения",
   "tags": [
     "Инженерия",
     "ИИ и ML",
@@ -15,7 +15,7 @@
   ],
   "period": "14 июня – 6 августа 2027, 8 недель",
   "description": "Работа над выбранным исследовательским проектом с руководителем и итоговая презентация на английском.",
-  "eligibility": "Очное обучение в зарубежном вузе за пределами Китая. К началу программы — 18 лет и минимум два завершённых года обучения. CGA от 3,0/4,0 или эквивалент.",
+  "eligibility": "Очное обучение в зарубежном вузе за пределами Китая. К началу программы — 18 лет и обычно минимум два завершённых года обучения. Кандидатов после первого курса также могут рассмотреть при наличии исследовательского опыта, потенциала и сильной успеваемости. CGA от 3,0/4,0 или эквивалент.",
   "research": "HKUST публикует проекты по подразделениям с именами руководителей. В подборке есть проект Гарри Яна по оценке видеомоделей для воплощённого ИИ, а также инженерные проекты по подводной робототехнике. Доступность проверяй по каталогу перед подачей.",
   "languageType": "proof",
   "language": "На открытом маршруте требуется подтверждение английского, если это не язык обучения в домашнем вузе.",
@@ -47,10 +47,10 @@
   "fee": "HKD 17 700",
   "en": {
     "city": "Hong Kong",
-    "audienceLabel": "Undergraduates after two years of study",
+    "audienceLabel": "Undergraduates, normally after two years of study",
     "period": "14 June – 6 August 2027 · 8 weeks",
     "description": "A mentored project and final research presentation in English.",
-    "eligibility": "Full-time undergraduate enrolment at an overseas non-Chinese institution, age 18 or older and two completed academic years by the start, with a CGA of at least 3.0/4.0 or equivalent.",
+    "eligibility": "Full-time undergraduate enrolment at an overseas non-Chinese institution, age 18 or older by the start, and normally two completed academic years. Applicants who have completed Year 1 may also be considered if they demonstrate research potential, prior research experience and strong academics. CGA of at least 3.0/4.0 or equivalent.",
     "research": "HKUST lists projects by department and names each supervisor. Examples include Harry Yang’s project on evaluating video world models for embodied AI and engineering projects on underwater robotics. Check the project catalog for availability.",
     "language": "On the open route, English evidence is required where English is not the teaching language at your university.",
     "fundingLabel": "",
@@ -934,5 +934,6 @@
       "en": "Project supervisor · Prof Fangneng ZHAN",
       "ru": "Руководитель проекта · Prof Fangneng ZHAN"
     }
-  ]
+  ],
+  "checked": "2026-12-24"
 }
