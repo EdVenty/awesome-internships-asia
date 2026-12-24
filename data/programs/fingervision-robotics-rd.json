@@ -1,0 +1,70 @@
+{
+  "id": "fingervision-robotics-rd",
+  "title": "FingerVision Robotics R&D Intern",
+  "org": "FingerVision",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика"
+  ],
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "checked": "2026-12-20",
+  "discoveredAt": "2026-12-20",
+  "priority": 35,
+  "status": "open",
+  "offset": "+09:00",
+  "sources": [
+    {
+      "url": "https://hrmos.co/pages/fingervision/jobs/FV-911-INTERN-RD",
+      "label": "Официальная вакансия и форма заявки"
+    }
+  ],
+  "city": "Токио",
+  "description": "Оплачиваемая стажировка по управлению роботами-манипуляторами и проверке алгоритмов на реальном оборудовании.",
+  "period": "Даты и продолжительность не указаны.",
+  "eligibility": "Студенты робототехники, информатики, инженерии, управления, ИИ и смежных направлений. Нужен опыт программирования на Python, основы ROS и управления манипуляторами, умение самостоятельно разбираться в технических задачах.",
+  "language": "Объявление на японском и английском; рабочий язык и требования к сертификатам не указаны.",
+  "research": "Генерация движений, захват и планирование траекторий; в зависимости от проекта возможна работа с визуально-тактильной обратной связью, компьютерным зрением и обучением роботов.",
+  "fundingLabel": "От ¥1 500/ч",
+  "funding": "От ¥1 500 в час, ставка зависит от навыков. Поддержка с визой и покрытие международных расходов не указаны.",
+  "route": "Прямая заявка через форму компании. Основное место работы — Токио; возможны поездки на другие площадки.",
+  "deadlineNote": "Публичный срок закрытия не указан.",
+  "checklist": [
+    {
+      "id": "experience",
+      "ru": "Подготовь примеры работы с Python, ROS и управлением манипуляторами",
+      "en": "Prepare examples showing Python, ROS and robot manipulator control experience"
+    },
+    {
+      "id": "terms",
+      "ru": "Уточни рабочий язык, даты, допуск студентов зарубежных вузов и визу",
+      "en": "Check working language, dates, eligibility for overseas students and visa requirements"
+    },
+    {
+      "id": "submit",
+      "ru": "Подай заявку через форму компании",
+      "en": "Apply through the company’s form"
+    }
+  ],
+  "en": {
+    "sourceLabels": [
+      "Official role and application form"
+    ],
+    "city": "Tokyo",
+    "description": "Paid research and development internship in robot arm control and experiments on real hardware.",
+    "period": "Dates and duration are not stated.",
+    "eligibility": "Current students in robotics, computing, engineering, control, AI or related fields. Requires Python experience, basic ROS and manipulator control knowledge, and ability to investigate technical challenges independently.",
+    "language": "The posting is in Japanese and English; working language and test requirements are not stated.",
+    "research": "Motion generation, grasping and trajectory planning. Depending on the project, work may involve vision-based tactile feedback, computer vision or robot learning.",
+    "fundingLabel": "From ¥1,500/hour",
+    "funding": "From ¥1,500/hour, depending on skills. Visa support and international travel coverage are not stated.",
+    "route": "Apply directly through the company’s form. The primary site is Tokyo; travel to other sites may be required.",
+    "deadlineNote": "No closing date is published."
+  }
+}
