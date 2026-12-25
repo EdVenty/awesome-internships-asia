@@ -15,9 +15,9 @@
   ],
   "languageType": "varies",
   "fundingType": "stipend",
-  "checked": "2026-12-13",
+  "checked": "2026-12-25",
   "priority": 30,
-  "status": "scheduled",
+  "status": "open",
   "offset": "+09:00",
   "sources": [
     {
@@ -27,22 +27,27 @@
     {
       "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf",
       "label": "Список групп R-CCS 2027 (PDF)"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScYurQFO2SC70UdN2YNPSYcImb70jVOVkXdnKwYb6dWRvf6bQ/viewform",
+      "label": "Форма заявки RIKEN"
     }
   ],
   "en": {
     "sourceLabels": [
       "Official program page",
-      "2027 R-CCS team roster (PDF)"
+      "2027 R-CCS team roster (PDF)",
+      "RIKEN application form"
     ],
     "city": "Kobe, Tokyo or Wako",
     "period": "Up to 85 days between 3 August and 23 December 2027",
     "description": "An on-site research internship in high-performance computational science.",
-    "eligibility": "Primarily for PhD students at universities outside Japan. Undergraduates and master’s students may apply to teams that explicitly accept them. Remain enrolled throughout.",
+    "eligibility": "Primarily for PhD students at universities outside Japan. Eligible host teams may consider outstanding undergraduates and master’s students at their discretion. Remain enrolled throughout and be able to obtain an institutional letter after selection. Unsuccessful Term 1 applicants cannot reapply for Term 2.",
     "research": "Use the team roster to check locations, eligibility and topics, and explain the fit of both team choices.",
-    "route": "Use the Term 2 form. Overseas applicants should allow approximately four months after selection for administrative and immigration procedures.",
-    "notes": "Term 1 closed on 1 December 2026. This record covers Term 2.",
+    "route": "First upload the two PDFs (motivation and research achievements) using the link in the form, then complete the Google Form, including education and work experience. Allow approximately four months after selection for administrative and immigration procedures.",
+    "notes": "Term 1 closed on 1 December 2026. This record covers Term 2. The official home-institution letter on RIKEN’s template is required only after selection. The form also asks whether the academic supervisor has been informed.",
     "language": "Confirm the working language with the team.",
-    "funding": "Round-trip travel, furnished accommodation and JPY 3,000 per attendance day. Commuting reimbursed up to JPY 45,000 per month.",
+    "funding": "Round-trip travel, furnished accommodation and JPY 3,000 per attendance day. Commuting reimbursed up to JPY 45,000 per month. Interns pay for accident and liability insurance.",
     "audienceLabel": "Undergraduate, Master’s, PhD",
     "zone": "JST (UTC+9)",
     "fundingLabel": "JPY 3,000 per day, travel and housing"
@@ -50,12 +55,12 @@
   "city": "Кобе, Токио или Вако",
   "period": "До 85 дней с 3 августа по 23 декабря 2027",
   "description": "Очная исследовательская стажировка по высокопроизводительным вычислениям.",
-  "eligibility": "Основная аудитория — аспиранты зарубежных вузов. Бакалавры и магистранты могут податься в группы, которые прямо указали такой допуск. Сохраняй статус студента весь срок.",
+  "eligibility": "Основная аудитория — аспиранты зарубежных вузов. Бакалавров и магистрантов могут рассмотреть подходящие группы по своему усмотрению. Нужно сохранить статус студента весь срок и иметь возможность получить официальное письмо от вуза после отбора. Неудачная заявка на Term 1 исключает повторную подачу на Term 2.",
   "research": "Проверь PDF с командами и площадками. Для первого и второго выбора нужно объяснить интерес к проекту.",
-  "route": "Загрузи материалы через форму второго периода. Для оформления после отбора участникам из-за рубежа нужно закладывать примерно четыре месяца.",
-  "notes": "Первый период закрыл приём 1 декабря 2026. Срок этой карточки относится ко второму периоду.",
+  "route": "Сначала загрузи два PDF (мотивация и исследовательские достижения) по указанной в форме ссылке, затем заполни Google Form, включая образование и опыт работы. Для оформления после отбора участникам из-за рубежа нужно закладывать примерно четыре месяца.",
+  "notes": "Первый период закрыл приём 1 декабря 2026. Срок этой карточки относится ко второму периоду. Официальное письмо от вуза по шаблону RIKEN требуется только после отбора. В форме также спрашивают, уведомлён ли академический руководитель.",
   "language": "Рабочий язык уточни по команде.",
-  "funding": "Оплачивают перелёт туда и обратно, предоставляют меблированное жильё и ¥3 000 за день присутствия. Проезд компенсируют до ¥45 000 в месяц.",
+  "funding": "Оплачивают перелёт туда и обратно, предоставляют меблированное жильё и ¥3 000 за день присутствия. Проезд компенсируют до ¥45 000 в месяц. Страхование от несчастных случаев и гражданской ответственности оплачивает стажёр.",
   "audienceLabel": "Бакалавриат, Магистратура, Аспирантура",
   "checklist": [
     {
@@ -65,12 +70,12 @@
     },
     {
       "id": "cv",
-      "ru": "Заполни обе вкладки CV по шаблону RIKEN",
-      "en": "Complete both sheets of the official RIKEN CV template",
+      "ru": "Подготовь сведения об образовании и опыте для онлайн-формы",
+      "en": "Prepare education and work experience for the online form",
       "guide": {
-        "ru": "Принимают только формат .xlsx по шаблону из объявления.",
-        "en": "Use the template linked from the call and submit it as .xlsx.",
-        "source": 0
+        "ru": "CV теперь заполняется в разделах образования и опыта в Google Form; отдельный XLSX не указан. Если дата выпуска неизвестна, укажи ожидаемый год и месяц.",
+        "en": "The CV is now entered in the Google Form education and experience sections; a separate XLSX is not listed. Enter the expected graduation year and month if not finalized.",
+        "source": 2
       }
     },
     {
@@ -78,28 +83,38 @@
       "ru": "Опиши мотивацию для обеих групп",
       "en": "Explain fit for both teams",
       "guide": {
-        "ru": "Для каждой укажи направление, причину выбора и желаемые сроки. Допустим PDF или DOCX.",
-        "en": "State the field, motivation and preferred period for both teams. PDF or DOCX is accepted.",
-        "source": 0
+        "ru": "Для каждой группы укажи направление, причину выбора и желаемые сроки. Сайт допускает PDF или DOCX, но форма просит PDF — используй PDF.",
+        "en": "State the field, motivation and preferred period for both teams. The website allows PDF or DOCX, but the form requests PDF; use PDF.",
+        "source": 2
       }
     },
     {
       "id": "research-record",
       "ru": "Подготовь описание исследовательских достижений",
-      "en": "Prepare a summary of research achievements"
+      "en": "Prepare a summary of research achievements",
+      "guide": {
+        "ru": "Подготовь отдельный PDF; загрузи его вместе с мотивацией по ссылке в форме.",
+        "en": "Prepare a separate PDF and upload it with the motivation using the link in the form.",
+        "source": 2
+      }
     },
     {
       "id": "submit",
-      "ru": "Загрузи документы до полудня по JST",
-      "en": "Upload by noon JST"
+      "ru": "Загрузи оба PDF и отправь Google Form до полудня JST",
+      "en": "Upload both PDFs and submit the Google Form by noon JST",
+      "guide": {
+        "ru": "Без загрузки обоих документов и отправки Google Form заявку не рассмотрят.",
+        "en": "Both document uploads and the Google Form are required for screening.",
+        "source": 2
+      }
     },
     {
       "id": "institution-letter",
-      "ru": "Согласуй официальное письмо от своего вуза",
-      "en": "Arrange the official letter from your home institution",
+      "ru": "После отбора оформи официальное письмо от вуза",
+      "en": "After selection, arrange the official institutional letter",
       "guide": {
-        "ru": "Сверь требования к подписанту и срок подачи с координаторами R-CCS.",
-        "en": "Check signatory requirements and timing with R-CCS.",
+        "ru": "RIKEN пришлёт шаблон после отбора. Подписывает ректор, руководитель учебной программы, подразделения или стажировочной программы, но не сам по себе научный руководитель.",
+        "en": "RIKEN provides the template after selection. The signatory must be the university president, course director, department head or internship program head, not merely the dissertation advisor.",
         "source": 0
       }
     }
@@ -139,8 +154,8 @@
     {
       "name": "High Performance Artificial Intelligence Systems Research Team",
       "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=1",
-      "en": "Lead · Mohamed Wahib · No. 5",
-      "ru": "Руководитель · Mohamed Wahib · № 5"
+      "en": "Mohamed Wahib’s Tokyo team: AI performance modeling and computational kernels. Term 2 available; PhD preferred, exceptional lower-degree students welcome; research and publication experience not required.",
+      "ru": "Команда Mohamed Wahib, Токио: моделирование производительности ИИ и вычислительные ядра. Term 2 доступен; предпочтение аспирантам, но рассматривают сильных студентов более ранних ступеней; опыт исследований и публикаций необязателен."
     },
     {
       "name": "Supercomputing Performance Research Team",
