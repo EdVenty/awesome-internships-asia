@@ -14,15 +14,19 @@
     "ИИ и ML"
   ],
   "languageType": "varies",
-  "fundingType": "stipend",
-  "checked": "2026-12-17",
+  "fundingType": "unknown",
+  "checked": "2026-12-26",
   "priority": 35,
-  "status": "open",
+  "status": "pending",
   "offset": "+09:00",
   "sources": [
     {
-      "url": "https://muso-action.com/en/careers/research-intern",
-      "label": "Официальная вакансия и форма заявки"
+      "url": "https://muso-action.com/en/careers",
+      "label": "Текущая страница вакансий компании"
+    },
+    {
+      "url": "https://muso-action.com/ja/careers",
+      "label": "Текущая страница вакансий (японский)"
     }
   ],
   "checklist": [
@@ -33,40 +37,41 @@
     },
     {
       "id": "terms",
-      "ru": "Уточни рабочий язык, право на работу и возможность визовой поддержки",
-      "en": "Confirm working language, work authorization, and visa support"
+      "ru": "Уточни, открыт ли набор, рабочий язык, право на работу и визовую поддержку",
+      "en": "Confirm recruitment is open, working language, work authorization, and visa support"
     },
     {
       "id": "submit",
-      "ru": "Подай заявку через форму компании",
-      "en": "Apply through the company’s form"
+      "ru": "Если набор возобновится, подай заявку через актуальную форму компании",
+      "en": "If recruitment reopens, apply through the current company form"
     }
   ],
   "en": {
     "sourceLabels": [
-      "Official role and application form"
+      "Current company careers page",
+      "Current Japanese careers page"
     ],
     "city": "Tokyo",
     "audienceLabel": "No degree level specified",
-    "period": "At least one month. Normally at least two days per week and four hours per day; full-time possible.",
-    "description": "Paid research internship in robot learning and simulation. On-site work in Tokyo is preferred; remote work is negotiable.",
-    "eligibility": "Hands-on Python or C++ experience; coursework and personal projects count. Robotics competition experience is welcome. Eligibility for applicants based overseas is not confirmed.",
+    "period": "Previous listing: at least one month, normally at least two days per week and four hours per day; full-time possible.",
+    "description": "Previously advertised paid research internship in robot learning and simulation. As of December 26, 2026, the dedicated role is no longer publicly listed; current recruitment is unconfirmed.",
+    "eligibility": "The previous listing requested hands-on Python or C++ experience, including coursework or personal projects, and welcomed robotics competition experience. Overseas applicant eligibility is unconfirmed.",
     "language": "Working language and test requirements are not stated.",
-    "research": "Example topics include robot learning from egocentric data, data collection with AR devices, and sim-to-real reinforcement learning. Publication is open to discussion.",
-    "route": "Apply directly via the company’s form with a résumé. The initial conversation can be online.",
-    "fundingLabel": "From ¥2,000/hour",
-    "funding": "Hourly pay starts at ¥2,000, plus a commuting allowance. Visa support and international travel coverage are not stated.",
-    "deadlineNote": "Application form is available; no closing date is published."
+    "research": "Previous example topics included robot learning from egocentric data, data collection using AR devices, and sim-to-real reinforcement learning. Publication was negotiable; current topics are unconfirmed.",
+    "route": "The former application URLs redirect to the general careers page, which no longer lists the internship. A general hiring inquiry is available; confirm whether recruitment has reopened.",
+    "fundingLabel": "Current pay unconfirmed",
+    "funding": "The previous listing advertised ¥2,000/hour or more and a commuting allowance. These terms are unconfirmed for any new intake; visa support and international travel coverage are not stated.",
+    "deadlineNote": "December 26, 2026: the dedicated role is no longer listed; no reopening date or official closing date has been announced."
   },
   "city": "Токио",
   "audienceLabel": "Учебный уровень не указан",
-  "period": "От одного месяца. Обычно от двух дней в неделю и четырёх часов в день; возможен полный день.",
-  "description": "Оплачиваемая исследовательская стажировка по обучению и симуляции роботов. Предпочтителен офис в Токио; удалённый формат обсуждается.",
-  "eligibility": "Нужен практический опыт с Python или C++; подходят учебные и личные проекты. Опыт соревнований по робототехнике приветствуется. Приём кандидатов из-за рубежа не подтверждён.",
+  "period": "В прежнем объявлении: от одного месяца, обычно от двух дней в неделю и четырёх часов в день; возможен полный день.",
+  "description": "Ранее объявленная оплачиваемая исследовательская стажировка по обучению и симуляции роботов. На 26 декабря 2026 года отдельная вакансия снята с публичной страницы; текущий набор не подтверждён.",
+  "eligibility": "В прежнем объявлении требовался практический опыт с Python или C++; подходили учебные и личные проекты, приветствовался опыт соревнований по робототехнике. Приём кандидатов из-за рубежа не подтверждён.",
   "language": "Рабочий язык и требования к сертификатам не указаны.",
-  "research": "Среди возможных тем: обучение роботов на данных от первого лица, сбор данных через AR-устройства и перенос навыков из симуляции на реальные роботы. Публикацию результатов можно обсудить.",
-  "route": "Прямая заявка через форму компании с резюме. Первый разговор можно провести онлайн.",
-  "fundingLabel": "От ¥2 000/ч",
-  "funding": "Почасовая оплата от ¥2 000 и компенсация проезда до офиса. Визовая поддержка и покрытие международных расходов не указаны.",
-  "deadlineNote": "Форма доступна; дедлайн не указан."
+  "research": "Прежнее объявление приводило темы обучения роботов на данных от первого лица, сбора данных через AR-устройства и переноса навыков из симуляции на реальные роботы. Возможность публикации обсуждалась; актуальные темы не подтверждены.",
+  "route": "Прежние ссылки на форму перенаправляют на общий раздел вакансий, где отдельной стажировки нет. Доступен общий контакт по вопросам найма; уточните наличие нового набора.",
+  "fundingLabel": "Текущая оплата не подтверждена",
+  "funding": "Ранее объявлялась оплата от ¥2 000/ч и компенсация проезда до офиса. Эти условия не подтверждены для нового набора; визовая поддержка и международные расходы не указаны.",
+  "deadlineNote": "26 декабря 2026: отдельная вакансия исчезла из списка; дата возобновления и официальный срок закрытия не опубликованы."
 }
