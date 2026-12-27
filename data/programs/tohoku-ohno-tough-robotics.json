@@ -1,0 +1,69 @@
+{
+  "id": "tohoku-ohno-tough-robotics",
+  "title": "Tohoku University Ohno Laboratory · Research Internships",
+  "org": "Tohoku University",
+  "region": "JP",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "checked": "2026-12-27",
+  "discoveredAt": "2026-12-27",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "costType": "unknown",
+  "city": "Сэндай",
+  "description": "Прямой маршрут для международных кандидатов в исследовательскую лабораторию робототехники.",
+  "period": "Фиксированные даты и срок не опубликованы.",
+  "eligibility": "Лаборатория приглашает международных студентов и стажёров; точный уровень обучения и условия визы для стажировки уточняются.",
+  "language": "Рабочий язык и сертификаты для стажировки не указаны.",
+  "funding": "Нужно внешнее или институциональное финансирование. Собственные средства не принимаются как подтверждение.",
+  "research": "Tough Robotics, механические и интеллектуальные системы; соответствие конкретной теме обсуждается на интервью.",
+  "route": "Отправить CV, транскрипт, подтверждение поддержки и материалы по исследованию на контакт лаборатории.",
+  "sources": [
+    {
+      "url": "https://tr.is.tohoku.ac.jp/join-us/join-us-international/",
+      "label": "Официальный набор лаборатории"
+    }
+  ],
+  "en": {
+    "city": "Sendai",
+    "description": "Direct inquiry route for international candidates to a robotics research laboratory.",
+    "period": "No fixed dates or deadline published.",
+    "eligibility": "The lab invites international students and interns; exact degree level and internship visa eligibility must be confirmed.",
+    "language": "Internship working language and certificates are not specified.",
+    "funding": "External or institutional funding required; personal funds are not accepted as proof.",
+    "research": "Tough Robotics, mechanical and intelligent systems; research fit is discussed at interview.",
+    "route": "Email CV, transcript, funding proof and relevant research materials to the lab.",
+    "sourceLabels": [
+      "Official lab recruitment"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "fit",
+      "ru": "Выбери направление и уточни допуск",
+      "en": "Identify a research direction and confirm eligibility"
+    },
+    {
+      "id": "fund",
+      "ru": "Получить подтверждение внешнего финансирования",
+      "en": "Obtain proof of external financial support"
+    },
+    {
+      "id": "apply",
+      "ru": "Подготовить CV, транскрипт и материалы для запроса",
+      "en": "Prepare CV, transcript and relevant materials"
+    }
+  ]
+}

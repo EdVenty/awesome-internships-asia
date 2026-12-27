@@ -1,0 +1,77 @@
+{
+  "id": "tsinghua-iiis-3d-vision-intern",
+  "title": "Tsinghua IIIS · Laboratory of 3D Vision Computing and Machine Intelligence",
+  "org": "Tsinghua University",
+  "region": "CN",
+  "audience": [
+    "bachelor",
+    "master",
+    "phd"
+  ],
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "checked": "2026-12-27",
+  "discoveredAt": "2026-12-27",
+  "priority": 30,
+  "status": "open",
+  "offset": "+08:00",
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "costType": "unknown",
+  "researchSources": [
+    1
+  ],
+  "city": "Пекин",
+  "description": "Прямой долгосрочный исследовательский набор в группу Yi Li по 3D vision и embodied intelligence.",
+  "period": "Не менее шести месяцев; фиксированный дедлайн для стажёров не опубликован.",
+  "eligibility": "Бакалавры и студенты следующих ступеней; зарубежное зачисление, визовый/административный маршрут и конкретные сроки уточняются.",
+  "language": "Рабочий язык и экзамены для стажёров не опубликованы.",
+  "funding": "Суммы стипендии и условия оплаты не опубликованы.",
+  "research": "3D vision, понимание трёхмерного мира и обучение гуманоидных роботов.",
+  "route": "Отправить CV и транскрипт на контакт группы; это отдельный прямой маршрут, не автоматический допуск в GRP.",
+  "sources": [
+    {
+      "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Laboratory_of_3D_Vision_Computing_and_Machine_Inte.htm",
+      "label": "Официальный набор группы"
+    },
+    {
+      "url": "https://ericyi.github.io/",
+      "label": "Научная страница Yi Li"
+    }
+  ],
+  "en": {
+    "city": "Beijing",
+    "description": "Direct long-term research internship with Yi Li’s 3D vision and embodied-intelligence group.",
+    "period": "Six months or longer; no fixed intern deadline published.",
+    "eligibility": "Undergraduates and graduate students; overseas enrollment, visa/administrative route and dates require confirmation.",
+    "language": "Intern working language and test requirements are unpublished.",
+    "funding": "Stipend and cost arrangements are unpublished.",
+    "research": "3D vision, understanding the 3D world and humanoid robot learning.",
+    "route": "Send a CV and transcript to the group; this is a direct inquiry route, not automatic eligibility for GRP.",
+    "sourceLabels": [
+      "Official research group recruitment",
+      "Yi Li research homepage"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "fit",
+      "ru": "Подготовь исследовательский интерес и сроки от шести месяцев",
+      "en": "Prepare research interests and proposed dates of at least six months"
+    },
+    {
+      "id": "docs",
+      "ru": "Подготовь CV и транскрипт",
+      "en": "Prepare a CV and transcript"
+    },
+    {
+      "id": "terms",
+      "ru": "Уточни допуск зарубежного вуза, язык, финансирование и визовый маршрут",
+      "en": "Confirm overseas eligibility, language, funding and visa route"
+    }
+  ]
+}

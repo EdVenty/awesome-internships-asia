@@ -1,0 +1,67 @@
+{
+  "id": "kaist-riro-research-intern",
+  "title": "KAIST RIRO Lab · Undergraduate Research Internships",
+  "org": "KAIST",
+  "region": "KR",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "checked": "2026-12-27",
+  "discoveredAt": "2026-12-27",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "fundingType": "stipend",
+  "costType": "unknown",
+  "city": "Тэджон",
+  "description": "Исследовательская стажировка по обучению роботов и планированию, ориентирована на кандидатов в будущую магистратуру/PhD лаборатории.",
+  "period": "Не менее 8 недель; страница принимает запросы на зиму 2026–2027.",
+  "eligibility": "Бакалавры с опытом профильных проектов или курсов и Python, намеренные поступать в graduate program RIRO. Допуск зарубежных вузов и визовая поддержка не подтверждены.",
+  "language": "Отдельное языковое требование не указано.",
+  "funding": "Лаборатория сообщает об оплате стажёров на летних и зимних каникулах; сумма не указана. Общежитие не гарантировано.",
+  "research": "Robot learning, sim-to-real, манипуляция, навигация, motion planning и spatial reasoning.",
+  "route": "Предварительная форма, затем интервью; обосновать интерес к исследованиям и будущему обучению.",
+  "sources": [
+    {
+      "url": "https://rirolab.kaist.ac.kr/position/undergrads/",
+      "label": "Официальный набор лаборатории"
+    }
+  ],
+  "en": {
+    "city": "Daejeon",
+    "description": "Research internship in robot learning and planning for prospective RIRO graduate researchers.",
+    "period": "At least 8 weeks; the page welcomes 2026–27 winter inquiries.",
+    "eligibility": "Undergraduates with relevant coursework or projects and Python who intend to apply to RIRO graduate programs. Overseas eligibility and visa support are unconfirmed.",
+    "language": "No language test requirement is listed.",
+    "funding": "Interns are paid during summer and winter vacations; amount unpublished. Dormitory accommodation is not guaranteed.",
+    "research": "Robot learning, sim-to-real, manipulation, navigation, motion planning and spatial reasoning.",
+    "route": "Submit the pre-interview form and explain research interests and graduate-study plans.",
+    "sourceLabels": [
+      "Official lab recruitment"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "terms",
+      "ru": "Уточни право на участие из зарубежного вуза и сроки",
+      "en": "Confirm overseas eligibility and dates"
+    },
+    {
+      "id": "fit",
+      "ru": "Выбери направление и подготовь описание проектов",
+      "en": "Identify a research direction and prepare project examples"
+    },
+    {
+      "id": "apply",
+      "ru": "Заполни форму и подготовься к собеседованию",
+      "en": "Complete the form and prepare for the interview"
+    }
+  ]
+}

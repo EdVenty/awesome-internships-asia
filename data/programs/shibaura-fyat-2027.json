@@ -1,0 +1,91 @@
+{
+  "id": "shibaura-fyat-2027",
+  "title": "Shibaura Institute of Technology · FYAT Fall 2027",
+  "org": "Shibaura Institute of Technology",
+  "region": "JP",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Инженерия",
+    "Информатика",
+    "Робототехника",
+    "Компьютерное зрение"
+  ],
+  "checked": "2026-12-27",
+  "discoveredAt": "2026-12-27",
+  "priority": 30,
+  "status": "scheduled",
+  "offset": "+09:00",
+  "languageType": "proof",
+  "fundingType": "self",
+  "costType": "fee",
+  "opens": "2027-04-01",
+  "deadline": "2027-04-30",
+  "researchSources": [
+    2
+  ],
+  "city": "Токио / Сайтама",
+  "description": "Один или два семестра исследования под руководством преподавателя SIT для студентов непартнёрских вузов.",
+  "period": "Осень 2027: конец сентября – конец января; возможно два семестра.",
+  "eligibility": "Третий курс бакалавриата или выше к началу; GPA от 2.5 по руководству; нужно вернуться минимум за месяц до выпуска. Нужна номинация домашнего вуза.",
+  "language": "CEFR B2 и официальный результат теста; допускается подтверждение полностью англоязычной программы или, для существующей связи с руководителем SIT, его подтверждение. DET не принимается.",
+  "fee": "¥884 500 за семестр или ¥1 699 000 за два, включая сборы; проживание, страховка и поездка отдельно.",
+  "funding": "Стипендия для этой программы не обещана; нужно подтверждение средств на жизнь ¥130 000/мес.",
+  "research": "До трёх предпочтительных лабораторий или собственная тема; темы включают augmented interaction, image sensing и control. Место зависит от лаборатории.",
+  "route": "Заявка через TAO, запрос номинации координатору и оплата регистрационного сбора в период 1–30 апреля.",
+  "zone": "JST (UTC+9)",
+  "sources": [
+    {
+      "url": "https://www.shibaura-it.ac.jp/en/study/exchange_programs/research-non-partner-fyat.html",
+      "label": "Официальная программа"
+    },
+    {
+      "url": "https://www.shibaura-it.ac.jp/assets/FYAT%20guideline%20for%202027%20Entry%20October2026_ver1.0_1.pdf",
+      "label": "Руководство AY2027"
+    },
+    {
+      "url": "https://www.shibaura-it.ac.jp/en/study/exchange_programs/designated.html",
+      "label": "Перечень лабораторий и проектов"
+    }
+  ],
+  "en": {
+    "city": "Tokyo / Saitama",
+    "description": "One or two semesters of supervised research for students at non-partner universities.",
+    "period": "Fall 2027: late September to late January; two semesters possible.",
+    "eligibility": "Third-year undergraduate or above at entry; GPA at least 2.5 per guidelines; return at least one month before graduation. Home-university nomination required.",
+    "language": "CEFR B2 with official test; an English-medium degree or confirmation from an existing approved SIT supervisor can substitute. DET not accepted.",
+    "fee": "JPY 884,500 for one semester or JPY 1,699,000 for two, including fees; housing, insurance and travel extra.",
+    "funding": "No guaranteed award; proof of JPY 130,000/month for living expenses is required.",
+    "research": "Select up to three labs or propose a research topic; designated projects include augmented interaction, image sensing and control. Placement depends on lab capacity.",
+    "route": "Apply through TAO, request coordinator nomination and pay the registration fee during Apr 1–30.",
+    "zone": "JST (UTC+9)",
+    "sourceLabels": [
+      "Official program",
+      "AY2027 guidelines",
+      "Designated project list"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "partner",
+      "ru": "Проверь статус партнёрства и номинацию",
+      "en": "Confirm partnership status and nomination"
+    },
+    {
+      "id": "lab",
+      "ru": "Выбери до трёх лабораторий или сформулируй тему",
+      "en": "Choose up to three labs or define a research topic"
+    },
+    {
+      "id": "docs",
+      "ru": "Подготовь CV, план, мотивацию, транскрипт и B2",
+      "en": "Prepare CV, research plan, motivation, transcript and B2 proof"
+    },
+    {
+      "id": "funds",
+      "ru": "Подтверди финансовые средства и подай заявку через TAO",
+      "en": "Document funding and submit through TAO"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "slai-global-deep-sight",
+  "title": "SLAI Global Deep Sight Research Program 2027",
+  "org": "Shenzhen Loop Area Institute",
+  "region": "CN",
+  "audience": [
+    "bachelor",
+    "master"
+  ],
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "checked": "2026-12-27",
+  "discoveredAt": "2026-12-27",
+  "priority": 30,
+  "status": "open",
+  "offset": "+08:00",
+  "languageType": "varies",
+  "fundingType": "partial",
+  "costType": "unknown",
+  "researchSources": [
+    1,
+    2,
+    3
+  ],
+  "city": "Шэньчжэнь",
+  "description": "Около трёх месяцев исследования в группе AI под руководством PI.",
+  "period": "Раунд 1: 22 февраля – 14 мая; раунд 2: 1 июня – 20 августа 2027.",
+  "eligibility": "Иностранные зачисленные бакалавры и очные магистранты; успеваемость, исследовательский интерес. Итоговые требования уточняются в объявлении.",
+  "language": "Владение английским; конкретный сертификат не опубликован.",
+  "research": "В институте есть 3D-реконструкция, графика, пространственное восприятие, навигация и телеуправление. Конкретное место у перечисленных PI не гарантировано.",
+  "funding": "Указаны стипендии по условиям объявления, жильё без коммунальных расходов и транспортный грант для отличившихся. Размеры не опубликованы.",
+  "deadlineNote": "Даты выше — сроки стажировки, не дедлайны заявки. Активная ссылка для первого раунда, по второму — запрос в External Affairs.",
+  "route": "Первый раунд — по ссылке Apply на официальной странице; второй — уточнить условия у External Affairs.",
+  "sources": [
+    {
+      "url": "https://www.slai.edu.cn/en/global-deep-sight-research-program",
+      "label": "Официальная программа"
+    },
+    {
+      "url": "https://www.slai.edu.cn/en/teacher/214",
+      "label": "Профиль Yulan Guo"
+    },
+    {
+      "url": "https://www.slai.edu.cn/en/teacher/243",
+      "label": "Профиль Yuan Liu"
+    },
+    {
+      "url": "https://www.slai.edu.cn/en/teacher/227",
+      "label": "Профиль Yuanzhe Wang"
+    }
+  ],
+  "en": {
+    "city": "Shenzhen",
+    "description": "Approximately three months of AI research in a faculty-led group.",
+    "period": "Round 1: Feb 22–May 14; Round 2: Jun 1–Aug 20, 2027.",
+    "eligibility": "International enrolled undergraduates and full-time master’s students; academic record and research interest. Final requirements depend on the call.",
+    "language": "English proficiency; no particular certificate is published.",
+    "research": "Institute faculty cover 3D reconstruction, graphics, spatial perception, navigation and teleoperation. Availability with particular faculty is unconfirmed.",
+    "funding": "The page lists scholarship support subject to the call, accommodation excluding utilities, and a travel grant for outstanding participants. Amounts are unpublished.",
+    "deadlineNote": "The dates above are placement periods, not deadlines. Round 1 has an application link; Round 2 requires an inquiry.",
+    "route": "Use the official Apply link for Round 1; ask External Affairs about Round 2.",
+    "sourceLabels": [
+      "Official program",
+      "Yulan Guo faculty profile",
+      "Yuan Liu faculty profile",
+      "Yuanzhe Wang faculty profile"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "fit",
+      "ru": "Выбери исследовательское направление и подходящего PI",
+      "en": "Identify a research direction and potential PI"
+    },
+    {
+      "id": "terms",
+      "ru": "Уточни дедлайн, условия стипендии и требования к заявке",
+      "en": "Confirm deadlines, scholarship terms and application requirements"
+    },
+    {
+      "id": "apply",
+      "ru": "Подай заявку на нужный раунд по официальному маршруту",
+      "en": "Apply through the official route for your preferred round"
+    }
+  ]
+}
