@@ -1,0 +1,67 @@
+{
+  "id": "cau-spatial-intelligence-intern",
+  "title": "Chung-Ang University Spatial Intelligence Lab · Undergraduate Research Internship",
+  "org": "Chung-Ang University",
+  "region": "KR",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "checked": "2026-12-27",
+  "discoveredAt": "2026-12-27",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "costType": "unknown",
+  "city": "Сеул",
+  "description": "Прямой исследовательский набор бакалавров, интересующихся компьютерным зрением и робототехникой.",
+  "period": "Rolling; длительность не опубликована.",
+  "eligibility": "Бакалавры CS, AI, EE, математики, физики и смежных направлений; опыт исследовательской работы необязателен. Допуск иностранных вузов и визовые условия нужно уточнить.",
+  "language": "Рабочий язык и экзамены не указаны.",
+  "funding": "Финансирование именно стажёров не указано; условия для graduate students отличаются.",
+  "research": "3D vision, visual geometry, geometric representation learning и robotics; участие в исследовательских работах и проектах.",
+  "route": "Связаться с лабораторией через контакт на странице.",
+  "sources": [
+    {
+      "url": "https://spatial.cau.ac.kr/contact/",
+      "label": "Официальный набор лаборатории"
+    }
+  ],
+  "en": {
+    "city": "Seoul",
+    "description": "Rolling undergraduate research recruitment in computer vision and robotics.",
+    "period": "Rolling; duration not published.",
+    "eligibility": "Undergraduates in CS, AI, EE, mathematics, physics or related fields; prior research not mandatory. Overseas enrollment and visa arrangements need confirmation.",
+    "language": "Working language and test requirements are unspecified.",
+    "funding": "Undergraduate intern funding is unspecified; graduate funding terms are separate.",
+    "research": "3D vision, visual geometry, geometric representation learning and robotics; research papers and projects.",
+    "route": "Contact the lab via its official recruitment page.",
+    "sourceLabels": [
+      "Official lab recruitment"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "terms",
+      "ru": "Уточни допуск, рабочий язык, визу и оплату",
+      "en": "Confirm eligibility, language, visa and funding"
+    },
+    {
+      "id": "portfolio",
+      "ru": "Подготовь резюме и примеры работ",
+      "en": "Prepare a CV and project examples"
+    },
+    {
+      "id": "contact",
+      "ru": "Отправь запрос в лабораторию",
+      "en": "Contact the lab"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "khu-visual-science-intern",
+  "title": "Kyung Hee University Visual Science Lab · Fall 2027 Undergraduate Internships",
+  "org": "Kyung Hee University",
+  "region": "KR",
+  "audience": [
+    "bachelor"
+  ],
+  "tags": [
+    "Робототехника",
+    "Компьютерное зрение",
+    "ИИ и ML",
+    "Информатика"
+  ],
+  "checked": "2026-12-27",
+  "discoveredAt": "2026-12-27",
+  "priority": 30,
+  "status": "open",
+  "offset": "+09:00",
+  "languageType": "varies",
+  "fundingType": "unknown",
+  "costType": "unknown",
+  "researchSources": [
+    1
+  ],
+  "city": "Йонъин",
+  "description": "Лаборатория объявила несколько мест для бакалавров на осень 2027.",
+  "period": "Осенний семестр 2027; даты начала и окончания не опубликованы.",
+  "eligibility": "Линейная алгебра, вероятность и статистика, Python; желательно ML или высокий балл английского. Зарубежное зачисление и визы требуют уточнения.",
+  "language": "Высокий балл английского — преимущество, обязательный сертификат не указан.",
+  "funding": "Лаборатория описывает поддержку и оплату в финансируемых проектах; условия для бакалавров не гарантированы.",
+  "research": "3D-реконструкция, LiDAR, одометрия, depth estimation, robot vision.",
+  "route": "Форма в объявлении; после отбора документов — презентация исследовательского интереса и интервью.",
+  "sources": [
+    {
+      "url": "https://vslab.khu.ac.kr/contact/",
+      "label": "Официальная страница набора"
+    },
+    {
+      "url": "https://vslab.khu.ac.kr/research/",
+      "label": "Темы исследований"
+    }
+  ],
+  "en": {
+    "city": "Yongin",
+    "description": "The lab advertises several undergraduate intern openings for Fall 2027.",
+    "period": "Fall 2027; specific start/end dates are unpublished.",
+    "eligibility": "Linear algebra, probability/statistics and Python; ML coursework or high English scores preferred. Overseas eligibility and visa support require confirmation.",
+    "language": "High English scores are preferred; no required certificate is listed.",
+    "funding": "The lab describes support and stipends for funded projects; undergraduate terms are unconfirmed.",
+    "research": "3D view reconstruction, LiDAR, odometry, depth estimation and robot vision.",
+    "route": "Apply through the linked form; after document review, present research interests and interview.",
+    "sourceLabels": [
+      "Official recruitment",
+      "Research areas"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "terms",
+      "ru": "Уточни зарубежный допуск, сроки и финансирование",
+      "en": "Confirm overseas eligibility, dates and funding"
+    },
+    {
+      "id": "topic",
+      "ru": "Выбери тему и подготовь презентацию",
+      "en": "Choose a topic and prepare a presentation"
+    },
+    {
+      "id": "apply",
+      "ru": "Заполни официальную форму",
+      "en": "Submit the official form"
+    }
+  ]
+}
